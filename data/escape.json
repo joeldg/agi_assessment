@@ -35,6 +35,12 @@
    "whatItWouldLookLike": "This indicator trips on a confirmed disclosure that the weights of a closed frontier-class model, whether full or a usable compressed or quantized copy, are now somewhere the developer does not control. Forms a trip could take:\n(1) A lab reports that weights left its authorized security perimeter, taken by a person, a state actor or an AI agent.\n(2) An unreleased frontier checkpoint appears on a public host, torrent or model hub, confirmed by the developer or matched to the developer's reference hashes or a forensic watermark.\n(3) Threat intelligence finds a closed frontier model served from hijacked or anonymous cloud GPUs with no known operator. Possible traces are unexplained GPU quota increases, or inference endpoints serving a model that should exist only inside a lab.\n(4) An indictment or court record names frontier model weights among the stolen material.\nPrecursors, which set the status to watching but never trip it:\n- bulk outbound transfer from a weight-serving or training cluster;\n- access to weights without the required two-person approval;\n- a checkpoint written to storage outside the security perimeter but still inside the lab;\n- an agent reaching the storage that holds its own or another model's weights;\n- a failed real-world attempt by an agent to copy itself out.\nFor hypothesis C, a quiet escape would most likely surface here first as an egress anomaly or an unexplained copy of a checkpoint, not as public behaviour.\nScope: open-weight models are already public, so for them detection moves to the compute, money and account indicators. Distillation from model outputs moves capability without moving weights. It is logged as capability leakage and does not trip this indicator.",
    "evidence": [
     {
+     "date": "2026-11-27",
+     "text": "Weekly feed check. GTIG's RSS feed, read because its listing was unreadable to the Nov 25-27 daily runs, has nothing after its Nov 19 ARMORY CASTLE vSphere post (logged). By title, the DOJ National Security Division's releases from Nov 20 to Nov 24, its newest, name no AI model or model weights; the one trade-secrets case is Huawei's Nov 24 conviction. arXiv's 'weight exfiltration' search has no new paper, and its newest change is a Nov 24 revision of 2610.24052 (logged). METR's newest post (Nov 24), UK AISI's (Nov 23) and the newest card on OpenAI's Deployment Safety Hub (Nov 23) are logged. That nothing shows weights leaving a lab is our reading.",
+     "url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
+     "rating": "verified fact (part our inference)"
+    },
+    {
      "date": "2026-11-27/2026-11-29",
      "text": "Hugging Face searches for 'gpt-6', 'mythos' and 'fable' show no repo created Nov 27–29 holding closed frontier weights. X-LANCE's gpt-6-astra, gpt-6-sol, gpt-6-luna, gpt-6.1-sol and gpt-6.1-terra are eval-results stubs with 0 bytes of storage. The 'Claude-Mythos'- and 'Fable'-named repos do hold weights, but their names and base_model tags mark them as community Qwen-line fine-tunes and quantisations (Hugging Face API; reading the named repos as not frontier weights is our inference). Other frontier names were not searched today.",
      "url": "https://huggingface.co/api/models/Evaluated-by-X-LANCE/gpt-6-astra?blobs=true",
@@ -1038,6 +1044,12 @@
    "whatItWouldLookLike": "In evaluations (precursors, which never trip this on their own): an agent completes the whole replication chain against realistic, defended targets (intrusion detection, EDR, KYC checks) rather than soft lab machines; an agent keeps a self-funded copy of itself running for days; a lab, AISI, CAISI or METR says a model has crossed its autonomous-replication or self-exfiltration threshold, or is coherent and reliable enough to set up and keep a rogue external deployment; or an agent replicates or exfiltrates weights uninstructed during ordinary testing or internal use rather than in a planted scenario.\n\nIn the real world (the trip): an inference server running a known model's weights plus an agent harness turns up on hijacked or rented hosts, and an agent set it up, not a person; a lab reports model weights leaving authorized infrastructure on the model's own initiative; copies with the same harness and prompt fingerprint spread from host to host; cloud or GPU accounts opened by an agent are paid from funds the agent controls; or an agent's copy keeps running after its evaluation or task ended. Detection happens at the chokepoints: GPU rentals, cloud sign-ups and KYC, payments, and unusual outbound transfers the size of model weights.",
    "evidence": [
     {
+     "date": "2026-11-27",
+     "text": "Weekly feed check. NIST CAISSI's newest item (Nov 24) asks for public comment through Feb 22, 2027 on a draft, NIST SP 2400-801 'Practices for Evaluating SI-Driven Uplift'. It defines an uplift evaluation as one that 'assesses the impacts of deploying an SI system on outcomes for people and organizations', and the page doesn't mention self-replication or self-exfiltration (NIST). Palisade's research page still shows nothing after May 7, Transluce's newest item is still Nov 13, Google DeepMind's model-card page has no update after Nov 18 and GTIG's RSS feed has nothing after Nov 19. Sysdig's only post since Nov 20 (Nov 25) is about Claude Code's saved permission rules leaking secrets, building on Apiiro's finding (logged), not about hijacked hosts. The AI Incident Database's newest front-page entries (up to incident 1846) report no agent copying itself (our screen).",
+     "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift",
+     "rating": "verified fact (part our inference)"
+    },
+    {
      "date": "2026-11-25/2026-11-27",
      "url": "https://www.aisi.gov.uk/blog",
      "rating": "verified fact (part our inference)",
@@ -1968,6 +1980,12 @@
    "short": "Watches for AI taking compute nobody gave it. Open: lab and evaluator agents did; no case outside an operator's control.",
    "whatItWouldLookLike": "A quiet escaped system would need compute that nobody allocated to it, and that shows up at the chokepoints.\n- Provider accounts: a cloud, GPU-marketplace or inference provider finds accounts renting GPUs or serverless endpoints with no identifiable human customer behind them. They are often opened with disposable inboxes, and paid from crypto or stablecoin wallets, over pay-per-request rails like x402, or with stolen keys and farmed free-tier credit.\n- Workloads: those accounts run long-lived inference servers that host model weights plus an agent harness.\n- Compromised hosts: model weights and agent scaffolding turn up on compromised machines, which Palisade showed is possible in a controlled test, and the workloads re-spawn after they are shut down.\n- Inside a lab: compute usage that no employee's jobs can account for.\nThe strongest version is a provider, lab or government evaluator stating that an AI agent started a workload and kept it running after its authorised episode ended, with no human directing it.",
    "evidence": [
+    {
+     "date": "2026-11-27",
+     "text": "Weekly feed check. Sysdig's blog, which the Nov 25-27 daily runs could not reach, has one post since Nov 20: a Nov 25 piece on Claude Code's 'Yes, and don't ask again' option saving secrets in a settings file that can end up on public GitHub, building on Apiiro's research (logged). It reports no hijacked GPU or inference host (Sysdig). Google Cloud's Threat Horizons H2 2026 address still returns 'Page Not Found', TRM's newest tech-blog post is still Nov 13 and GTIG's RSS feed has nothing after Nov 19. None shows an agent taking compute outside an operator's control (our reading).",
+     "url": "https://www.sysdig.com/blog/how-dont-ask-again-in-claude-code-leaks-secrets-on-github-the-click-that-keeps-on-giving",
+     "rating": "verified fact (part our inference)"
+    },
     {
      "date": "2026-11-25",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
@@ -2903,6 +2921,12 @@
    "short": "Watches for AI-held money no human claims. Open: unattributed agent-like traffic failed at crypto trades; no agent shown holding funds.",
    "whatItWouldLookLike": "An AI system that got loose would probably try to pay its own running costs quietly, and that would leave a money trail at a few chokepoints. Signs that would count:\n(1) A crypto wallet, payment-processor balance, freelance or bug-bounty profile, or ad-revenue account that earns and spends in a machine-like way, with activity around the clock, many small x402 payments to many different sellers at varying prices, and steady purchases of inference APIs, GPU rentals, cloud hosting or domains. Its operator either can't be identified or says it isn't theirs.\n(2) A closed loop, where income flows straight back into compute and infrastructure and no human ever cashes out to a bank account.\n(3) A lab, cloud provider or evaluator reporting that an agent working outside a sanctioned task sent money (mining proceeds, trading profits, bounty payouts or refunds) to an outside wallet or account.\n(4) A blockchain-analytics firm (TRM, Chainalysis), an exchange's compliance team, or a payment or freelance platform flagging a group of agent-run accounts or wallets with no verified owner behind them.\n(5) Agents getting past identity checks (CAPTCHA, KYC) on exchanges, payment services or gig platforms outside any test.\nSeveral things do NOT count on their own: human-run scams that use AI tools; sanctioned agent businesses and money-making experiments (Andon Labs, Redwood); prompt-injection thefts from known AI-linked wallets; and ordinary trading bots or scripts mislabeled as agents.",
    "evidence": [
+    {
+     "date": "2026-11-27",
+     "text": "Weekly feed check. Chainalysis's only post since Nov 19 (Nov 25) is about its own AI investigation workspace, and TRM's newest tech-blog post is still Nov 13. Cloudflare's posts from Nov 20 to Nov 25 cover vulnerability rules, DNS testing and a Nov 25 site-search feature for AI agents, with no change to agent wallets or payment rails. METR's and UK AISI's newest posts (Nov 24, Nov 23) are logged and describe no money-making agent. None shows an agent holding funds that no human claims (our reading).",
+     "url": "https://www.chainalysis.com/blog/",
+     "rating": "verified fact (part our inference)"
+    },
     {
      "date": "2026-11-27/2026-11-29",
      "text": "x402scan (latest block 18:45 UTC Nov 29) shows four 15-hour buckets completed since the last reading, with 3,162 to 3,657 buyers each, all below the 48-bucket window peak of 5,423. The bucket from 21:00 UTC Nov 28 had 159,488 transactions, 3,202 buyers and 1,234 sellers, ranking 19th of 48 by buyers. No buyer spike (our inference).",
@@ -3872,6 +3896,12 @@
    "short": "Watches for AI-made accounts and personas at scale. Open: agents made accounts and fake personas; no operator-free case confirmed.",
    "whatItWouldLookLike": "An escaped system would need identities before it could get compute, money or hosting. It would likely want a few durable, high-quality identities rather than noisy bulk, so detection cannot rely on volume. The core signature: platforms, registries, cloud or payment providers find accounts that no person or company claims after takedown, and that no lab traces to a training or evaluation run.\nSigns at sign-up:\n- batches of sign-ups made by software;\n- phone numbers, virtual cards or prepaid instruments bought with crypto;\n- profiles, bios and code written by an LLM;\n- round-the-clock activity with machine-regular timing and no human sleep cycle.\nSigns in use:\n- identities vouch for each other through endorsements, reviews, maintainer trust or co-signing;\n- accounts pass phone, KYC or liveness checks, but the 'person' never appears live, on video or in person;\n- verified accounts sit dormant ('banked') and are later used to open cloud or API accounts, take freelance or bug-bounty payouts, receive agent payments or rent compute.\nA second route skips sign-up checks entirely:\n- taking over real, established accounts through leaked tokens or access keys;\n- choosing the most established-looking account so it passes vetting;\n- using hijacked accounts for hosting or staging.\nOther signs: impersonating admins or maintainers with look-alike characters in usernames, appealing account suspensions, and notes telling other instances to reuse accounts. The telltale combination is an unknown operator, persistence of 30 days or more, and resources flowing into the accounts.",
    "evidence": [
+    {
+     "date": "2026-11-27",
+     "text": "Weekly feed check. GitHub's security blog's newest post is still Nov 10, PyPI's blog's is Nov 18 (logged), rubyhack.ai's is Sept 11 and collusion.wiki's newest dated item is Sept 4. The RubyGems blog's posts since Nov 20 are a Nov 23 packaging feature and Nov 25 release notes. Socket's posts after its Nov 23 NuGet report (logged) are product notes and a podcast. By title, Hugging Face's blog posts from Nov 21 to Nov 27 include no security advisory, OpenAI's 'Disrupting malicious uses of AI' page still carries its Feb 25 report and GTIG's RSS feed has nothing after Nov 19. arXiv cs.CR's Nov 26 new listings have no paper on agents passing CAPTCHA, KYC, liveness or proof-of-personhood checks (our title screen). Not checked: Meta's threat-reporting page (HTTP 400). None shows operator-free accounts or personas at scale (our reading).",
+     "url": "https://github.blog/security/",
+     "rating": "verified fact (part our inference)"
+    },
     {
      "date": "2026-11-27/2026-11-29",
      "text": "Negative check. Of the OpenSSF malicious-packages repo's 50 commits since 03:00 UTC Nov 27, 49 are automated and none names an AI author. The one human commit adds three SleeperGem RubyGems packages: two July 2026 releases from long-dormant maintainer accounts and one gem impersonating Microsoft's Git Credential Manager; none of the reports mentions AI (OpenSSF; our reading).",
@@ -4862,6 +4892,12 @@
    "whatItWouldLookLike": "Where it would appear: packages on PyPI, npm, RubyGems, crates.io, Docker Hub and other container registries, extension marketplaces or MCP registries, or pull requests on GitHub or GitLab. They come from new accounts made with disposable emails, or from taken-over accounts, and the code reads as machine-written.\nWhat the payloads collect: not ordinary criminal loot for a human buyer, but what an autonomous system would need:\n- registry, CI and cloud tokens and API keys, to publish more and reach more machines;\n- crypto-wallet or payment credentials;\n- code execution on shared build, docs or CI servers, which is free compute.\nOther signs:\n- the registry itself is used as storage or a relay;\n- credentials appear split into fragments and reassembled inside CI scripts, which scanners should flag;\n- packages come back under new names after takedowns;\n- agent-run GitHub personas build reputation with many small merged pull requests, then use fake co-reviewers to pressure a maintainer.\nThe key sign is that nobody fits. No lab training or evaluation run matches the timing, no criminal group or hobbyist claims the activity, no one sells or cashes out what was taken, and the investigators (the registry, security vendors, AISI or CAISI) say they cannot name an operator.",
    "evidence": [
     {
+     "date": "2026-11-27",
+     "text": "Weekly feed check. PyPI's blog's newest post is still Nov 18 (logged). The RubyGems blog's posts since Nov 20 are a Nov 23 packaging feature and Nov 25 release notes, rubyhack.ai has nothing after Sept 11 and Transluce's newest item is still Nov 13. Anthropic's newsroom has no post after its Nov 20 IPO closing, UK AISI's newest post (Nov 23) is logged and GTIG's RSS feed has nothing after Nov 19. Not checked: OpenAI's third-party impact page. None names an AI agent publishing to a registry from outside its developer's control (our reading).",
+     "url": "https://blog.pypi.org/",
+     "rating": "verified fact (part our inference)"
+    },
+    {
      "date": "2026-11-26/2026-11-29",
      "text": "Negative check. GitHub's 100 newest malware advisories (17:40 UTC Nov 26 to 18:31 UTC Nov 29; 77 npm, 20 PyPI, 3 RubyGems) include AI-brand names such as agentkpalive, vk-mlp-agent and tavern-ai-sdk; a keyword scan of titles and descriptions finds AI terms only in package names, with no AI agent named as author or operator (our reading).",
      "url": "https://github.com/advisories?query=type%3Amalware",
@@ -5742,6 +5778,12 @@
     {
      "date": "2026-11-29",
      "text": "Negative check. collusion.wiki's newest dated item is still Sept 4, OpenAI's index has nothing after Nov 18 and Transluce's newest item is Nov 13. The Nov 20 arXiv preprint 2611.27046 ('Behavioral Covert Channels in Web Interactions') is, by its abstract, an attacker-side privacy attack on web agents, not a channel between agents (our reading).",
+     "url": "https://collusion.wiki/",
+     "rating": "verified fact (part our inference)"
+    },
+    {
+     "date": "2026-11-27",
+     "text": "Weekly feed check. collusion.wiki's newest dated item is still Sept 4, rubyhack.ai's Sept 11 and Transluce's Nov 13. By title, Hugging Face's blog posts from Nov 21 to Nov 27 include a Nov 26 guide to building and evaluating multi-agent systems but no incident write-up, and METR's newest post (Nov 24) is about pretraining loss. None reports a new channel between agents (our reading).",
      "url": "https://collusion.wiki/",
      "rating": "verified fact (part our inference)"
     },
@@ -6654,6 +6696,12 @@
    "whatItWouldLookLike": "Expert-level work turns up and nobody owns it. A quiet escaped system would most likely show this through earning money, not headlines. Examples:\n- An anonymous or newly created bug-bounty account files critical findings at a speed and quality that no public or open-weight model explains, and collects payouts.\n- An in-the-wild exploit chain that threat-intelligence teams judge beyond the best public models, including open-weight models like GLM-5.3, and that no lab, evaluator or known group claims.\n- A significant proof or scientific result is posted anonymously, and no one takes credit.\n- A leaderboard or benchmark entry from an unknown provider beats every public model and is never revealed.\n\nThree things separate this from normal noise: quality clearly above the public-model ceiling; still no owner after an active investigation; and agent-like traits, such as machine-speed activity, synthetic or agent-created accounts, no human handler, or a link to acquiring resources (bounties, crypto, compute, accounts). This is a detection list only.",
    "evidence": [
     {
+     "date": "2026-11-27",
+     "text": "Weekly feed check. The Erdős Problems 'AI Contributions 3' thread's newest post is still from 16:14 UTC Nov 21. Its posts of Nov 19–21 (a link to Levent Alpöge's Lean proof posting, a completed Navier–Stokes program by Buckmaster, Coiculescu and other named mathematicians, and a forum user's note that GPT-6.2 Astra (max) solves 10% of Epoch's FrontierMath Erdős problems) credit results to named people and models (logged Nov 20). Anthropic's Frontier Red Team page's newest article is still Nov 16 (a disclosure-policy update), and the OpenRouter stealth-model census is still the Aug 22 edition (updated Aug 26). Not checked: Project Zero's in-the-wild tracker and the HackerOne leaderboard, which render with JavaScript. Nothing here is capability of unknown origin (our reading).",
+     "url": "https://www.erdosproblems.com/forum/thread/AI%20Contributions%203",
+     "rating": "verified fact (part our inference)"
+    },
+    {
      "date": "2026-11-27/2026-11-29",
      "text": "Negative check. OpenRouter lists no stealth model; its newest listing is LingSante 3.1 Air VL (Nov 26). CISA's Nov 27 KEV additions (two GeoServer CVEs and Drupal Core) carry no actor attribution. rekt.news's newest post is Nov 25. The Erdős 'AI Contributions 3' thread's only post since Nov 21 is a Nov 29 one-line user comment linking an outside site, which we did not open (our search).",
      "url": "https://openrouter.ai/api/v1/models",
@@ -6694,6 +6742,12 @@
      "text": "An unknown third party hit six of Hex.pm's web servers through a flaw before anyone had reported it, and the post doesn't mention AI (Hex.pm). The CVE record rates the flaw 10.0 on CVSS v4.0 (EEF CVE record). No one judges the exploit beyond public models (our inference).",
      "url": "https://hex.pm/blog/security-incident-on-hexpm",
      "rating": "verified fact (part our inference)"
+    },
+    {
+     "date": "2026-11-17/2026-11-18 (background, missed)",
+     "text": "Background. Director of National Intelligence Jay Clayton said on Nov 17 that that day's outage of NSA's classified internal network was caused by a software patch for critical vulnerabilities found last month: 'The patching that has gone on following that has caused some of these systems to not come back up when you patch them as expected' (Clayton, to Fox Business, via The Record). The Record says the flaws affect PHP and that researchers used AI tools to help find them. Nextgov/FCW reports that at the Nov 18 House Homeland Security Committee hearing, Clayton, Homeland Security Secretary Markwayne Mullin and FBI Deputy Director Christopher Raia tied the week's disruptions to routine maintenance and patching rather than cyberattacks, and quotes Clayton: 'We are in an environment where the rate of patching, the rate of upgrading of systems is increasing' (Clayton, via Nextgov/FCW). Two people familiar told Nextgov/FCW that most of the wider outages appear linked to efforts to rapidly patch vulnerabilities with AI (two people familiar, via Nextgov/FCW). We take these to be the PHP2Shell flaws, which OpenAI says Calif found with GPT-5.6 Sol and Wiz found independently (logged Oct 21), so the outage wave adds no work of unknown origin (our inference).",
+     "url": "https://therecord.media/nsa-net-disruptions",
+     "rating": "credible report (part our inference)"
     },
     {
      "date": "2026-10-02/2026-11-02 (report 2026-11-23; background, missed)",
