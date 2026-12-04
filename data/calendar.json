@@ -425,7 +425,7 @@
   {
    "date": "2026-12-03",
    "kind": "policy",
-   "title": "Senate Banking Committee hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" at 10:00 a.m. in Dirksen 106, with Nvidia President and CEO Jensen Huang as the only listed witness (Senate Banking Committee)",
+   "title": "Senate Banking Committee hearing \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" at 10:00 a.m. in Hart Senate Office Building 216 (earlier listed as Dirksen 106), with Nvidia President and CEO Jensen Huang as the only listed witness (Senate Banking Committee)",
    "hyp": "Dopen",
    "certainty": "fixed",
    "why": "The hearing falls on the date Chair Tim Scott's letter asked Huang to appear (Scott's letter, via CNBC). The committee's hearing page, read Nov 27, does not list Commerce Secretary Lutnick as a witness (Senate Banking Committee). Testimony on Nvidia's chip sales bears on export controls, which limit the compute reaching foreign actors (our inference).",
@@ -473,14 +473,14 @@
    "short": "Starbase hearing on SpaceX's planned gas plant and super-compute site"
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "kind": "policy",
-   "title": "Commerce Secretary Howard Lutnick is asked to testify to the Senate Banking Committee on \"recent public reports about NVIDIA and the Department of Commerce's role\" (Scott's letter, via CNBC); a spokesperson said he \"has proactively agreed to appear voluntarily\" (Kristen Eichamer, via NBC News, via CNBC)",
-   "hyp": "Dopen",
-   "certainty": "approximate",
-   "why": "On Nov 18 Scott said Huang and Lutnick \"both have agreed\" (Scott, on CNBC's Squawk Box, via TNW), and a U.S. official told CBS News that Lutnick agreed to testify on Dec 10 (U.S. official, via CBS News). The committee's hearings page, read Nov 27, shows no Dec 10 hearing, and its Dec 3 hearing page does not list Lutnick as a witness (Senate Banking Committee), so Dec 10 is a requested date, not a scheduled hearing (our inference). Testimony on Commerce's oversight of Nvidia's chip exports bears on export controls, which limit the compute reaching foreign actors (our inference).",
-   "url": "https://www.cnbc.com/2026/11/13/nvidia-scandal-lutnick-chip-sales.html",
-   "short": "Commerce Secretary Lutnick asked to testify to Senate Banking about Nvidia"
+   "title": "Liam Byrne MP, chair of the Commons Business, Innovation, Science and Trade Committee, has asked Anthropic to give the committee METR's report on AI R&D acceleration at Anthropic, unredacted, \"on a confidential basis by Friday 11 December\" (Byrne's letter of Dec 4, published by UK Parliament)",
+   "hyp": "B",
+   "certainty": "fixed",
+   "why": "Anthropic did not share the unredacted report on Dec 4, explaining that the redacted material is commercially sensitive and could accelerate other AI developers if disclosed publicly (Anthropic, via Byrne's letter). A confidential copy would reach the committee, not the public, and our Dec 4 reading flagged Anthropic's refusal for the owner under alarm condition W3 (our inference).",
+   "url": "https://committees-api.parliament.uk/api/Publications/56191/Document/316863/OriginalFormat",
+   "short": "Byrne's requested date for Anthropic to give MPs METR's unredacted report in confidence"
   },
   {
    "date": "2026-12-13",
@@ -498,6 +498,16 @@
    "hyp": "A",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "policy",
+   "title": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee about Nvidia and Commerce's role, first agreed as \"a transcribed interview under oath\" whose \"transcript will be made public swiftly thereafter\" (Commerce Department, on X, Dec 2); later that day Lutnick wrote \"You guys want a public hearing? I have nothing to hide. See you on the 17th!\" (Lutnick, on X, Dec 2)",
+   "hyp": "Dopen",
+   "certainty": "fixed",
+   "why": "Lutnick had been scheduled to appear on Dec 10 (CNN), and on Dec 1 Scott said Lutnick planned to back out (Scott, via CNN). A committee spokesperson called the Dec 17 session \"a sworn-in, transcribed interview\" (committee spokesperson, via CNN and the Daily Caller); after Lutnick's post, Chair Tim Scott said \"A public hearing is a win for the American people\" (Scott, via CNN). The committee's hearings page, read Dec 4, lists nothing for Dec 17 (Senate Banking Committee), so the format is not yet confirmed (our inference). Testimony on Commerce's oversight of Nvidia's chip exports bears on export controls, which limit the compute reaching foreign actors (our inference).",
+   "url": "https://x.com/CommerceGov/status/2128219882281955835",
+   "short": "Lutnick appears before Senate Banking on Nvidia; he has offered a public hearing"
   },
   {
    "date": "2026-12-31",
@@ -575,6 +585,16 @@
    "url": "https://www.dwt.com/blogs/artificial-intelligence-law-advisor/2026/04/ny-overhauls-frontier-ai-transparency-law"
   },
   {
+   "date": "2027-01-01",
+   "kind": "models",
+   "title": "Earliest end of Anthropic's delay to pretraining its next model, \"by at least six weeks, from November to January\"; \"We will extend the delay if we are not satisfied with our safety and security progress by January\" (Dario Amodei, \"We Must Pace the Frontier, Part 2\")",
+   "hyp": "B",
+   "certainty": "approximate",
+   "why": "Amodei says Anthropic has delayed the pretraining and will extend the delay on those terms (Amodei). Our training-pause signal, which looks for a pause that outlasts its stated conditions without an update, is Open on this stated earliest end (our inference). Jan 1 stands for \"January\" (our inference).",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "short": "Earliest end of Anthropic's pretraining delay for its next model; extendable"
+  },
+  {
    "date": "2027-01-04",
    "kind": "alarm",
    "title": "Alarm condition W2 is met for Anthropic's internal-only Models 3 and 4 unless either is released or an outside evaluation of it is announced first (clock from METR's Nov 5 report; weekly ruling of Nov 6, flagged for the owner)",
@@ -614,6 +634,14 @@
    "kind": "forecast",
    "title": "Forecast deadline: OpenAI releases a model it says is more capable overall than GPT-6 Astra (openai-beyond-astra-release-by-jan31), resolved yes on Nov 17",
    "hyp": "A",
+   "certainty": "fixed",
+   "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
+   "date": "2027-01-31",
+   "kind": "forecast",
+   "title": "Forecast deadline: Anthropic or METR gives the Commons Business, Innovation, Science and Trade Committee the unredacted METR report (anthropic-unredacted-metr-report-to-commons-by-jan31)",
+   "hyp": "B",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
   },
@@ -676,10 +704,44 @@
    "url": "https://hiddenagi.com/scorecard.html"
   },
   {
+   "date": "2027-02-28",
+   "kind": "forecast",
+   "title": "Forecast deadline: OpenAI releases a model it says is more capable than GPT-6.2 Astra, or an outside evaluation of such an unreleased OpenAI model is announced (openai-beyond-gpt62-release-or-eval-by-feb28)",
+   "hyp": "A",
+   "certainty": "fixed",
+   "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
    "date": "2027-03-31",
    "kind": "forecast",
    "title": "Forecast deadline: a major lab formally declares it has achieved AGI (agi-declared-by-mar31)",
    "hyp": "A",
+   "certainty": "fixed",
+   "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
+   "date": "2027-03-31",
+   "kind": "research",
+   "title": "ARC Prize's aim to launch ARC-AGI-4: \"We’ll have more to share about ARC-AGI-4 in the coming months, and our aim is to launch it in Q1 2027\" (ARC Prize)",
+   "hyp": "A",
+   "certainty": "target",
+   "why": "ARC Prize 2026 posted its results on Dec 4, and ARC Prize says \"The first ARC-AGI Grand Prize has been awarded\" (ARC Prize). A new ARC test bears on the generalization and learning parts of definitions v2.0, where frontier-model scores are what we watch, not competition entries (our inference). Mar 31 stands for the end of Q1 (our inference).",
+   "url": "https://arcprize.org/competitions/2026",
+   "short": "ARC Prize aims to launch ARC-AGI-4 in the first quarter of 2027"
+  },
+  {
+   "date": "2027-04-30",
+   "kind": "forecast",
+   "title": "Forecast deadline: METR publishes a new Frontier Risk Report with an internal-versus-public gap estimate (metr-frontier-risk-report-2-by-apr30)",
+   "hyp": "A",
+   "certainty": "fixed",
+   "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
+   "date": "2027-05-31",
+   "kind": "forecast",
+   "title": "Forecast deadline: METR, UK AISI, US CAISI or a frontier lab publishes a central estimate of a 3x or greater AI-driven research speed-up (ai-rd-speedup-3x-estimate-by-may31)",
+   "hyp": "B",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
   },
@@ -738,6 +800,16 @@
    "kind": "research",
    "title": "METR's next Frontier Risk Report, a review of the labs' internal models: METR \"tentatively\" plans to run \"a similar process in late 2026\" (METR, May 19)",
    "hyp": "A"
+  },
+  {
+   "kind": "research",
+   "title": "Anthropic publishes a report that Sam McCandlish, Anthropic's Responsible Scaling Officer and a co-founder, says will \"cover our evidence on acceleration, our updated risk assessment and mitigations, and progress on our safety roadmap, though we are still working on specifics\": \"Expect it before the holidays\" (McCandlish, on X, Nov 30). A reading of Anthropic's AI-led R&D share in it for a month or period ending after August 2026, published by Dec 31, would resolve our forecast anthropic-rd-index-new-reading-by-dec31 yes; he does not say it will include one (our inference)",
+   "hyp": "B"
+  },
+  {
+   "kind": "policy",
+   "title": "UK AISI publishes its first draft voluntary standards, due \"in the coming weeks\" and covering \"the monitoring of frontier AI systems; transparency and safety of AI R&D acceleration; and risk management practices\" (AISI's letter to the Prime Minister, Nov 29)",
+   "hyp": "B"
   }
  ]
 }

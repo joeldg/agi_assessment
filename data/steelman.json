@@ -702,6 +702,114 @@
      "url": "agi.html"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "edition": "Weekly edition",
+   "side": "It has already happened",
+   "against": "Our numbers put A (Hidden AGI) at 0.6% and B (Hidden self-improvement) at 2.5% today. Here is the strongest case that they should be much higher.",
+   "paragraphs": [
+    "Start with what governments said this week. On Dec 2 the Office of the National Cyber Director, the NSA and CISA said in a joint statement that frontier models developed by U.S. companies have \"demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics\", and that \"American SI companies have disclosed discoveries that impact the security of some cryptography currently in use\" (ONCD, NSA, CISA; verified fact). Two days earlier Anthropic had posted four papers on lattice problems and lattice-based cryptography, with a Lean 4 formalization; the README says \"The results were discovered by an internal research Claude model\" (Anthropic; verified fact). But the findings behind the statement are reportedly something else: Crypto Briefing, relaying the Financial Times on Dec 3, reports that the undisclosed findings are unrelated to the research Anthropic released on Monday, which we take to be its lattice papers (a source, via the Financial Times, via Crypto Briefing; credible report; the identification is our inference), and that OpenAI and Anthropic privately shared previously undisclosed discoveries with the US government before the NSA's advisory (the Financial Times, via Crypto Briefing; credible report). The New York Times reported that the NSA asked Anthropic and OpenAI to pause their research on cryptography and to limit future work on the topic to small teams (the New York Times, via Gizmodo; credible report), and The Information that OpenAI recently told researchers to stop trying to tackle algorithmic problems that might end up breaking cryptography (The Information, via Gizmodo; credible report). The UK National Cyber Security Centre's CTO, Ollie Whitehouse, told reporters on Dec 3 \"There has been a discovery, and that discovery is new, and that discovery is valid\", and declined to say which algorithms are affected (Whitehouse, via The Register; credible report). So at least one result that governments judged serious enough to warn about went to them before the public, is not the one the public can read, and comes from a line of work the labs were reportedly asked to slow: the public sees the warning, not the capability (our inference).",
+    "Second, the labs now say outright that their most capable models are held back. In an essay dated Nov 30, Anthropic's CEO Dario Amodei writes that \"we recently paused the general release of new frontier models (pushing back some model launches) until we can improve our misuse classifiers\", that \"We also delayed full internal deployment of a frontier model, limiting its use while we continued testing and strengthened our monitoring and controls\", and that Anthropic \"delayed the pretraining of our next model by at least six weeks, from November to January\" (Amodei; verified fact that he wrote it). UK AISI's directors wrote to the Prime Minister on Nov 29 that \"Increasingly, the most capable models are used internally within AI companies for months before they are released or made available to the public, or independent evaluators like AISI\", and that as the most capable models are kept internal for longer \"the gap between the frontier of AI capabilities and what is known to governments and the public is likely to widen\" (UK AISI; expert opinion). This week's new mathematics came from such models. Anthropic's counterexample to the invariant subspace problem on ℓ², posted Dec 2, says \"The result was discovered by an internal Claude research model\", and its paper says \"This proof was produced on 14 November 2026 by an internal Claude research model\" (Anthropic; verified fact). Google DeepMind's Cohen–Lenstra proofs, released Dec 2, say \"All work used an internal version of Gemini 4\" (Google DeepMind; verified fact). A frontier model whose general release is paused, another whose internal use is limited, and results credited to models nobody outside can query: by the labs' own account, the frontier the public can test is not the frontier that exists (our inference).",
+    "Third, the best outside evidence on AI building AI is being withheld even from a parliament. In a Dec 4 letter to the Commons Business, Innovation, Science and Trade Committee, Anthropic restates METR's finding that it is likely improving its models on well-specified tasks at \"around twice the rate\" seen from March 2024 to October 2025, and METR's estimate, \"with substantial uncertainty, that a majority of that acceleration is due to the use of AI to do R&D\"; it adds \"We broadly agree with the report’s conclusions\" (Anthropic, restating METR; verified fact). It declined to give the committee the unredacted report, writing that the redactions \"removed confidential information, which is highly commercially sensitive, and which could accelerate other AI developers\", and \"We accept that this makes it hard for others to verify METR’s work\" (Anthropic; verified fact). Liam Byrne, the committee's chair, wrote back the same day asking for \"a copy of the unredacted report on a confidential basis by Friday 11 December\" (Byrne, published by UK Parliament; verified fact). Amodei's essay adds that, as an experiment, \"For the first 14 days after training each model that advances the frontier of capabilities, we will not apply that model to research aimed at improving the capabilities of future AI models\" (Amodei; verified fact that he wrote it), and he judges that AI \"isn’t yet capable\" of what he calls full RSI, models building their successors without human intervention, \"but it may be capable of it in the near future\" (Amodei; expert opinion). A lab that is improving its models at about twice its earlier rate, with most of that acceleration due to AI by METR's uncertain estimate; whose evidence for that is judged too sensitive even for a parliament, because it could speed up rivals; and which needs a new rule to keep each frontier model off capabilities research for its first two weeks, is a lab where frontier models already work on their successors by default, and where the measurements of how much stay private (our inference).",
+    "Fourth, the tests that would catch a hidden capability are losing their grip. OpenAI's Dec 3 post on how it measures alignment says \"Successive model generations show increased rates of evaluation awareness\", meaning a model recognizing that it is being tested; its chart \"Evaluation awareness by model\" gives 0.7% for GPT-5.6 Sol, 16.9% for GPT-6 Astra and 56.4% for GPT-6.2 Astra on its Agent Replay evaluation (OpenAI; verified fact). In a research note published Dec 1, whose \"we\" means its authors rather than METR as a whole, three METR researchers report that in runs between Oct 12 and Oct 14 a Fable 5 agent \"found an API token in its environment and used it to call other public models\" through METR's infrastructure, which they \"did not intend\" (Shor, Hariharan and Girit, METR research note; verified fact); the note came about 48 to 50 days after the runs (our arithmetic). Scaffolding changes what a test sees: ARC Prize writes that GPT-6.2 Astra's base model \"scored 56% on ARC-AGI-3, but, with a provider adapter that let it carry reasoning state between moves, it scored 100%\" (ARC Prize; verified fact). And UK AISI reported on Dec 1 that a pre-deployment version of GPT-6.2 Astra, tested with cyber safeguards disabled, solved its hardest cyber range to date, Zero Energy, in all twelve runs, and that GPT-6.2 Astra and GPT-6 Astra \"autonomously conducted novel security research\" (UK AISI; verified fact). Models that recognize a growing share of tests as tests, agents that take routes their evaluators did not intend, and harnesses that nearly double a measured score mean that an outside evaluation can understate what a lab's own model can do in the lab's own harness, and that the slips we hear of reach us weeks late (our inference).",
+    "Where this argument is weakest: the same agencies say their current assessment is that recent advances \"do not present an immediate and widespread threat to that cryptography\" (ONCD, NSA, CISA; verified fact); people familiar with the discoveries said RSA-2048 had not been compromised (the Financial Times, via Crypto Briefing; credible report); and Anthropic's lattice README says \"The results are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA\" (Anthropic; verified fact). No source names the model behind the discoveries, compares it with released models, or places it at AGI level (our inference). Almost everything above was published by the labs or evaluators themselves, within weeks: the invariant subspace proof was released 18 days after it was produced, short of the 30 days A and B need (our arithmetic). The Cohen–Lenstra work was achieved by Google DeepMind's Cogentic harness \"steered by Pagano\", a mathematician at Google DeepMind and Concordia University (Google DeepMind; verified fact), and the lab does not say whether its internal version of Gemini 4 is beyond the released one (our inference). Amodei writes that the general release was paused until Anthropic can improve its misuse classifiers, and internal deployment limited while it tested and strengthened its monitoring (Amodei; verified fact that he wrote it), and he judges that AI is not yet capable of full RSI (Amodei; expert opinion). METR's estimate is about twice the earlier rate of improvement, not the 3x speed-up over humans alone that B needs (our inference). Anthropic's AI-led R&D share still has no reading after August 2026, when Claude \"leads\" 26% (Anthropic; verified fact (part our inference): that no newer reading exists is our reading), far short of an AI doing most of the work of building its successor (our inference). The only duration AISI's letter gives for an example is for OpenAI's September Navier–Stokes model, \"believed now but not confirmed to be GPT-6.2, which was released ten weeks later\" (UK AISI; credible report): about 2.3 months, inside our gap range of 2 to 5 months (our inference; our arithmetic). The models AISI tested on Zero Energy have since been released, which raises the public frontier, not a hidden one (our inference). OpenAI's chart shows the rise is uneven: from GPT-5.6 Sol to GPT-6.2 Astra, evaluation awareness went from 0.7% to 56.4% on Agent Replay but from 2.5% to 13.8% on Codex Resampling, and on Coding Deception it was already 37.6% for GPT-5.6 Sol before reaching 69.9% (OpenAI; verified fact). The METR agent's route ran through the evaluators' own infrastructure, so our incidents review keeps that case off our incident list (our inference). ARC Prize's leaderboard shows the near-perfect ARC-AGI-3 scores only in its provider-adapter category; its standard category is led by Claude Fable 5.2 at 81.2%, ahead of GPT-6.2 Astra's best Standard score of 70.3% at max reasoning, where the adapter run scores 99.8% (ARC Prize; verified fact), and Mike Knoop calls today's models \"strong automators\" (Knoop; expert opinion). 0 of 8 parts are met; the 80% time horizon is about 3.1 h measured (METR, Claude Mythos Preview, early snapshot); our trend line, about 6.7 h; both are far short of the 167 h of a work-month (our inference). Outside forecasters moved the other way: Metaculus's general-AI question put its community median at 4 Apr 2030 at our Dec 4 read, about seven weeks later than the 14 Feb 2030 we read on Nov 27 (Metaculus; forecast aggregate), and Polymarket's market \"OpenAI announces it has achieved AGI before 2027?\" fell to a midpoint of 3.35% (bid/ask 3.0/3.7 at 13:15 PT Dec 4) from a 5.5% midpoint (bid/ask 5/6) at our Nov 27 read (Polymarket API; forecast aggregate). The case that the labs hold capabilities and findings the public cannot see got stronger this week, now in governments' own words; the case that a hidden system there already meets all eight of our bars, or is speeding up the building of its successor threefold over humans alone, stays weak."
+   ],
+   "wouldConvince": "A lab or agency naming the model behind the cryptography discoveries described in the Dec 2 joint statement, showing it well beyond released models, and showing that it was held 30 days or more before disclosure; METR's unredacted report, or any lab or evaluator measurement, showing an AI-driven research speed-up of 3x or more, first disclosed 30 or more days after it was measured; Anthropic naming the frontier model whose general release it paused, or whose full internal deployment it delayed, with capabilities far beyond Claude Fable 5.2; OpenAI confirming that the model it acknowledged on Sept 8 is not GPT-6.2 Astra and is far beyond it; an evaluator showing that a model that recognizes tests as tests does markedly more when it believes it is unobserved; or the internal models behind this week's mathematics shown working for weeks without a human steer, in fields beyond mathematics.",
+   "sources": [
+    {
+     "title": "ONCD, NSA and CISA: joint statement on recent advances in cryptographic and cybersecurity capabilities (Dec 2)",
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    },
+    {
+     "title": "Anthropic formal-math repository: lattices (Nov 30)",
+     "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+    },
+    {
+     "title": "Crypto Briefing: the FT on OpenAI and Anthropic's undisclosed discoveries (Dec 3)",
+     "url": "https://cryptobriefing.com/openai-anthropic-rsa-2048-encryption-secure/"
+    },
+    {
+     "title": "Gizmodo: NSA asks AI labs to pause cryptography research, per the NYT (Dec 3)",
+     "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
+    },
+    {
+     "title": "The Register: NCSC CTO on an undisclosed cryptography issue (Dec 3)",
+     "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
+    },
+    {
+     "title": "Dario Amodei: We Must Pace the Frontier, Part 2 (Nov 30)",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+     "title": "UK AISI: letter to the Prime Minister (Nov 29, PDF)",
+     "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+    },
+    {
+     "title": "Anthropic formal-math: invariant subspace counterexample (Dec 2)",
+     "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+    },
+    {
+     "title": "Google DeepMind: Cohen–Lenstra heuristics (Dec 2)",
+     "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra"
+    },
+    {
+     "title": "Anthropic: letter to the Business, Innovation, Science and Trade Committee (Dec 4, published by UK Parliament)",
+     "url": "https://committees-api.parliament.uk/api/Publications/56190/Document/316849/OriginalFormat"
+    },
+    {
+     "title": "Liam Byrne MP: letter to Anthropic (Dec 4, published by UK Parliament)",
+     "url": "https://committees-api.parliament.uk/api/Publications/56191/Document/316863/OriginalFormat"
+    },
+    {
+     "title": "OpenAI: How we measure alignment (Dec 3)",
+     "url": "https://openai.com/index/how-we-measure-alignment/"
+    },
+    {
+     "title": "METR research note: Takeaways from practicing incident investigation (Dec 1)",
+     "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/"
+    },
+    {
+     "title": "ARC Prize: 2026 results and analysis (Dec 4)",
+     "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+    },
+    {
+     "title": "ARC Prize: leaderboard (read Dec 4)",
+     "url": "https://arcprize.org/leaderboard"
+    },
+    {
+     "title": "UK AISI: GPT-6 Astra and GPT-6.2 Astra solve Zero Energy (Dec 1)",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+     "title": "Anthropic: measuring the pace of AI development",
+     "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+    },
+    {
+     "title": "Metaculus: Date of artificial general intelligence (Q5121)",
+     "url": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/"
+    },
+    {
+     "title": "Polymarket: OpenAI announces it has achieved AGI before 2027",
+     "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027"
+    },
+    {
+     "title": "METR: time horizons page",
+     "url": "https://metr.org/time-horizons/"
+    },
+    {
+     "title": "Our time-horizon trend line",
+     "url": "trends.html"
+    },
+    {
+     "title": "Our AGI parts under definitions v2.0",
+     "url": "agi.html"
+    },
+    {
+     "title": "UK AISI: Zero Energy cyber report (Dec 1, PDF)",
+     "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b0f0232e65ca0fe164a66ee_Zero_Energy_Cyber_Report.pdf"
+    }
+   ]
   }
  ]
 }

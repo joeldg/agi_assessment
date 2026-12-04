@@ -156,8 +156,8 @@
    "original_url": "https://www.tradingview.com/news/benzinga:282574e02094b:0-openai-s-gpt-6-astra-beats-all-levels-of-i-m-not-a-robot-challenge-here-s-when-agi-will-arrive-according-to-prediction-markets/",
    "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
    "market": 14,
-   "marketAsOf": "2026-11-27",
-   "marketSource": "Kalshi KXAGICO-COMP-27Q1, last trade via the public API at 15:41 PT (bid/ask 14/15; the last trade, 14, was 23.03 contracts at 09:25 PT Nov 27; about 1,395 contracts in 12 trades since the Nov 20 read, between 10 and 15; about 40.0k contracts traded in all, 23.03 in the 24 h before the read; not thin: 20k+ contracts, a 1-point spread and 10+ contracts at the quoted bid and ask)",
+   "marketAsOf": "2026-12-04",
+   "marketSource": "Kalshi KXAGICO-COMP-27Q1, last trade via the public API at 13:15 PT (bid/ask 13/14, but only 5 contracts sit at the 13 bid; the nearest levels with 10 or more contracts give 12/14; the last trade, 14, was 3 contracts at 06:03 PT Dec 3, and nothing traded in the 24 h before the read; about 3,024 contracts in 28 trades since the Nov 27 read, between 11 and 15; about 43.0k contracts traded in all; not thin by our rule: 20k+ contracts and a 2-point spread at the 10-contract levels)",
    "marketUrl": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
    "outcome": null,
    "resolved": null,
@@ -316,9 +316,9 @@
    "resolution": "Yes if, by the end of Dec 31, 2026 (Eastern), OpenAI, or an official representative speaking for it (such as its CEO in an official post, statement or interview), explicitly states that OpenAI has created or achieved artificial general intelligence (AGI). Saying it is close to AGI, has 'AGI-level' or 'near-AGI' systems, or knows how to build AGI doesn't count. It resolves on the announcement, not on whether the system meets our definitions or on any later check by the independent expert panel in OpenAI's agreement with Microsoft. No otherwise. Polymarket's matching market resolves on the same kind of announcement.",
    "context": "OpenAI credits an unreleased internal model with its Navier–Stokes result and with the mathematics manuscripts it published on Oct 6, but its frontier training has been paused since Sept 25, and California's Attorney General served it an investigative subpoena on Sept 30 in an inquiry into cybersecurity incidents and risks involving the company and its models. Microsoft says that under their October 2025 agreement an OpenAI AGI declaration \"will now be verified by an independent expert panel\". We think a formal claim in the next 12 weeks is unlikely while the pause lasts. Markets price more (forecast aggregate, Oct 9): Polymarket's matching market is at a 15.5% midpoint, Kalshi's similar OpenAI contract is thin (bid/ask 8.1/12.9), and Kalshi's any-company contract for the same date last traded at 9%. We sit near Kalshi and below Polymarket.",
    "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
-   "market": 5.5,
-   "marketAsOf": "2026-11-27",
-   "marketSource": "Polymarket \"OpenAI announces it has achieved AGI before 2027?\", midpoint via the public API at 15:41 PT (bid/ask 5/6; last trade 5; about $420k traded, $2.4k in the 24 h before the read, liquidity about $17.9k; not thin). Kalshi's similar OpenAI contract (OAIAGI-26) last traded at 5.2 (bid/ask 3.1/5.2; thin: a 2.1-point quoted spread)",
+   "market": 3.35,
+   "marketAsOf": "2026-12-04",
+   "marketSource": "Polymarket \"OpenAI announces it has achieved AGI before 2027?\", midpoint via the public API at 13:15 PT (bid/ask 3.0/3.7; the last trade, 2.8, sits below the bid, a stale print; about $440.1k traded, $4.4k in the 24 h before the read, liquidity about $15.2k; not thin). Kalshi's similar OpenAI contract (OAIAGI-26) has bid/ask 2.1/3.1 and a last trade of 3.2, above the ask, a stale print; not thin by our rule this week (a 1.0-point spread, 10+ contracts at both quotes, about 403k contracts traded), though a 1-point spread is wide next to its 2.6 midpoint. Kalshi's any-company contract for the same date (KXAGICO-COMP-26Q4) last traded at 3 (bid/ask 2/3; not thin)",
    "marketUrl": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
    "outcome": null,
    "resolved": null,
@@ -497,6 +497,11 @@
      "date": "2026-11-20",
      "text": "Clarification (the question, probability and resolution rule are unchanged): METR's Nov 20 capability update doesn't resolve this forecast. It presents evidence on 'public models relevant to AI R&D acceleration, up to Opus 5.5 and GPT-6 Astra', gives no gap in months between internal and public models, and says 'These trends do not account for internal models. It’s possible that internal models are far beyond the current frontier.' (METR; verified fact (part our inference): 'no gap in months' is our reading). A possibility stated without a measurement doesn't count under the rule (our inference).",
      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+    },
+    {
+     "date": "2026-12-04",
+     "text": "Clarification (the question, probability and resolution rule are unchanged): UK AISI's Nov 29 letter says 'the most capable models are used internally within AI companies for months before they are released' (AISI; expert opinion) but gives no measured gap in months (our inference); its note that OpenAI's September model is believed to be GPT-6.2, 'released ten weeks later' (AISI; credible report), dates a release, not a capability gap (our inference). Dario Amodei's Nov 30 essay says US frontier AI companies are 'rarely more than a few months apart' (Amodei; expert opinion) but gives no gap between Anthropic's internal models and the public frontier (our inference). Neither counts under the rule (our inference).",
+     "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
     }
    ]
   },
@@ -560,7 +565,14 @@
     "gap"
    ],
    "outcome": null,
-   "resolved": null
+   "resolved": null,
+   "corrections": [
+    {
+     "date": "2026-12-04",
+     "text": "Clarification (the question, probability and resolution rule are unchanged): UK AISI's Nov 29 letter to the Prime Minister says OpenAI's September Navier–Stokes model is 'believed now but not confirmed to be GPT-6.2, which was released ten weeks later' (AISI; credible report). That doesn't resolve this forecast, which needs OpenAI itself to say a released model is that model or to publish scores for it. Through Dec 4 we found no such statement and no such scores in OpenAI's news posts (our inference, from our search); the closest OpenAI link, the Nov 22 perplexity chart our alarm record notes, is still our reading rather than OpenAI's statement (our inference).",
+     "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+    }
+   ]
   },
   {
    "id": "ca-frontier-oversight-bill-by-feb28",
@@ -598,6 +610,50 @@
    "tests": [
     "gap"
    ],
+   "outcome": null,
+   "resolved": null
+  },
+  {
+   "id": "ai-rd-speedup-3x-estimate-by-may31",
+   "made": "2026-12-04",
+   "question": "METR, UK AISI, US CAISI or a frontier lab publishes a central estimate that AI has sped up a frontier lab's AI research 3x or more, by May 31, 2027",
+   "p": 20,
+   "deadline": "2027-05-31",
+   "resolution": "Yes if, after Dec 4, 2026 and by the end of May 31, 2027 (Pacific), METR, UK AISI, US CAISI, or a frontier lab (Anthropic, OpenAI, Google DeepMind, xAI or Meta) publishes, on its own website or in a report, system card or filing it makes public, a central estimate (a point estimate, or the midpoint of a stated range) that a frontier lab is now improving its models' capabilities, or making AI research progress, at 3 or more times an earlier rate it names or the rate it would have without AI, and attributes most of that acceleration to AI. An estimate of the kind METR published on Nov 5, 2026 (around twice the March 2024 to October 2025 rate, mostly due to AI) counts if its central value is 3x or more, including one read from a capability-index trend such as AECI; if the publisher gives both a headline estimate and component measurements, the headline estimate decides. The upper end of a range, projections of future speed-ups, speed-ups in how fast humans complete individual tasks with AI help, staff surveys or polls of self-estimated uplift or team output, measures of research throughput such as experiment velocity, counts of agent workdays, task success rates, the rate of fall of a pretraining loss, reports citing unnamed sources and our own estimates don't count. No otherwise.",
+   "context": "METR's Nov 5 assessment, drawing on Anthropic's internal data, says Anthropic 'is likely improving the capabilities of their models on well-specified tasks at around twice the rate they did between March 2024 and October 2025', that 'we would not be surprised if the true acceleration was closer to 1.3x or 3x the historical rate', and that 'a majority (perhaps ≈80%) of the current (October 2026) acceleration is due to AI' (METR; expert opinion); its benchmark measure, AECI, has been 'growing at an estimated 1.9x the pre-October 2025 rate [95% confidence interval: 1.5–2.8x]' since October 2025 (METR; verified fact). Our fire-alarm record has ruled X3 not met on that estimate of about 2x (our inference). In a Dec 4 letter to the Commons Business, Innovation, Science and Trade Committee about METR's report, Anthropic writes 'We broadly agree with the report’s conclusions' (Anthropic; verified fact that it says so). Anthropic co-founder Sam McCandlish wrote on Nov 5 that 'In the coming weeks, we plan to share a report with our own analysis of the speed of AI progress within Anthropic' (McCandlish, on X; verified fact that he posted it); we found no such report through Dec 4 (our inference, from our alarm check and Anthropic's news and Institute pages). UK AISI's Nov 29 letter to the Prime Minister says using AI in AI research 'will highly likely speed up progress substantially in 2027, with significant uncertainty on the size of the effect' (AISI; expert opinion). Pulling the other way, Dario Amodei's Nov 30 essay says Anthropic delayed the pretraining of its next model 'by at least six weeks, from November to January', and that for the first 14 days after training each model that advances the frontier 'we will not apply that model to research aimed at improving the capabilities of future AI models' (Amodei; verified fact that he says so). A Yes most likely needs METR to repeat its assessment with a higher central estimate, or a lab to publish its own figure, as Anthropic's promised report might; since Anthropic broadly agrees with METR's conclusions, that report seems more likely to confirm about 2x than to reach 3x (our inference). We found no date for METR's next assessment (our inference, from our search on Dec 4). METR's plausible range already reaches 3x, but a central estimate is a higher bar, and Anthropic's delay slows the loop being measured (our inference). We put about one in five on a qualifying estimate by May 31 (our inference). This is a proxy for the speed-up half of alarm condition X3 (a Level 2 condition: an estimate of a 3x or greater AI-driven speed-up) and for our R&D gauge.",
+   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+   "tests": [
+    "X3",
+    "rd"
+   ],
+   "outcome": null,
+   "resolved": null
+  },
+  {
+   "id": "metr-frontier-risk-report-2-by-apr30",
+   "made": "2026-12-04",
+   "question": "METR publishes a new Frontier Risk Report with an estimate of how far the internal AI frontier is ahead of the public one, by Apr 30, 2027",
+   "p": 35,
+   "deadline": "2027-04-30",
+   "resolution": "Yes if, after Dec 4, 2026 and by the end of Apr 30, 2027 (Pacific), METR publishes on its website a Frontier Risk Report whose assessment window falls after March 2026, or another report METR says follows or replaces its May 19, 2026 Frontier Risk Report, and that report gives an estimate, as a number or a range of time, of how far the internal frontier, or one lab's best internal model, is ahead of the best publicly available model. An estimate of any size counts, including zero, and so does a one-sided bound in time (such as 'at least N months ahead'). A report without such an estimate, a figure METR attributes to someone else, a lab's own statement and reports citing unnamed sources don't count. No otherwise.",
+   "context": "METR's pilot Frontier Risk Report, published May 19 with an assessment window of Feb 16 to Mar 16, 2026, put the 'internal frontier on average ~2 months ahead of public frontier', a conclusion its table marks as highly uncertain because its tasks saturate, and said 'We tentatively plan to run a similar process in late 2026' (METR; verified fact). We found no announced date for a second report (our inference, from our search on Dec 4). The first came out about nine weeks after its window closed (our arithmetic), so a window in late 2026 would point to a report around February or March 2027 (our inference). Against that, the plan was tentative, saturation could leave a new report without a gap figure, and METR's recent public work has gone to other assessments, such as its Nov 5 report on AI R&D acceleration at Anthropic (our inference). UK AISI's Nov 29 letter says 'the most capable models are used internally within AI companies for months before they are released' (AISI; expert opinion) but gives no measured gap (our inference). We put about one in three on a qualifying report by Apr 30 (our inference). That is less than the about even odds we gave on Nov 6, in our forecast on a 3-month gap, for a report by Feb 28: a month on, METR has announced nothing, and a qualifying report must also give a gap figure (our inference). METR's report is the only outside measurement behind alarm condition W1 and our capability-gap gauge; our open forecast on a 3-month gap asks whether a measurement reaches W1's bar by Feb 28, this one whether there will be a fresh measurement at all (our inference). This is a proxy for W1 and for the capability-gap gauge.",
+   "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+   "tests": [
+    "W1",
+    "gap"
+   ],
+   "outcome": null,
+   "resolved": null
+  },
+  {
+   "id": "anthropic-unredacted-metr-report-to-commons-by-jan31",
+   "made": "2026-12-04",
+   "question": "Anthropic or METR gives the Commons Business, Innovation, Science and Trade Committee the unredacted METR report on AI R&D at Anthropic, even confidentially, by Jan 31, 2027",
+   "p": 30,
+   "deadline": "2027-01-31",
+   "resolution": "Yes if, by the end of Jan 31, 2027 (Pacific), correspondence published on the UK Parliament committees website, or a public statement by the Committee, Anthropic or METR, shows that Anthropic or METR has given the House of Commons Business, Innovation, Science and Trade Committee the full unredacted METR report on AI research and development acceleration at Anthropic, or the information redacted from it in writing, on a confidential basis or otherwise. An offer or agreement to provide it counts only if the same sources show it was provided by the deadline. An oral briefing, a summary, or a partial disclosure that leaves out redacted material doesn't count, and a confidential handover that no published correspondence or public statement confirms by the deadline resolves No. No otherwise.",
+   "context": "The Committee's chair, Liam Byrne MP, asked Anthropic on Nov 27 for a full and unredacted version of METR's Nov 5 report on AI R&D acceleration at Anthropic and for the basis of its redactions (UK Parliament; verified fact). In a reply dated Dec 4 and published by the Committee, Anthropic says the redactions removed 'confidential information, which is highly commercially sensitive, and which could accelerate other AI developers', that it is 'not able to provide the Committee with the unredacted report or with the omitted information', and that this is 'a trade-off, and one that we continue to assess' (Anthropic; verified fact that it says so). The same day Byrne asked again, for a copy 'on a confidential basis by Friday 11 December', writing that withholding material from publication 'does not preclude its confidential disclosure to a parliamentary committee' (UK Parliament; verified fact). Anthropic has refused once in writing and gives a commercial reason that a confidential copy would only partly meet, so we put a Yes at under one in three (our inference). Anthropic's letter also says 'METR’s findings are serious' and that it values its partnership with the UK Government (Anthropic; verified fact that it says so); with the narrower request, those are the reasons a Yes is still possible (our inference). The report is the main outside evidence behind our reading of AI-driven acceleration at Anthropic, which bears on hypothesis B, Hidden self-improvement (our inference).",
+   "url": "https://committees-api.parliament.uk/api/Publications/56190/Document/316849/OriginalFormat",
    "outcome": null,
    "resolved": null
   }
