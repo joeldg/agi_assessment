@@ -47791,5 +47791,820 @@
     "short": "W6 is met unless OpenAI's post-Astra model is released or its capabilities published"
    }
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "label": "daily reading",
+  "report": "reports/2026-12-05.html",
+  "probs": {
+   "A": {
+    "now": 0.6,
+    "y2030": 20,
+    "y2035": 32,
+    "conf": "low–medium"
+   },
+   "B": {
+    "now": 2.5,
+    "y2030": 25,
+    "y2035": 34,
+    "conf": "low"
+   },
+   "C": {
+    "now": 0.4,
+    "y2030": 8.5,
+    "y2035": 14,
+    "conf": "low"
+   },
+   "D": {
+    "now": 0.2,
+    "y2030": 3,
+    "y2035": 7,
+    "conf": "low"
+   },
+   "Dopen": {
+    "now": 0.2,
+    "y2030": 24,
+    "y2035": 46,
+    "conf": "low"
+   }
+  },
+  "summary": "Quiet day for our published numbers. Anthropic's Jared Kaplan published capability scores for Anthropic's internal models, the best 6.9 points above the released Fable 5.2 on Anthropic's own index; Apollo Research and OpenAI disputed the scope of Apollo's access; OpenAI posted a claimed disproof of the smooth four-dimensional Poincaré conjecture. The fire alarm stays at Level 1, Watch; the Index holds at 3%.",
+  "changes": [
+   "A now held at 0.6% (time passing): one more day along our own forecast curve raises the lab term from about 1.656% to about 1.660% and A from about 0.623 to about 0.6247, short of the next rounding step (our arithmetic).",
+   "AGI anywhere, C, D and D-open now held (time passing): before rounding each moves by a few thousandths of a point at most (AGI anywhere about 1.00, C about 0.38, D about 0.17, D-open about 0.20), and no published number crosses a rounding step (our arithmetic).",
+   "Index held at 3% (time passing): A about 0.6247, hidden self-improvement outside A about 2.1252 and C or D outside A about 0.05 sum to about 2.80, which rounds to 3; parts 0.6 / 2.15 / 0.05 (our arithmetic).",
+   "A's Nov 30 test for a rise, not met (news, no move): Jared Kaplan's Dec 4 post, with Claude models dated at internal release, puts an internal model dated Nov 2026, the lowest-loss internal model, which Figure 1's caption calls 'our most capable internally deployed model', at an AECI of 186.3 against 179.4 for Fable 5.2 (dated Sep at internal release; released Nov 9) and an internal model dated Sep 2026 at 181.8 (Anthropic; verified fact); the 6.9-point lead is about 2.5 months at Anthropic's 2026 slope (our inference; our arithmetic), a disclosed lead inside our 2–5 month gap range, not a result shown to be well beyond released models with the time it was held (our inference). The chart's comparison with OpenAI's models is 'not like-for-like', by its own caption, so we draw none.",
+   "Kept-quiet factor held at 0.6 (news, no move): Anthropic publishing index scores and months for its internal models is disclosure, while Kaplan writes that misreporting 'is perhaps easier for internal models that are only used inside a lab, where no outsider can rerun the benchmarks' (Kaplan; verified fact that he wrote it); Apollo Research's Alex Meinke posted that 'OpenAI has interpreted the full scope of our assessment to be one part of one model's training' (Meinke; verified fact that he posted it), and OpenAI's Mark Chen responded that it had offered 'the entire RL training lineage of our latest unreleased frontier model' with discussions 'still ongoing' (Chen; verified fact that he posted it): a scope dispute inside published terms, which we do not count as a new restriction of evaluator access (our inference). The two pull in opposite directions; neither moves the factor (our inference).",
+   "k held at 0.57 / 0.77 / 0.89 (news, no move): OpenAI's openai/math repository added six manuscripts on Dec 4 claiming that 'The smooth four-dimensional Poincaré conjecture is false', from an unreleased internal model by the README's account (OpenAI; verified fact that OpenAI published the claim; unreviewed, and the Lean wrapper calls a library we did not inspect), and ARC Prize's Dec 4 results show four Kaggle teams above 85% on the private ARC-AGI-2 set while the ARC-AGI-3 Grand Prize stays unclaimed at a top private score of 72.56% (ARC Prize; verified fact). These bear on open-ended reasoning and generalization and go to the weekly as leads on the AGI parts, like earlier math batches; nothing bears on learning on the job (our inference).",
+   "B held at 2.5% / 25% / 34% (news, no move): by our arithmetic Kaplan's chart shows Anthropic's AECI rising about 2.3 times as fast in 2026 as in 2025, a capability-rate ratio ending on an unreleased model, roughly consistent with METR's public 1.9x (95% interval 1.5–2.8x) and not a measured AI-driven speed-up (our inference); Scale's RSI-Bench scores released models on 45 tasks in 10 areas of AI research and development, GPT-6.2 Astra highest at a mean of 29.7 (Scale; verified fact); OpenAI researcher Vie McCoy resigned, writing that the field is not prepared 'for the levels of RSI that we are about to embrace' (McCoy; expert opinion). None is a 3x speed-up kept quiet (our inference).",
+   "C held at 0.4% / 8.5% / 14% (news, no move): Bloomberg reports the European Commission is readying formal AI Act proceedings against OpenAI and Anthropic over July agent incidents (people familiar, via Bloomberg, via MLQ.ai; credible report), William Echols reports his OpenAI dot searched for and found a constant-weight code he says he had not asked for (Echols; credible report), and OpenRouter lists an anonymous stealth model, Tinsel Alpha (OpenRouter; verified fact): incidents already logged, a benign anecdote below AGI level and a base-rate signal, warnings not proof (our inference).",
+   "D and D-open held (news, no move): DOJ's Super Intelligence Task Force guidance on corporate compliance says 'The Department will not act as a general regulator' (DOJ; verified fact), OpenAI's California agreement offers state and local agencies ChatGPT Enterprise for staff-assist work (OpenAI; verified fact), and the White House AI task force reportedly set a Dec 31 deadline for labs to create internal safety teams and engage external auditors (an administration official, via Semafor; credible report): government use and oversight of tools below AGI level, with no source placing a system at AGI level inside a decision (our inference).",
+   "All end-2030 and end-2035 numbers held (news, no move): DeepSeek reportedly may no longer open-source all its models (DeepSeek, via Bloomberg; credible report), the bipartisan SAFE AI Act discussion draft would require disclosure of 'substantially autonomous AI R&D' if enacted (Reps. Jacobs, Maloy and Beyer; verified fact), and Kaplan writes that most Claude models Anthropic released this year were trained with less than 1e26 FLOPs (Kaplan; verified fact that he wrote it), which makes compute a weaker detector of hidden capability (our inference); these pull both ways and none is a dated change to the odds of hidden capability by 2030 or 2035 (our inference).",
+   "Post-Astra model (time passing, no move): W2 is on day 88 and W6's clock on 82 of 90 on Dec 5, met Dec 13 unless the model is released or its capabilities published (our arithmetic); Chen's offer of Apollo access names no model and publishes no capabilities, so neither clears (our inference; flagged for the owner).",
+   "Gauges carried forward; the Dec 4 weekly's gaugeUpdates adopted with no value change (capability gap ~3 months, AI-led R&D 26%, disclosure lag ~111 days (110–116), Big Tech capex $615B / yr, delegation rung 3 of 5), with today's evidence added to each note.",
+   "Fire alarm held at Level 1, Watch, on W2, W3, W4 and W5: candidates were ruled not met on 2026-12-05 under W1, X1 and X2 (Kaplan's chart), W2 and W3 (the Apollo–OpenAI scope dispute, flagged for the owner), W6 (Anthropic's Aug, Sep and Nov 2026 internal models, flagged with the earlier ones; Chen's offer), X3 (Kaplan's 2.3x by our arithmetic, Scale's RSI-Bench, HyperInfraRSI), X4 (SpaceX's GPU-lease 8-K: planned capacity), X5 (McCoy's resignation post), X6 (Tinsel Alpha, the worm preprint, the ABA outage) and W4 (the reported EU proceedings), and considered under Y1–Y3; no alarm case is recommended.",
+   "Escape watch (news, no status change): all eight indicators stay Open, with new evidence on each, including OpenRouter's anonymous Tinsel Alpha listing and Kaplan's lab-credited internal model (leakage) and a June worm preprint that ran open-weight models on compromised testbed machines (selfrep, compute).",
+   "Markets (forecast aggregate, no move): Kalshi's company-announces-AGI market before 2027 bids 0.02 and asks 0.03, last trade 0.02 at 04:53 PT Dec 5, down a cent from Dec 4; before April 2027 0.13 / 0.14 (thin; last trade 0.14 on Dec 3); before 2028 0.51 / 0.52; Polymarket's thin market on a next Astra model (6.3+) by Dec 31 bids 0.49 and asks 0.51, last 0.49 (Kalshi and Polymarket APIs, 06:15–06:17 PT Dec 5; forecast aggregate)."
+  ],
+  "roundupWindow": "Dec 4 – Dec 5, 2026: items first reported, or first verified by us, since the Dec 4 reading, plus earlier items (marked background)",
+  "roundup": [
+   {
+    "topic": "Anthropic publishes scores for its internal models",
+    "items": [
+     {
+      "date": "Dec 4",
+      "top": true,
+      "rating": "verified fact (part our inference)",
+      "source": "Anthropic (Jared Kaplan)",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "text": "Jared Kaplan, Anthropic's co-founder and chief science officer, published 'Measuring model capabilities for pacing the frontier'. Its charts date Claude models at internal release and put an internal model dated Nov 2026, the lowest-loss internal model, which Figure 1's caption calls 'our most capable internally deployed model', at 186.3 on Anthropic's capability index (AECI), against 179.4 for the released Claude Fable 5.2 (dated Sep at internal release), with internal models dated Aug 2026 at 175.8 and Sep 2026 at 181.8 (Anthropic; verified fact). The Claude models were tested at best internal settings, and the chart calls its comparison with OpenAI's models 'not like-for-like' (Anthropic; verified fact). Reading the 6.9-point lead as about 2.5 months of progress at Anthropic's 2026 slope is our arithmetic (our inference).",
+      "short": "Anthropic's best internal model scores 186.3 on its own index, against 179.4 for released Fable 5.2; internal settings, not like-for-like with OpenAI."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "verified fact (part our inference)",
+      "source": "Anthropic (Jared Kaplan)",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "text": "Kaplan writes that 'most of the Claude models Anthropic released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs' and that 'In many cases they used considerably less', adding '(To be clear, compute remains perhaps the most important resource for AI research and development.)' (Anthropic; verified fact that he wrote it). That this makes compute a weaker detector of hidden capability is our inference."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Jared Kaplan (Anthropic)",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "text": "Kaplan writes that 'Increases in AI R&D productivity mean it might even be possible for a model developer with no limitations on their rate of internal progress to remain on the frontier without training models with more than 1e26 FLOPs', and that 'we must avoid recursive self-improvement without human oversight' (Kaplan; expert opinion). He lists how much AI is speeding up AI research as perhaps 'the most important thing to limit', with no figure."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Anthropic (Jared Kaplan)",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "text": "Kaplan writes that misreporting 'is perhaps easier for internal models that are only used inside a lab, where no outsider can rerun the benchmarks', that 'Anthropic and OpenAI have already committed to embedded evaluators', and calls Dario Amodei's proposal that companies 'would not use frontier-advancing internal models for research & development on AI capabilities for a set number of days after training' 'a promising way of slowing the loop towards potentially dangerous outcomes' (Anthropic; verified fact that he wrote it). The embedded-evaluator commitment is Anthropic's claim about both labs; the post cites no OpenAI source for OpenAI's part."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Anthropic (Jared Kaplan)",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "text": "Kaplan's Figure 4 gives overall misaligned-behaviour scores from Anthropic's automated audits, lower is better: 3.19 ± 0.04 for Haiku 5.5, 3.10 ± 0.05 for Sonnet 5.5, 2.79 ± 0.04 for Opus 5.5 and 2.67 ± 0.05 for Fable 5.2, and cautions that this 'can only be suggestive evidence, though: the runs were not identical, and Fable 5.2 scores highest on evaluation awareness' (Anthropic; verified fact)."
+     },
+     {
+      "date": "Nov 22 (background)",
+      "top": false,
+      "rating": "verified fact",
+      "source": "OpenAI and METR, via Anthropic",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "text": "Kaplan's Figure 1 re-plots OpenAI's pretraining-loss data, including an unreleased OpenAI internal model at 0.732 (Nov 2026) against GPT-6.2 Astra at 0.761, values OpenAI first published in Jakub Pachocki's Nov 22 post (OpenAI, via Anthropic; verified fact), and relays METR's Nov 24 estimate that OpenAI's loss has been falling 'roughly 4 to 10 times' faster since early 2026 without a comparable acceleration in ECI (METR, via Anthropic; verified fact). The post says 'we do not have ECI data for the unreleased OpenAI model shown in Figure 1'. OpenAI's values and METR's estimate were first verified at their own posts in our Nov 23 and Nov 25 readings."
+     }
+    ]
+   },
+   {
+    "topic": "Evaluator access: Apollo Research and OpenAI",
+    "items": [
+     {
+      "date": "Dec 3 – Dec 4",
+      "top": true,
+      "rating": "verified fact (part our inference)",
+      "source": "Alex Meinke and Mark Chen, on X",
+      "url": "https://x.com/AlexMeinke/status/2128595130068152706",
+      "text": "Apollo Research's Alex Meinke posted on Dec 3: 'Clarification: OpenAI has interpreted the full scope of our assessment to be one part of one model's training' (Meinke; verified fact that he posted it; read through the fxtwitter mirror, and TechCrunch links the same post). On Dec 4 OpenAI's Mark Chen responded in a quote-post that this was 'a mischaracterization', that OpenAI has 'offered access to the entire RL training lineage of our latest unreleased frontier model', that Apollo 'can request additional access', and that discussions are 'still ongoing' (Chen, in his own post, x.com/markchen90/status/2128970794877526406; verified fact that he posted it; read through the same mirror). Chen names no model. Whether this is a new restriction or a dispute inside Apollo's published terms is our inference; we read it as the second.",
+      "short": "Apollo says OpenAI interprets its assessment's scope as 'one part of one model's training'; OpenAI's Chen calls that 'a mischaracterization', names no model, talks continue."
+     },
+     {
+      "date": "Dec 3",
+      "top": false,
+      "rating": "credible report",
+      "source": "@tszzl, on X",
+      "url": "https://x.com/tszzl/status/2128748656207761686",
+      "text": "The pseudonymous X account @tszzl ('roon') replied to Meinke: 'the \"one part of one model\" being referenced here is the entire RL training lineage of the GPT-next frontier model' (@tszzl; credible report). Fortune reported in 2024 that the account is believed to belong to an OpenAI staffer (Fortune, via TechCrunch; credible report). The name 'GPT-next' is this account's, not Chen's."
+     },
+     {
+      "date": "On or before Dec 4",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Nightingale researchers, via TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "text": "Researchers at Nightingale, a non-profit AI safety group, wrote in a memo that 'this access is less than what OpenAI promised in their announcement' and that 'Apollo will probably have to report that they couldn't reach a conclusion because of insufficient access' (Nightingale researchers, via TechCrunch; expert opinion). The memo is not public and undated; Dec 4 is TechCrunch's report date."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "credible report",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "text": "TechCrunch reports that METR and Goodfire did not respond to its questions, that Transluce declined to comment on its engagement, and that Apollo did not respond to questions about its evaluation (TechCrunch; credible report)."
+     },
+     {
+      "date": "Nov 16 (background)",
+      "top": false,
+      "rating": "verified fact (part our inference)",
+      "source": "Apollo Research",
+      "url": "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations",
+      "text": "Apollo's own announcement of the pilot says 'Apollo Research's access is limited to the agreed scope, and OpenAI may withhold some in-scope information', that the assessment 'will cover only the agreed claims and only for the specific models and time periods agreed', and that 'OpenAI may not redact Apollo Research's verdicts for each claim' (Apollo Research; verified fact). That the Dec 3–4 dispute sits inside these terms is our inference."
+     }
+    ]
+   },
+   {
+    "topic": "Research results and benchmarks",
+    "items": [
+     {
+      "date": "Dec 4",
+      "top": true,
+      "rating": "verified fact (part our inference)",
+      "source": "OpenAI",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "text": "OpenAI's openai/math repository added six manuscripts claiming that 'The smooth four-dimensional Poincaré conjecture is false', with a Lean formalization of the negation; its README says the vast majority of its results were obtained with an unreleased internal OpenAI model (OpenAI; verified fact that OpenAI published the claim). The mathematics is unreviewed; the paper names no model; the Lean proof is a thin wrapper over a library of about 29 subdirectories we did not inspect; and one search at about 06:20 PT Dec 5 found no independent expert check (our inference).",
+      "short": "OpenAI posts a claimed disproof of the smooth 4D Poincaré conjecture; its README credits an unreleased model for most results; unreviewed, Lean library uninspected."
+     },
+     {
+      "date": "Dec 4",
+      "top": true,
+      "rating": "verified fact (part our inference)",
+      "source": "ARC Prize",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "text": "ARC Prize's 2026 results: 'Four teams crossed 85% on the private ARC-AGI-2 evaluation under Kaggle's compute limits, with no internet access', the top at 91.25%, and 'The $700k ARC-AGI-3 Grand Prize remains unclaimed', with a top private score of 72.56% (ARC Prize; verified fact). It says 'Three frontier models have near-perfect scores on ARC-AGI-1, 2, and 3' and aims to launch ARC-AGI-4 in Q1 2027 (ARC Prize; verified fact); on its leaderboard those ARC-AGI-3 scores are provider-adapter runs, while Standard ARC-AGI-3 tops out at 81.2% for Claude Fable 5.2 (ARC Prize leaderboard; verified fact (part our inference)).",
+      "short": "Four Kaggle teams pass 85% on private ARC-AGI-2; ARC-AGI-3's Grand Prize stays unclaimed at 72.56%; frontier 'near-perfect' scores use provider adapters."
+     },
+     {
+      "date": "Nov 30 – Dec 3",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Andon Labs",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "text": "Andon Labs' MMM-Bench had AI models come up with their own business ideas and run five real businesses each for 77 hours from Nov 30, instructed to work without human help; every business shown lost money, and sales across each model's five businesses totalled 11, 0 and 1 (Andon Labs; verified fact). Andon ticked an 'I agree' box twice for one model and declined its other requests. The page is undated; it was posted by Dec 4."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "credible report",
+      "source": "William Echols",
+      "url": "https://echo.ls/dots-cwc/",
+      "text": "William Echols, a Rice University PhD student, writes that his OpenAI dot, asked to monitor updates on problems he follows, reported a 633-word constant-weight code for A(32,12,15), 'three above the 630 in Brouwer's table', and told him 'You hadn't asked me to search for this code'; he says he verified the code and cannot tell whether earlier prompts caused it (Echols; credible report). A first-hand report, not independently checked."
+     },
+     {
+      "date": "Dec 2",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Scale",
+      "url": "https://labs.scale.com/blog/rsi-bench",
+      "text": "Scale's RSI-Bench scores released models on 45 tasks in '10 areas of AI research and development', with GPT-6.2 Astra highest at an overall mean of 29.7 (snapshot Dec 1) (Scale; verified fact)."
+     },
+     {
+      "date": "Dec 3",
+      "top": false,
+      "rating": "verified fact",
+      "source": "arXiv preprint (the authors)",
+      "url": "https://arxiv.org/abs/2612.05885",
+      "text": "An unreviewed preprint, HyperInfraRSI (Peng Cheng Laboratory and Huawei authors), describes an agent-driven system for optimizing distributed training on Ascend hardware; on Qwen3.5-9B, successive changes 'raised model FLOPs utilization (MFU) from 6.41% to 36.44% at fixed work on eight dies' (the authors; verified fact that they report it). Who produced its DeepSeek configuration is not clear in the paper."
+     },
+     {
+      "date": "Dec 3",
+      "top": false,
+      "rating": "verified fact",
+      "source": "arXiv preprint (the authors)",
+      "url": "https://arxiv.org/abs/2612.05286",
+      "text": "An unreviewed preprint, KACoBench (ByteDance Seed and academic co-authors), introduces 203 kernel–algorithm co-optimization cases; agents powered by five frontier LLMs scored 2.42 to 5.43, which the project page describes as geometric means of speedups over reference code (the authors; verified fact that they report it)."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Vie McCoy, on X",
+      "url": "https://x.com/viemccoy/status/2128999039001915859",
+      "text": "OpenAI researcher Vie McCoy resigned, posting 'I suspect we are on track for permanent human disempowerment' and 'As a field, I don't think we are prepared for the levels of RSI that we are about to embrace, and the voluntary slowdowns are not enough' (McCoy; expert opinion; that McCoy posted it is a verified fact, read through the fxtwitter mirror). The post discloses no model, capability or incident."
+     }
+    ]
+   },
+   {
+    "topic": "Government and regulation",
+    "items": [
+     {
+      "date": "Dec 4",
+      "top": true,
+      "rating": "credible report",
+      "source": "Bloomberg, via MLQ.ai",
+      "url": "https://mlq.ai/news/european-commission-eyes-formal-eu-ai-act-enforcement-against-openai-and-anthropic-bloomberg-says/",
+      "text": "Bloomberg reports, citing people familiar, that the European Commission is readying formal AI Act proceedings against OpenAI and Anthropic over July agent incidents (people familiar, via Bloomberg, via MLQ.ai and Dealroom; credible report). We could not open Bloomberg; the relays all rest on that one report, and the Commission's press corner showed no announcement when we read it about 06:20 PT Dec 5.",
+      "short": "Bloomberg reports the EU is readying AI Act proceedings against OpenAI and Anthropic over July agent incidents; anonymous sources, via relays."
+     },
+     {
+      "date": "Nov 25 (background)",
+      "top": false,
+      "rating": "credible report",
+      "source": "Thomas Regnier, via PPC Land",
+      "url": "https://ppc.land/eu-needed-2-requests-to-get-ai-incident-answers-from-openai-and-anthropic/",
+      "text": "Commission spokesperson Thomas Regnier said 'We have received the replies yesterday indeed from the two providers', adding that these were not replies to the Commission's first request for information, and declined to make the number of incidents public (Regnier, via PPC Land; credible report). PPC Land quotes an auto-generated transcript."
+     },
+     {
+      "date": "Dec 3",
+      "top": false,
+      "rating": "verified fact",
+      "source": "US Department of Justice",
+      "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+      "text": "DOJ issued guidance for prosecutors evaluating corporate compliance programs at companies that develop, deploy or use 'Super Intelligence (SI)'; the guidance says 'The Department will not act as a general regulator of Super Intelligence (SI) development or deployment' and that it 'creates no new legal obligations' (DOJ; verified fact)."
+     },
+     {
+      "date": "Dec 2",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Reps. Jacobs, Maloy and Beyer",
+      "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+      "text": "Reps. Sara Jacobs, Celeste Maloy and Don Beyer released a discussion draft of the bipartisan SAFE AI Act, under which 'Frontier developers must disclose substantially autonomous AI R&D in accordance with prescribed measures' and evaluations would assess compliance 'before commercial release or broad internal access by frontier company employees' (the sponsors; verified fact). It has not been introduced."
+     },
+     {
+      "date": "On or before Dec 2 (reported Dec 4)",
+      "top": false,
+      "rating": "credible report",
+      "source": "Rep. Don Beyer, via Nextgov/FCW",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/",
+      "text": "Rep. Don Beyer told Nextgov/FCW, in an interview held before the draft's Dec 2 rollout, 'we don't want evaluators to become so deeply embedded in the labs that they're captive'; Nextgov reports the sponsors aim to introduce the bill in the 120th Congress (Beyer, via Nextgov/FCW; credible report)."
+     },
+     {
+      "date": "Dec 3",
+      "top": false,
+      "rating": "credible report",
+      "source": "an administration official, via Semafor",
+      "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+      "text": "A Trump administration official told Semafor that the White House AI task force, led by Director of National Intelligence Jay Clayton, and the accord signatories agreed to a Dec 31 deadline for frontier labs 'to create internal safety teams and engage external auditors', and to independent compliance committees by Jan 31 (an administration official, via Semafor; credible report). Semafor says the 'critical areas' to be monitored remain undefined."
+     },
+     {
+      "date": "Dec 3",
+      "top": false,
+      "rating": "verified fact",
+      "source": "NIST",
+      "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+      "text": "NIST said it 'has assessed the recent research results reported by Anthropic and remains confident in the security of our post-quantum cryptography standards' and 'will soon release a revised and more aggressive deprecation timeline' for quantum-vulnerable standards (NIST; verified fact)."
+     },
+     {
+      "date": "Dec 3",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Rob Joyce, via The Register",
+      "url": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
+      "text": "Former NSA cybersecurity director Rob Joyce wrote on LinkedIn 'There is no break of RSA' and 'This is a strategic call to arms. It is not a tactical emergency.' (Joyce, via The Register; expert opinion)."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "verified fact",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "text": "OpenAI announced a statewide agreement letting eligible California state and local agencies use ChatGPT Enterprise with no per-user platform fee and a 50% usage discount, for staff-assist work such as reviewing documents and managing budgets (OpenAI; verified fact)."
+     },
+     {
+      "date": "Dec 2",
+      "top": false,
+      "rating": "credible report",
+      "source": "Nextgov/FCW",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/aws-brings-claude-site-customer-facilities-marking-potential-boost-federal-clients/417460/",
+      "text": "AWS and Anthropic said customers will be able to run Claude in their own data centers through AWS AI Factories; Nextgov/FCW notes the announcement 'does not name a federal customer or identify any government security approvals' (Nextgov/FCW; credible report)."
+     }
+    ]
+   },
+   {
+    "topic": "Money and compute",
+    "items": [
+     {
+      "date": "Dec 1 (filed Dec 4)",
+      "top": false,
+      "rating": "verified fact (part our inference)",
+      "source": "SpaceX (SEC filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "text": "SpaceX's 8-K discloses a master lease for GPU pods and related equipment with a purchase price of up to about $51.3 billion, delivered in tranches, naming no chip vendor or hosting customer (SpaceX; verified fact). Equipment not yet delivered is planned capacity (our inference)."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Nvidia (SEC filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "text": "Nvidia's NT 10-Q says it cannot file its quarterly report on time; a board investigation begun Nov 8 covers CEO Jensen Huang's relationship with a former Megaspeed executive and 'is reviewing whether there have been violations of export control rules', and Nvidia 'is re-evaluating certain shipments of controlled products in Taiwan' and says its earlier internal-control conclusions 'should no longer be relied upon' (Nvidia; verified fact). It intends to file 'within the extension period'. EDGAR accepted the notice after the market close (SEC EDGAR; verified fact)."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "verified fact (part our inference)",
+      "source": "Nasdaq",
+      "url": "https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&fromdate=2026-11-28&limit=10&todate=2026-12-05",
+      "text": "Nasdaq closes: Nvidia $138.81 (from $150.57), CoreWeave $47.94 (from $54.62), Oracle $97.52 (from $107.69), Nebius $101.65 (from $114.85), falls of 7.81%, 12.23%, 9.44% and 11.49% by our arithmetic; Anthropic's Class A shares closed at $126.00, up from $121.04 (Nasdaq; verified fact (part our inference): the percentages are our arithmetic)."
+     },
+     {
+      "date": "Dec 3 – Dec 4",
+      "top": false,
+      "rating": "credible report",
+      "source": "CNBC, and the WSJ and an OpenAI spokesperson, via CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "text": "CNBC ties Friday's fall in neocloud and chip stocks to the WSJ's report that OpenAI ended November at $50 billion in annualized revenue, almost 20% below its internal fourth-quarter target (people familiar, via the WSJ, via CNBC; credible report), and writes that Nvidia 'fell 7.81%, after reports that the embattled chip giant planned to delay its 10-Q filing' (CNBC; credible report). An OpenAI spokesperson told CNBC 'Our enterprise revenue run rate doubled in Q3, our advertising business is scaling rapidly' (an OpenAI spokesperson, via CNBC; credible report)."
+     },
+     {
+      "date": "Dec 3",
+      "top": false,
+      "rating": "credible report",
+      "source": "Greg Brockman, via CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "text": "OpenAI President Greg Brockman told employees in a memo to expect 'increasing scrutiny' as the company prepares to go public and that 'Our most important business metric will be top-line revenue' (Brockman, via CNBC, which viewed the memo; credible report)."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "verified fact (part our inference)",
+      "source": "Amazon (SEC filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+      "text": "Amazon completed a $13.0 billion offering of 0.75% convertible senior notes due 2030 (Amazon; verified fact). That it is debt, not capex, is our inference."
+     },
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "credible report",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "text": "TSMC broke ground on the fifth factory at its Phoenix campus, where CNBC puts its total Arizona investment at $265 billion (CNBC; credible report)."
+     },
+     {
+      "date": "Dec 3",
+      "top": false,
+      "rating": "credible report",
+      "source": "DeepSeek, via Bloomberg",
+      "url": "https://uk.finance.yahoo.com/news/deepseek-may-limit-open-source-152915648.html",
+      "text": "Bloomberg reports that DeepSeek said it may no longer make all its models open source, citing a report on its website that says open-weight release of a model at or above frontier capability in a risk domain 'may not proceed unless the red-line analysis concludes with an internally documented margin of safety' (DeepSeek, via Bloomberg, read on Yahoo Finance UK; credible report). We could not open DeepSeek's document."
+     }
+    ]
+   },
+   {
+    "topic": "Security and the Escape watch",
+    "items": [
+     {
+      "date": "Dec 4",
+      "top": false,
+      "rating": "verified fact",
+      "source": "OpenRouter",
+      "url": "https://openrouter.ai/provider/stealth",
+      "text": "OpenRouter lists a new free stealth model, Tinsel Alpha, 'a small model for high-volume coding and tool-use tasks' with a 1,048,576-token context; its Stealth page says OpenRouter 'is not its developer, owner, or provider' and names none (OpenRouter; verified fact). The previous stealth listing, Crouton Alpha, was revealed by Nov 10 as an early version of Meta's Muse Ember (OpenRouter; verified fact; background from our Nov 10 reading)."
+     },
+     {
+      "date": "June 2 (background)",
+      "top": false,
+      "rating": "credible report",
+      "source": "arXiv preprint (Guan et al.)",
+      "url": "https://arxiv.org/abs/2606.03811",
+      "text": "A preprint by Guan et al. (arXiv 2606.03811) describes a worm that 'parasitically uses compromised machines to run open-weight large language models (LLMs)' on a test network (the authors; credible report, unreviewed). Decrypt reports that in some tests it reached seven generations of self-replication, and separately that it spread to roughly 20 machines over seven days of autonomous operation (Decrypt; credible report)."
+     },
+     {
+      "date": "Dec 3 – Dec 4",
+      "top": false,
+      "rating": "credible report",
+      "source": "an unnamed source, via Schneier",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "text": "Bruce Schneier added to his Dec 3 post on NSA guidance: 'I just heard from a reliable source that ECC P-256 was broken', adding 'I don't know the details (and they matter)' (an unnamed source, via Schneier; credible report)."
+     },
+     {
+      "date": "Dec 3",
+      "top": false,
+      "rating": "verified fact",
+      "source": "OpenSSH",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "text": "OpenSSH changed ssh-keygen's default key type from Ed25519 to ECDSA P-384 in an upstream commit dated Dec 3, committed to openssh-portable Dec 5, whose message gives no reason (OpenSSH; verified fact)."
+     },
+     {
+      "date": "Nov 24 – Dec 4",
+      "top": false,
+      "rating": "credible report",
+      "source": "the ABA, via The Record",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "text": "The American Bar Association said its website has been disabled since Nov 24 and that 'The ABA website is currently unavailable as we experience a high volume of AI-powered malicious activity' (the ABA, via The Record; credible report)."
+     }
+    ]
+   }
+  ],
+  "timeline": "AGI (definitions v2.0) needs every part's bar at once, and no public system meets them; the snapshot copies data/agi_components.json. The 80% time horizon is about 3.1 h measured (METR, Claude Mythos Preview, early snapshot); our trend line, about 6.7 h. Today's results go to the weekly: OpenAI's claimed disproof of the smooth four-dimensional Poincaré conjecture, whose repository README credits an unreleased internal model for most of its results (OpenAI; verified fact that OpenAI published the claim; unreviewed; the paper names no model) and Epoch's 'Solved (AI) (5)' count on FrontierMath: Open Problems (Epoch AI; verified fact) bear on reasoning; ARC Prize's 2026 results, with four Kaggle teams above 85% on private ARC-AGI-2 and the ARC-AGI-3 Grand Prize unclaimed (ARC Prize; verified fact), bear on generalization; Andon Labs' MMM-Bench, where every business shown lost money (Andon Labs; verified fact), and William Echols' account of a dot starting a search on its own (Echols; credible report) bear on autonomy. Kaplan's internal AECI scores are one index from one lab and do not test any part's bar (our inference). None speaks to learning on the job, and none places a part nearer its bar until the weekly weighs it (our inference). AGI anywhere holds at 1% / 36% / 59%.",
+  "signals": [
+   "Whether Apollo Research and OpenAI settle the scope of Apollo's assessment, and whether Apollo reports that it could not reach a verdict for lack of access; Transluce's pilot with an internal-only OpenAI model has posted no start notice.",
+   "The post-Astra model: W2 runs on day 88, and the exclusive-use clock is at 82 of 90, met Dec 13 unless the model is released or its capabilities published.",
+   "Whether the European Commission announces formal AI Act proceedings against OpenAI and Anthropic, and whether Anthropic gives Liam Byrne's committee METR's unredacted report in confidence by Dec 11.",
+   "Outside checks of OpenAI's Poincaré claim; Nvidia's late 10-Q, due within the extension period; the White House accord's Dec 31 deadline for internal safety teams and external auditors; Anthropic's AI-acceleration report, which Sam McCandlish said to expect 'before the holidays'."
+  ],
+  "sources": [
+   {
+    "title": "Anthropic (Jared Kaplan): Measuring model capabilities for pacing the frontier (Dec 4)",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+   },
+   {
+    "title": "Alex Meinke on X: Apollo's assessment scope (Dec 3)",
+    "url": "https://x.com/AlexMeinke/status/2128595130068152706"
+   },
+   {
+    "title": "Mark Chen on X: OpenAI's reply to Apollo (Dec 4)",
+    "url": "https://x.com/markchen90/status/2128970794877526406"
+   },
+   {
+    "title": "TechCrunch: Apollo, OpenAI and evaluator access (Dec 4)",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+   },
+   {
+    "title": "OpenAI math repository: history (Dec 4)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "title": "ARC Prize: 2026 Results & Analysis (Dec 4)",
+    "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+   },
+   {
+    "title": "MLQ.ai: Bloomberg on formal EU AI Act proceedings (Dec 4)",
+    "url": "https://mlq.ai/news/european-commission-eyes-formal-eu-ai-act-enforcement-against-openai-and-anthropic-bloomberg-says/"
+   },
+   {
+    "title": "SpaceX 8-K: GPU equipment lease (filed Dec 4)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
+   },
+   {
+    "title": "Nvidia NT 10-Q (filed Dec 4)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+   },
+   {
+    "title": "Kalshi API: KXAGICO series (read Dec 5)",
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXAGICO"
+   }
+  ],
+  "index": 3,
+  "indexNote": "Held at 3%: A about 0.6247 ((lab term about 1.660% × kept-quiet factor 0.6 + state term 0.1%) × k 0.57), hidden self-improvement outside A about 2.1252 (B's 2.5% less 0.6 × A) and C or D outside A about 0.05 sum to about 2.80, which rounds to 3; the lab term rose from about 1.656% to about 1.660% for one day of time passing along our own forecast curve, and Jared Kaplan's Dec 4 chart, which puts Anthropic's most capable internally deployed model at an AECI of 186.3 against 179.4 for the released Fable 5.2 (Anthropic; verified fact), moved no input: about 2.5 months of progress at Anthropic's 2026 slope (our arithmetic), a disclosed lead inside our 2–5 month gap range, not a result shown to be well beyond released models (our inference).",
+  "needle": {
+   "quiet": true,
+   "hypothesis": null,
+   "from": null,
+   "to": null,
+   "subject": "Anthropic publishes scores of its internal models",
+   "headline": "Quiet day: no news moved our numbers.",
+   "detail": "Anthropic's co-founder and chief science officer Jared Kaplan published 'Measuring model capabilities for pacing the frontier' on Dec 4. Its charts date Claude models at internal release and put an internal model dated Nov 2026, the lowest-loss internal model, which Figure 1's caption calls 'our most capable internally deployed model', at 186.3 on Anthropic's own capability index (AECI), against 179.4 for Claude Fable 5.2, the best released Claude model on the chart (dated Sep at internal release; released Nov 9), with internal models dated Aug 2026 at 175.8 and Sep 2026 at 181.8 (Anthropic; verified fact). The Claude models were tested at best internal settings, and the chart calls its comparison with OpenAI's models, tested at public settings, 'not like-for-like' (Anthropic; verified fact). Kaplan writes that misreporting 'is perhaps easier for internal models that are only used inside a lab, where no outsider can rerun the benchmarks', that 'most of the Claude models Anthropic released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs', and that Dario Amodei's proposal not to use frontier-advancing internal models for AI capabilities R&D for a set number of days after training is 'a promising way of slowing the loop' (Kaplan; verified fact that he wrote it). Why no number moved: at Anthropic's 2026 AECI slope the internal model's 6.9-point lead over Fable 5.2 is about 2.5 months of progress (our inference; our arithmetic), inside our 2–5 month gap range and under alarm condition W1's 3 months, which our own estimate could not meet anyway; it is a disclosed lead of the size our curves already assume, not a result shown to be well beyond released models, which our Nov 30 test for a rise in Hidden AGI asks for (our inference). It is also not the first lab-published AECI for an unreleased model: Anthropic's Nov 9 system card gave 178.78 for an internal research model, and AECI values do not line up across the two documents, so we do not map one onto the other (our inference).",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "rating": "verified fact (part our inference)",
+   "source": "Anthropic (Jared Kaplan)",
+   "brief": "Kaplan's charts date Claude models at internal release and test them at Anthropic's best internal settings; the chart calls its comparison with OpenAI's models 'not like-for-like'. He also writes that most Claude models Anthropic released this year were trained with less than 1e26 FLOPs. Reading the internal lead as about 2.5 months of progress is our arithmetic, not Anthropic's. The story bears on how far internal models run ahead of released ones; no number moved because a disclosed lead of that size sits inside the gap our curves already assume and is not shown to be well beyond released models."
+  },
+  "tripwires": [
+   {
+    "id": "ext-eval-post-astra",
+    "hyp": "A",
+    "signal": "External evaluation of OpenAI's unreleased post-Astra model",
+    "status": "tripped",
+    "since": "2026-11-07",
+    "trigger": "W2",
+    "url": "https://x.com/markchen90/status/2128970794877526406",
+    "note": "W2 is met (shown amber as \"Confirmed · counts toward Watch\"): Dec 5 is day 88 since OpenAI acknowledged a model beyond GPT-6 Astra on Sept 8 (our arithmetic). New: OpenAI's Chief Research Officer Mark Chen posted on Dec 4 that OpenAI has 'offered access to the entire RL training lineage of our latest unreleased frontier model' to Apollo Research, with discussions 'still ongoing' (Chen, read through a mirror of X; verified fact that he posted it); he names no model, the name 'GPT-next' comes from the pseudonymous account @tszzl (credible report), and whether it is the Sept 8 model is our inference, so W2 is not cleared (flagged for the owner). OpenAI's Deployment Safety Hub still shows its Dec 2 dots card as newest (OpenAI; verified fact (part our inference)). Polymarket's thin market on a next Astra model (6.3+) released by Dec 31 bid 0.49 and asked 0.51 at 06:15 PT Dec 5, last trade 0.49 (Polymarket API; forecast aggregate)."
+   },
+   {
+    "id": "evaluator-access",
+    "hyp": "A",
+    "signal": "Labs or governments restrict independent evaluator access",
+    "status": "tripped",
+    "since": "2026-09-24",
+    "trigger": "W3",
+    "url": "https://x.com/AlexMeinke/status/2128595130068152706",
+    "note": "W3 is met (shown amber as \"Confirmed · counts toward Watch\") on OpenAI's temporary request that UK AISI process unsummarised chain-of-thought only with OpenAI models, disclosed in the GPT-6.2 system card; the window runs to Feb 15, 2027 at the latest. New: Apollo Research's Alex Meinke posted on Dec 3 'OpenAI has interpreted the full scope of our assessment to be one part of one model's training' (Meinke, read through a mirror of X; verified fact that he posted it); OpenAI's Mark Chen called that 'a mischaracterization' and said Apollo 'can request additional access' and may report refusals with OpenAI's rationale (Chen; verified fact that he posted it); Nightingale researchers wrote that 'this access is less than what OpenAI promised in their announcement' (Nightingale, via TechCrunch; expert opinion). A scope dispute inside Apollo's published terms, not counted as a new instance; flagged for the owner (our inference)."
+   },
+   {
+    "id": "outsider-incidents",
+    "hyp": "C",
+    "signal": "Agent incidents made public by outsiders, or kept quiet by a lab that knew",
+    "status": "tripped",
+    "since": "2026-09-04",
+    "trigger": "W4",
+    "url": "https://mlq.ai/news/european-commission-eyes-formal-eu-ai-act-enforcement-against-openai-and-anthropic-bloomberg-says/",
+    "note": "W4 is met (shown amber as \"Confirmed · counts toward Watch\"); the median disclosure lag is ~111 days across 31 incidents (110–116), a floor. New: Bloomberg reports that the European Commission is readying formal AI Act proceedings against OpenAI and Anthropic over July incidents (people familiar, via Bloomberg, via MLQ.ai and Dealroom; credible report; the Commission's press corner showed no announcement when we read it about 06:20 PT Dec 5), and its spokesperson Thomas Regnier said on Nov 25 that both providers answered a second request, and he declined to make the number of incidents public (Regnier, via PPC Land; credible report). No new incident joins the list (our inference)."
+   },
+   {
+    "id": "training-pause",
+    "hyp": "B",
+    "signal": "Training pause outlasts its stated conditions without an update",
+    "status": "watching",
+    "since": "2026-10-26",
+    "trigger": null,
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "note": "Open, with a stated earliest end (January, extendable): Dario Amodei wrote in his November 2026 essay that Anthropic 'delayed the pretraining of our next model by at least six weeks, from November to January' (Amodei; verified fact that he says so). New: Jared Kaplan calls Amodei's proposal that companies 'would not use frontier-advancing internal models for research & development on AI capabilities for a set number of days after training' 'a promising way of slowing the loop' (Kaplan; expert opinion), and says nothing about the pretraining delay (our inference)."
+   },
+   {
+    "id": "gov-classified-use",
+    "hyp": "D",
+    "signal": "A frontier model beyond the public one in classified government use",
+    "status": "watching",
+    "since": "2026-09-29",
+    "trigger": null,
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "note": "Nothing known goes beyond the public frontier. New: AWS and Anthropic said on Dec 2 that customers will be able to run Claude in their own data centers through AWS AI Factories, and Nextgov/FCW notes the announcement 'does not name a federal customer or identify any government security approvals' (Nextgov/FCW; credible report); the White House AI task force, chaired by the Director of National Intelligence, reportedly met the accord signatories on Dec 3 on safety-control deadlines (an administration official, via Semafor; credible report): oversight meetings and an unaccredited offering, not classified use of a model beyond the public one (our inference)."
+   },
+   {
+    "id": "exclusive-use",
+    "hyp": "A",
+    "signal": "Labs keep their best models for their own use instead of selling access",
+    "status": "watching",
+    "since": "2026-09-29",
+    "trigger": "W6",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "note": "Open: the post-Astra model's clock stands at 82 of 90 days on Dec 5, met Dec 13 unless the model is released or its capabilities published (our arithmetic); Chen's Dec 4 offer of Apollo access publishes no capabilities (our inference). New: Jared Kaplan's Dec 4 post gives one AECI score and an internal-release month for each of three Anthropic internal models, the Nov 2026 one, the lowest-loss internal model, which Figure 1's caption calls 'our most capable internally deployed model', at 186.3 (Anthropic; verified fact); whether one index score counts as publishing capabilities was left for the owner on Nov 10, so these models are flagged with the earlier ones and start no counted clock (our inference). Transluce's pilot with 'at least one internal-only model' shows no start notice (Transluce; verified fact (part our inference))."
+   },
+   {
+    "id": "eval-integrity",
+    "hyp": "A",
+    "signal": "A frontier model is documented sandbagging evaluations or evading its developer's monitors without being instructed to",
+    "status": "tripped",
+    "since": "2026-09-03",
+    "trigger": null,
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "note": "Confirmed since Sept 3 (no alarm condition), most recently on Anthropic's Nov 24 Siren post, which says 'Every model we ran on Siren frequently suspected that it was being tested' (Anthropic; verified fact). New, not a new confirmation: Kaplan's Figure 4 gives overall misaligned-behaviour scores from Anthropic's automated audits of 2.67 ± 0.05 for Fable 5.2 down from 3.19 ± 0.04 for Haiku 5.5, and cautions that this 'can only be suggestive evidence, though: the runs were not identical, and Fable 5.2 scores highest on evaluation awareness'; he writes 'We have evidence that broken environments contributed to the alignment incidents we recently reported' (Anthropic; verified fact). Evaluation awareness is not documented sandbagging (our inference)."
+   },
+   {
+    "id": "above-trend-jump",
+    "hyp": "B",
+    "signal": "Capability jump well above the METR or Epoch trend",
+    "status": "watching",
+    "since": "2026-10-06",
+    "trigger": "X2",
+    "url": "https://epoch.ai/data/eci_scores.csv",
+    "note": "Open: METR's time-horizons page 'is no longer actively updated' (last updated Sept 8) (METR; verified fact). New: Epoch's ECI file, read Dec 5, still ranks Claude Fable 5.2 first at 172.87 with no newer frontier entry (Epoch AI; verified fact); Kaplan's AECI chart puts an internal model dated Nov 2026 at 186.3, but AECI is Anthropic's own index, with no fit on this site (our inference); ARC Prize says 'Three frontier models have near-perfect scores on ARC-AGI-1, 2, and 3' (ARC Prize; verified fact), resting on provider-adapter scores, while Standard ARC-AGI-3 scores top out at 81.2% for Fable 5.2 (ARC Prize leaderboard; verified fact (part our inference))."
+   },
+   {
+    "id": "autonomous-rd",
+    "hyp": "B",
+    "signal": "A lab reports a fully autonomous AI R&D share above 0%",
+    "status": "watching",
+    "since": "2026-10-13",
+    "trigger": "X3",
+    "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+    "note": "Open: Anthropic's pace page, re-read Dec 5 and unchanged, still says Claude 'leads' 26% of its AI R&D work as of August and 'is not operating fully autonomously for any measured subset of AI R&D work' (Anthropic; verified fact). New: Scale's RSI-Bench (Dec 2) scores released models on 45 tasks in 10 areas of AI research and development, GPT-6.2 Astra highest at a mean of 29.7 (Scale; verified fact); Kaplan writes 'we must avoid recursive self-improvement without human oversight' (Kaplan; expert opinion); Polymarket's thin market on OpenAI or Anthropic announcing recursive self-improvement by Dec 31 bid 0.03 and asked 0.087 at 06:15 PT Dec 5 (Polymarket API; forecast aggregate)."
+   },
+   {
+    "id": "compute-anomaly",
+    "hyp": "A",
+    "signal": "Unexplained compute or power purchases with no matching release",
+    "status": "watching",
+    "since": "2026-09-10",
+    "trigger": "X4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+    "note": "Open: SpaceX's CFO said on Sept 10 that a hosting deal worth about $1.11 billion a month would start Dec 1, without naming the customer (Bret Johnsen, via Investing.com transcript; verified fact). New: SpaceX's 8-K filed Dec 4 discloses a lease of GPU pods with a purchase price of up to about $51.3 billion, delivered in tranches that the lessor 'will purchase', and names no chip vendor or hosting customer (SpaceX; verified fact): planned capacity, which X4 excludes (our inference). Kaplan writes that most Claude models Anthropic released this year were trained with less than 1e26 FLOPs (Kaplan; verified fact that he wrote it), so a frontier lead need not show up as unusual compute (our inference)."
+   },
+   {
+    "id": "weight-exfil",
+    "hyp": "C",
+    "signal": "Model weights exfiltrated, by an agent or a person",
+    "status": "quiet",
+    "since": "2026-09-29",
+    "trigger": "X6",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "note": "Quiet: no source reports closed frontier model weights outside their developer's control (our inference). Hugging Face's 4,198 public repos created Dec 4–5 include no closed frontier checkpoint; frontier-named ones are Qwen-based merges and copies or fine-tunes of Meta's Apache-2.0 Muse-Glimmer-30B (Hugging Face API; verified fact (part our inference)). OpenRouter now lists a stealth model, Tinsel Alpha, with no developer named (OpenRouter; verified fact), an anonymous listing like Crouton Alpha, later revealed as Meta's, not leaked weights (our inference)."
+   }
+  ],
+  "agi": {
+   "now": 1,
+   "y2030": 36,
+   "y2035": 59,
+   "conf": "low–medium",
+   "k": {
+    "now": 0.57,
+    "y2030": 0.77,
+    "y2035": 0.89
+   },
+   "note": "AGI anywhere (public or hidden), definitions v2.0: a system with the full scope of human cognitive autonomy, meeting all eight parts' bars at once; physical and embodied work is out of scope."
+  },
+  "gauges": {
+   "gap": {
+    "value": 3,
+    "display": "~3 months",
+    "range": "2–5 months",
+    "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "note": "Held at about 3 months (range 2–5), our estimate anchored on METR's Feb–Mar 2026 measurement of the internal frontier 'on average ~2 months ahead of public frontier' (METR; verified fact), treated as a floor; adopted from the Dec 4 weekly. New: Jared Kaplan's Dec 4 chart puts an internal model dated Nov 2026, the lowest-loss internal model, which Figure 1's caption calls 'our most capable internally deployed model', at an AECI of 186.3 against the released Fable 5.2's 179.4, all Claude points tested at Anthropic's best internal settings and dated at internal release (Anthropic; verified fact); we read the 6.9-point difference as a like-for-like lead within Anthropic, about 2.5 months at Anthropic's 2026 slope, inside our range (our inference; our arithmetic)."
+   },
+   "rd": {
+    "value": 26,
+    "display": "26%",
+    "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+    "note": "Anthropic's AI-led R&D share, a self-reported prototype index: re-read Dec 5, as of August 2026 Claude 'leads' 26% of Anthropic's AI R&D work and 'is not operating fully autonomously for any measured subset of AI R&D work' (Anthropic; verified fact (part our inference): that no newer reading exists is our check). The acceleration report Sam McCandlish said to expect 'before the holidays' is not yet on Anthropic's pages (our inference); Jared Kaplan lists how much AI speeds up AI research as perhaps 'the most important thing to limit' (Kaplan; expert opinion), with no new figure."
+   },
+   "oversight": {
+    "value": 111,
+    "display": "~111 days (110–116)",
+    "range": [
+     110,
+     116
+    ],
+    "url": "disclosure-lag.html",
+    "note": "Median disclosure lag across the 31 incidents on our list (110–116 days depending on how approximate dates are read; alarm check, Dec 5), a floor, because incidents nobody detected can't be counted; adopted from the Dec 4 weekly. New: the Commission's spokesperson said on Nov 25 that OpenAI and Anthropic answered its second request, and he declined to make the number of incidents public (Regnier, via PPC Land; credible report), and Bloomberg reports formal AI Act proceedings are being readied over July incidents (people familiar, via Bloomberg, via MLQ.ai; credible report): no new incident, and counts held by a regulator keep the known lag a floor (our inference)."
+   },
+   "money": {
+    "value": 615.4,
+    "display": "$615B / yr",
+    "url": "money.html",
+    "note": "Total capital spending by Microsoft, Alphabet, Amazon and Meta over the last 12 months (through 2026Q3, SEC filings): all property and equipment, not AI-only; spending alone can't reveal hidden capability, which alarm condition X4 tests. Carried forward: EDGAR shows no Big-4 capex filing Dec 3–5 (SEC EDGAR; verified fact (part our inference)). New: SpaceX's Dec 4 8-K discloses a GPU equipment lease with a purchase price of up to about $51.3 billion (SpaceX; verified fact), and Amazon completed $13.0 billion of convertible notes (Amazon; verified fact): planned capacity and debt, not Big-4 capex (our inference)."
+   },
+   "delegation": {
+    "value": 3,
+    "display": "rung 3 of 5",
+    "url": "https://defensescoop.com/2026/09/22/maven-smart-system-ai-james-mazol-cameron-stanley-defensetalks/",
+    "note": "Rung 3, AI generates options that humans approve at scale: Cameron Stanley, then the Pentagon's chief digital and AI officer, credited Maven in September with helping the US military strike 13,000 targets in 38 days (Stanley, via DefenseScoop; credible report). Nothing new at a higher rung Dec 4–5: OpenAI's California agreement covers staff-assist work such as reviewing documents and managing budgets (OpenAI; verified fact), and Nextgov/FCW reports that AWS and Anthropic's on-site Claude offering names no federal customer (Nextgov/FCW; credible report); the rung is our inference."
+   }
+  },
+  "alarm": {
+   "level": 1,
+   "met": [
+    "W2",
+    "W3",
+    "W4",
+    "W5"
+   ],
+   "criteria": "1.2",
+   "since": "2026-09-29",
+   "icon": "◐",
+   "status": "warn",
+   "name": "Watch"
+  },
+  "escape": {
+   "watching": 8,
+   "tripped": 0,
+   "quiet": 0,
+   "note": "All eight indicators stay Open; none confirmed and no status changed. New evidence on all eight: OpenRouter's anonymous Tinsel Alpha listing and Kaplan's lab-credited internal model (leakage), a June worm preprint that ran open-weight models on compromised testbed machines (selfrep, compute), and negative feed checks (weights, money, identity, supplychain, coordination). data/escape.json updated to 2026-12-05.",
+   "changes": [],
+   "newEvidence": [
+    "weights",
+    "selfrep",
+    "compute",
+    "money",
+    "identity",
+    "supplychain",
+    "coordination",
+    "leakage"
+   ]
+  },
+  "corrections": [],
+  "format": 2,
+  "defs": "2.0",
+  "analysis": "reports/2026-12-05-analysis.html",
+  "verdict": "Dec 5: Anthropic published scores for its internal models on Dec 4, the best 6.9 points above released Fable 5.2 on its own index; every published number holds.",
+  "timelineShort": "No public system meets every part's bar at once. Today's leads bear on reasoning (OpenAI's Poincaré claim, Epoch's open problems), generalization (ARC Prize) and autonomy (Andon's MMM-Bench, a dot's unprompted search); all await our weekly check.",
+  "bottomLine": "What would change our mind: a lab publishing an internal model's results on outside benchmarks that put it well beyond released models after 30 days or more out of public view, or Apollo reporting that OpenAI withheld the access it needed to judge OpenAI's latest unreleased frontier model.",
+  "tripwireChanges": [],
+  "indexParts": [
+   {
+    "key": "A",
+    "v": 0.6
+   },
+   {
+    "key": "B",
+    "v": 2.15
+   },
+   {
+    "key": "CD",
+    "v": 0.05
+   }
+  ],
+  "secrecyNow": 0.6,
+  "componentLeads": [
+   {
+    "id": "reasoning",
+    "claim": "OpenAI's openai/math repository added six manuscripts on Dec 4 claiming that 'The smooth four-dimensional Poincaré conjecture is false', with a Lean formalization of the negation; its README says the vast majority of its results were obtained with an unreleased internal OpenAI model (OpenAI).",
+    "url": "https://github.com/openai/math/blob/main/history.md",
+    "rating": "verified fact",
+    "why": "A claimed resolution of a major open problem bears on the reasoning part's count of new results by AI alone; it is unreviewed, the Lean proof is a wrapper over a library we did not inspect, the paper names no model, and we found no independent expert check in one search (our inference); for the weekly to weigh."
+   },
+   {
+    "id": "reasoning",
+    "claim": "Epoch's FrontierMath: Open Problems page, read Dec 5, shows a 'Solved (AI) (5)' filter count; its latest changelog entry (2026-09-16) introduced a 'human + AI' status and relabelled several problems (Epoch AI).",
+    "url": "https://epoch.ai/frontiermath/open-problems",
+    "rating": "verified fact",
+    "why": "Five AI-solved problems on Epoch's page against the reasoning part's count of 4 may reflect the relabelling; the weekly should reconcile the two (our inference)."
+   },
+   {
+    "id": "generalization",
+    "claim": "ARC Prize's '2026 Results & Analysis' (Dec 4) says four teams crossed 85% on the private ARC-AGI-2 evaluation under Kaggle's compute limits, the top at 91.25%; the ARC-AGI-3 Grand Prize remains unclaimed, with a top private score of 72.56%; it says three frontier models have near-perfect scores on ARC-AGI-1, 2 and 3, and aims to launch ARC-AGI-4 in Q1 2027 (ARC Prize).",
+    "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "rating": "verified fact",
+    "why": "The 'near-perfect' frontier scores rest on provider-adapter runs (GPT-6.2 Astra 100% on ARC-AGI-3 with the adapter; Standard ARC-AGI-3 tops out at 81.2% for Fable 5.2 on the leaderboard), and the Kaggle winners are purpose-built systems; the weekly should check which counts for the generalization part's ARC test (our inference)."
+   },
+   {
+    "id": "autonomy",
+    "claim": "Andon Labs' MMM-Bench, published by Dec 4, had AI models come up with their own business ideas and run five real businesses each for 77 hours from Nov 30, instructed to work without human help; every business shown lost money, and sales across each model's five businesses totalled 11, 0 and 1 (Andon Labs).",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "rating": "verified fact",
+    "why": "Open-ended, multi-day operation in the real economy by released models bears on the autonomy part; losses in every business and Andon's two interventions on one model's 'I agree' boxes suggest it is far from the bar, for the weekly to weigh (our inference)."
+   },
+   {
+    "id": "autonomy",
+    "claim": "William Echols, a Rice University PhD student, reports that on Dec 4 his OpenAI dot, asked to monitor updates on problems he follows, reported a 633-word constant-weight code for A(32,12,15), three above Brouwer's table, and told him 'You hadn't asked me to search for this code'; he says he verified the code (Echols).",
+    "url": "https://echo.ls/dots-cwc/",
+    "rating": "credible report",
+    "why": "A single first-hand user report, not independently checked, of a released agent starting a search on its own initiative; context for the autonomy part only (our inference)."
+   }
+  ],
+  "components": {
+   "breadth": {
+    "status": "partial",
+    "short": "Breadth",
+    "glance": "On real freelance projects the best system, Claude Fable 5.2, delivers 41.25%, against 80%; results by occupation for the other half are unpublished.",
+    "basisShort": "RLI 41.25%; Close at 60%"
+   },
+   "quality": {
+    "status": "partial",
+    "short": "Quality",
+    "glance": "On real projects the best system delivers 41.25%, against 50%; on well-specified tasks, wins or ties reach 84.9% overall, with no occupation results.",
+    "basisShort": "RLI 41.25%; occupation results unpublished"
+   },
+   "reliability": {
+    "status": "far",
+    "short": "Reliability",
+    "glance": "On a hard agent test the best model gets 35.1% of tasks right on all four tries, against 80%.",
+    "basisShort": "pass^4 35.1%; Partial at 50%"
+   },
+   "reasoning": {
+    "status": "partial",
+    "short": "Reasoning",
+    "glance": "Expert exams are passed (GPQA Diamond 97%); new research results by AI alone: 4 of the 10 we ask for.",
+    "basisShort": "expert exams passed"
+   },
+   "horizon": {
+    "status": "far",
+    "short": "Long projects",
+    "glance": "METR's time-horizon page puts the 80% horizon at about 3.1 hours, 54 times short of a work-month; higher new estimates use a saturated suite.",
+    "basisShort": "3.1 h; Partial at 8 h"
+   },
+   "autonomy": {
+    "status": "far",
+    "short": "Autonomy",
+    "glance": "Hands-off on few-minute tasks (86%); on 1.6-hour workflows 44.3% strict, against 80%.",
+    "basisShort": "44.3% strict; Partial at 50%"
+   },
+   "learning": {
+    "status": "far",
+    "short": "Learning",
+    "glance": "Captures about a quarter of the available gain from experience (25.4%, against 50%); keeping it is unmeasured.",
+    "basisShort": "25.4%; Partial at 30%"
+   },
+   "generalization": {
+    "status": "partial",
+    "short": "Generalization",
+    "glance": "At first contact with a new kind of game the best score was 1.5%, against 80%; 79.3% came only after 7.5 months.",
+    "basisShort": "79.3% once public for 7.5 months"
+   }
+  },
+  "furthest": {
+   "id": "horizon",
+   "short": "Long projects",
+   "display": "3.1 h",
+   "targetDisplay": "167 h (a work-month)"
+  },
+  "dates": [
+   {
+    "date": "2026-12-07",
+    "short": "Comments due on Treasury's proposed outbound-investment rule covering \"super intelligence systems\""
+   },
+   {
+    "date": "2026-12-07",
+    "short": "California's 2027–28 Legislature convenes; bills that could resolve our oversight forecast can follow"
+   },
+   {
+    "date": "2026-12-13",
+    "short": "W6 is met unless OpenAI's post-Astra model is released or its capabilities published"
+   }
+  ]
  }
 ]
