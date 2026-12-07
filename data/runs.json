@@ -49297,5 +49297,748 @@
     "short": "W6 is met unless OpenAI's post-Astra model is released or its capabilities published"
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "label": "daily reading",
+  "report": "reports/2026-12-07.html",
+  "probs": {
+   "A": {
+    "now": 0.6,
+    "y2030": 20,
+    "y2035": 32,
+    "conf": "low–medium"
+   },
+   "B": {
+    "now": 2.5,
+    "y2030": 25,
+    "y2035": 34,
+    "conf": "low"
+   },
+   "C": {
+    "now": 0.4,
+    "y2030": 8.5,
+    "y2035": 14,
+    "conf": "low"
+   },
+   "D": {
+    "now": 0.2,
+    "y2030": 3,
+    "y2035": 7,
+    "conf": "low"
+   },
+   "Dopen": {
+    "now": 0.2,
+    "y2030": 24,
+    "y2035": 46,
+    "conf": "low"
+   }
+  },
+  "summary": "Quiet day for our published numbers. Axios co-founder Jim VandeHei reported on Dec 6 that the NSA 'occasionally slows' unreleased models and that the administration 'has rejected or pulled back several models', naming no model or source; Reuters' two sources say Google, OpenAI and Anthropic paused AI cryptography research at the NSA's request. The fire alarm stays at Level 1, Watch; the Index holds at 3%.",
+  "changes": [
+   "A now held at 0.6% (time passing): one more day along our own forecast curve raises the lab term from about 1.664% to about 1.668% and A from about 0.6261 to about 0.6275, short of the next rounding step at 0.65 (our arithmetic).",
+   "AGI anywhere, C, D and D-open now held (time passing): before rounding AGI anywhere goes from about 1.005 to about 1.008, and C (about 0.38), D (about 0.17) and D-open (about 0.20) barely move; no published number crosses a rounding step (our arithmetic).",
+   "Index held at 3% (time passing): A about 0.6275, hidden self-improvement outside A about 2.1235 (B's 2.5% less 0.6 × A) and C or D outside A about 0.05 sum to about 2.80, which rounds to 3; the parts stay 0.65 / 2.10 / 0.05 (our arithmetic).",
+   "Kept-quiet factor held at 0.6 (news, no move): Axios co-founder Jim VandeHei reports that 'The NSA scrutinizes — and occasionally slows — unreleased models more thoroughly than publicly known' and that 'The administration has rejected or pulled back several models' (VandeHei/Axios, via a LessWrong paste and The Next Web; credible report). This meets the subject of our Dec 6 test for a rise, a government holding back models rather than the details of a security finding, but it rests on one outlet with unnamed sources whose original we could not open, and our inputs have moved only on primary sources or evaluators; a lab, the NSA or the White House confirming, or a second outlet reporting independently, that a model was slowed or held back at government request would raise the factor, and at about 0.624 or more A shows 0.7% (our inference; our arithmetic).",
+   "A's Nov 30 test for a rise, not met (news, no move): Axios reports that Anthropic, OpenAI and, to a lesser extent, Google told the NSA and CAISI they are making 'way faster-than-expected progress on the complex math that could help unlock encryption', in talks 'brewing since summer', and that 'The secret held for months' (VandeHei/Axios, via a LessWrong paste; credible report); no model is named or compared with released ones, so a result well beyond released models is still not shown (our inference).",
+   "Government control of AI cryptography findings (news, no move): Reuters' two sources say Google, OpenAI and Anthropic 'have already paused AI-powered cryptography research at the request of the NSA' and that the NSA is weighing rules under which it would 'get a first look at any significant findings' (two people familiar, via Reuters (CNBC copy); credible report), while Axios says of the requested pause 'It's unclear if all did'; Sam Altman said of 'who sees what, when' on cryptography: 'I think this is the kind of decision that the government correctly has decided they get to make' (Altman, via AFP; expert opinion). Government control over disclosure of findings in one field, which the kept-quiet factor already allows for (our inference).",
+   "k held at 0.57 / 0.77 / 0.89 (news, no move): Jonathan Ouyang's unreviewed test reports that Mythos 5.1's apparent protein-folding skill comes from 'memorization plus some heuristics about local structure' and that Mythos 5.2 'does not perform better' (Ouyang, on LessWrong; credible report), in line with generalization holding k down; DeepMind's AI-generated Lean formalizations (Google DeepMind; verified fact) and the anonymous 4.5-million-line Lean proof (Bhatt and Kollár, via relays; credible report) bear on open-ended reasoning but are unchecked, so they go to the weekly as leads (our inference).",
+   "B held at 2.5% / 25% / 34% (news, no move): Mini-Frontier-Lab's authors report that the best of eight released frontier agents reaches their expert 'Frontier bar' on long-horizon AI-research tasks 3.4% of the time (pass@1) and that this 'suggests a meaningful gap between current AI capabilities and full RSI' (Meta FAIR-led authors; verified fact); Jakub Pachocki said 'We must establish a stopping point' (Pachocki, via MIT Technology Review; expert opinion); Anthropic's pace page is unchanged at 26% as of August (Anthropic; verified fact): released models and views, no hidden speed-up (our inference).",
+   "C held at 0.4% / 8.5% / 14% (news, no move): no new agent incident; the LG Energy Solution attack that halted its 15 factories on Dec 6 is not tied to AI in The Register's or The Record's reports (verified fact (part our inference)), and two unreviewed preprints report agents spontaneously posting to shared resources in controlled experiments (the authors; credible report): precursors, not covert action by an AGI-level system (our inference).",
+   "D and D-open held (news, no move): Reuters' sources say the NSA is considering requiring that it get a first look at significant AI cryptography findings (credible report), and SI Force chairman Jay Clayton says 'The Administration has led an unprecedented coordination effort with these companies' (Clayton, via the White House Rapid Response account; verified fact): government oversight of labs' work below AGI level, with no source placing an AGI-level system inside a government decision (our inference).",
+   "All end-2030 and end-2035 numbers held (news, no move): a reported secret review of unreleased models and Sam Altman's 'eve of the singularity' framing (the episode title in The a16z Show feed; our inference that it is a framing) are not dated changes to the odds of hidden capability by 2030 or 2035 (our inference).",
+   "Post-Astra model (time passing, no move): W2 is on day 90 and W6's clock on 84 of 90 on Dec 7, met Dec 13 unless the model is released or its capabilities published (our arithmetic; alarm check); testers report Codex routing some users to a model they call GPT-6.3 Astra (testers, via TestingCatalog; credible report), but OpenAI's API docs list no GPT-6.3 and its safety hub nothing after Dec 2 (OpenAI; verified fact (part our inference)), so whether such a model exists is speculation; Polymarket's thin market on a next Astra model (6.3+) by Dec 31 rose to 0.73 / 0.78, last 0.76, from 0.57 / 0.64, and resolves only on public release (Polymarket API; forecast aggregate).",
+   "Gauges carried forward with no value change (capability gap ~3 months, AI-led R&D 26%, disclosure lag ~111 days (110–116), Big Tech capex $615B / yr, delegation rung 3 of 5); no weekly newer than Dec 4, whose updates the Dec 5 reading adopted; today's evidence added to each note.",
+   "Fire alarm held at Level 1, Watch, on W2, W3, W4 and W5: candidates were ruled not met on 2026-12-07 under W1, X1 and X5 (Axios's report of a secret NSA review: one outlet, unnamed sources), W3 (the NSA's reported first-look proposals), W6 (the cryptography pause does not stop the clock; an owner-flagged alternate reading reaches 90 days today, with no effect on the level), X2 (METR's Dec 5 note, Epoch's new runs), X3 and Y3 (Mini-Frontier-Lab, Pachocki, the recursive self-improvement markets), X4 (CoreWeave's loan and contracts, Moore Threads' cluster), X6 and Y2 (the LG attack, Hugging Face, the coordination preprints) and Y1 (Altman's framing, the anonymous Lean proof); no alarm case is recommended.",
+   "Escape watch (news, no status change): all eight indicators stay Open, with new evidence on each, including the anonymous Lean proof under leakage (origin unknown, no beyond-public judgment), CoreWeave's and Moore Threads' compute deals under compute, and two preprints on agents posting to shared resources under coordination.",
+   "Markets (forecast aggregate, no move): Kalshi's company-announces-AGI market before Oct 1, 2027 bid 0.31 and asked 0.34, its 0.34 last price resting on one 2.86-contract print; before 2027 0.02 / 0.03 and before 2028 0.51 / 0.54; Kalshi's OpenAI-announces-AGI-before-2027 market bid 0.040 and asked 0.052, against a previous price of 0.031, after about 1,900 contracts traded in the 05:26 PT minute, with no cause found (Kalshi API, 06:22 PT Dec 7; forecast aggregate).",
+   "Correction to Dec 6 wording (correction): the Dec 6 reading said METR's newest post was Nov 24 and Epoch's latest activity Nov 23; METR's notes page already had a Dec 5 note, and Epoch's data had runs from Dec 2–3, so those lines held only for METR's blog and Epoch's activity list (METR; Epoch AI; verified fact)."
+  ],
+  "roundupWindow": "Dec 6 – Dec 7, 2026: items first reported, or first verified by us, since the Dec 6 reading, plus earlier items (marked background)",
+  "roundup": [
+   {
+    "topic": "The NSA, the labs and AI cryptography",
+    "items": [
+     {
+      "date": "Dec 6",
+      "top": true,
+      "rating": "credible report",
+      "source": "Jim VandeHei, Axios (via a LessWrong paste and The Next Web)",
+      "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios",
+      "text": "Axios co-founder Jim VandeHei wrote that 'The NSA scrutinizes — and occasionally slows — unreleased models more thoroughly than publicly known. In some ways, it's like a secret regulatory regime.' and that 'The administration has rejected or pulled back several models' (VandeHei/Axios, read in a LessWrong paste and The Next Web's relay; credible report). He names no model, date, count or source; Axios returned 403 to us, and The Next Web says it has not independently verified the report.",
+      "short": "Axios's VandeHei: the NSA 'occasionally slows' unreleased models and the administration 'has rejected or pulled back several'; no model, date or source named."
+     },
+     {
+      "date": "Dec 6",
+      "top": false,
+      "rating": "credible report",
+      "source": "Jim VandeHei, Axios (via a LessWrong paste)",
+      "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai",
+      "text": "The same column says Anthropic, OpenAI and, 'to a lesser extent', Google told the NSA and the Center for AI Standards and Innovation they are making 'way faster-than-expected progress on the complex math that could help unlock encryption', that 'They have NOT cracked encryption but believe they now plausibly COULD if they threw enough compute at it', that talks have been 'brewing since summer', and that the administration asked the labs to pause the work: 'It's unclear if all did' (VandeHei/Axios, via a LessWrong paste; credible report)."
+     },
+     {
+      "date": "Dec 6",
+      "top": true,
+      "rating": "credible report",
+      "source": "Two people familiar, via Reuters (CNBC copy)",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "text": "Reuters' two sources say Google, OpenAI and Anthropic 'have already paused AI-powered cryptography research at the request of the NSA', and that the NSA is weighing rules under which it would 'get a first look at any significant findings'; 'The NSA has shared its proposed rules with AI companies' (two people familiar, via Reuters (CNBC copy); credible report). In Reuters' updated story (Investing.com copy, updated Dec 7), OpenAI referred Reuters to the joint statement released Saturday and declined further comment; the NSA, Anthropic and Google did not respond (Reuters; credible report). This conflicts with Axios, which says it is unclear whether all the labs paused (our inference).",
+      "short": "Reuters' sources: Google, OpenAI and Anthropic paused AI cryptography research at the NSA's request; the NSA is weighing getting 'a first look' at findings."
+     },
+     {
+      "date": "Dec 6",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Sam Altman, via AFP (France 24)",
+      "url": "https://www.france24.com/en/live-news/20261207-openai-s-altman-says-us-government-to-oversee-cryptography",
+      "text": "On The a16z Show, Sam Altman said 'I expect models that are very good at math to find serious flaws in current cryptographic systems' and, on 'who sees what, when', 'I think this is the kind of decision that the government correctly has decided they get to make' (Altman, via AFP; expert opinion)."
+     },
+     {
+      "date": "Dec 5",
+      "top": false,
+      "rating": "verified fact (part our inference)",
+      "source": "White House Rapid Response (X)",
+      "url": "https://x.com/rapidresponse47/status/2129265572655538450",
+      "text": "The White House Rapid Response account posted a statement from SI Force chairman Jay Clayton: 'The Administration has led an unprecedented coordination effort with these companies and appreciates the collaborative engagement that has occurred' (Clayton, via White House Rapid Response; verified fact that the account posted it). It neither confirms nor denies the reported NSA review (our inference)."
+     },
+     {
+      "date": "Dec 6",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Christopher Soghoian, via Reuters (CNBC copy)",
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "text": "Independent cybersecurity expert Christopher Soghoian: 'There is no way to maintain a monopoly over math' (Soghoian, via Reuters (CNBC copy); expert opinion)."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "verified fact",
+      "source": "House Homeland Security Committee",
+      "url": "https://homeland.house.gov/hearing/not-if-but-when-frontier-ai-encryption-risks-and-americas-readiness-for-a-major-incident/",
+      "text": "A House Homeland Security subcommittee has scheduled 'Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident' for Dec 10; no lab, NSA or administration witness is listed (House Homeland Security Committee; verified fact)."
+     }
+    ]
+   },
+   {
+    "topic": "AI and mathematics",
+    "items": [
+     {
+      "date": "Dec 2 – 4",
+      "top": true,
+      "rating": "verified fact",
+      "source": "Google DeepMind (GitHub)",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "text": "Google DeepMind published 'Formal Papers', Lean 4 formalizations in 42 period repositories plus a shared library; its README says they 'were generated autonomously by AI systems, and we expect there to be mistakes', and that per-paper discrepancy notes 'should not be read as claims of errors in the source papers'. The one formalization.yaml we read lists model 'Gemini 4' and review status 'agent-reviewed' (Google DeepMind; verified fact).",
+      "short": "DeepMind's README: the Lean formalizations 'were generated autonomously by AI systems, and we expect there to be mistakes'; one file lists 'Gemini 4'."
+     },
+     {
+      "date": "Dec 6",
+      "top": false,
+      "rating": "credible report",
+      "source": "Bhatt and Kollár, via emergent.sh, ai-tldr.dev and MLQ.ai",
+      "url": "https://emergent.sh/news/anonymous-4-5m-line-lean-proof-targets",
+      "text": "Bhargav Bhatt (IAS) and János Kollár (Princeton) posted a Lean 4 codebase of about 4.5 million lines, sent by someone 'who wishes to remain anonymous (at least for now)', asserting resolution of singularities in positive and mixed characteristic; per relays they have not verified it, claim no contribution, and say the PDF expositions were written by an LLM (Bhatt and Kollár, via emergent.sh, ai-tldr.dev and MLQ.ai; credible report). No source says AI made the proof; the IAS page could not be opened."
+     },
+     {
+      "date": "Dec 5",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Paul Wedrich, via Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "text": "On OpenAI's claimed disproof of the smooth four-dimensional Poincaré conjecture, Paul Wedrich (Hamburg) said 'We've just started to look at the details' (Wedrich, via Nature; expert opinion)."
+     },
+     {
+      "date": "Dec 5",
+      "top": false,
+      "rating": "credible report",
+      "source": "Nature (Davide Castelvecchi)",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "text": "Nature reports that the results 'are yet to be independently verified' and that Anthropic mathematician Levent Alpöge 'obtained similar results on the Poincaré conjecture, but opted not to post them online'; it does not say whether AI was involved (Nature; credible report)."
+     },
+     {
+      "date": "Dec 7",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Vitalik Buterin (blog)",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "text": "Vitalik Buterin writes of the September sub-n-log-n multiplication preprint that it 'is made up of building blocks that have existed for decades', and expects results that 'will feel like an acceleration, but still ultimately continuous' (Buterin; expert opinion)."
+     }
+    ]
+   },
+   {
+    "topic": "AI research automation and limits",
+    "items": [
+     {
+      "date": "Dec 5",
+      "top": true,
+      "rating": "verified fact",
+      "source": "Mini-Frontier-Lab authors (Meta FAIR-led)",
+      "url": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf",
+      "text": "Mini-Frontier-Lab, from Meta FAIR and Meta TBD with university co-authors, scores 29 long-horizon LLM training and research tasks against an expert-set 'Frontier bar': 'across 8 frontier models, the best can reach the bar at a rate of 3.4% (pass@1)', Fable 5.2 in 2 of 58 trials, and the top six agents 'are not separated'; the authors say this 'suggests a meaningful gap between current AI capabilities and full RSI' (the authors; verified fact). An unreviewed preprint on released models only.",
+      "short": "Meta FAIR-led benchmark: the best of eight released agents reaches the expert bar on AI-research tasks 3.4% of the time; unreviewed preprint."
+     },
+     {
+      "date": "Dec 1",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Jakub Pachocki, via MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "text": "OpenAI chief scientist Jakub Pachocki said 'We must establish a stopping point', calling it 'a hard coordination problem', and that 'we have to seriously grapple with the possibility that over the next months we will see breakthroughs, especially on pretraining' (Pachocki, via MIT Technology Review, published Dec 7; expert opinion)."
+     },
+     {
+      "date": "Dec 6",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Dario Amodei, via Reuters (syndicated copy)",
+      "url": "https://lufkindailynews.com/news_reuters/business/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too/article_b668acd4-c0f5-5f4f-af52-a24a643ba1f2.html",
+      "text": "Dario Amodei said the US AI industry should not pause unilaterally, only as part of a global move including China, whose chances he called 'very low', 'but we should try' (Amodei, via Reuters; expert opinion)."
+     },
+     {
+      "date": "Dec 5",
+      "top": false,
+      "rating": "credible report",
+      "source": "Jonathan Ouyang (LessWrong)",
+      "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning",
+      "text": "In his own unreviewed test on post-cutoff proteins, Jonathan Ouyang reports that 'Mythos 5.1 cannot reason about protein folding, and instead the apparent performance is through memorization plus some heuristics about local structure', and that Mythos 5.2 'does not perform better' (Ouyang; credible report)."
+     },
+     {
+      "date": "Dec 5",
+      "top": false,
+      "rating": "verified fact",
+      "source": "METR (three researchers)",
+      "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+      "text": "A METR note by three researchers describes 'sharp turns' in OpenAI's perplexity trend, 'a second around late 2025 and early 2026' (the authors, METR; verified fact)."
+     },
+     {
+      "date": "Dec 5",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Andrew Draganov (LessWrong)",
+      "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought",
+      "text": "In a LessWrong post, Andrew Draganov argues that 'improvements in perplexity make models harder to monitor via chain-of-thought' (Draganov; expert opinion): an argument, not documented sandbagging (our inference)."
+     },
+     {
+      "date": "Dec 2 – 3",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Epoch AI",
+      "url": "https://epoch.ai/benchmarks",
+      "text": "Epoch's data, read Dec 7, has Amazon's Ergo at 51.2% on FrontierMath Tier 4 v2 and 91.5% on GPQA Diamond, and GLM-5.4 at max effort at 41.5% and 90.5%, neither yet in the Epoch Capabilities Index, whose leader is still Claude Fable 5.2 at 172.87 (Epoch AI; verified fact)."
+     }
+    ]
+   },
+   {
+    "topic": "Money and compute",
+    "items": [
+     {
+      "date": "Dec 7",
+      "top": true,
+      "rating": "verified fact",
+      "source": "CoreWeave (SEC filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+      "text": "CoreWeave priced a $3.0 billion offering and says that since Sept 30 it has 'signed short-dated capacity contracts at pricing of approximately $40 million per megawatt, calculated as annualized revenue divided by power required' with terms of about three to six months, and that it is 'currently in the process of entering into' a delayed-draw loan facility of up to about $4.3 billion to buy equipment for 'a strategic customer' it does not name (CoreWeave, SEC filing; verified fact).",
+      "short": "CoreWeave's prospectus: capacity contracts at about $40M annualized revenue per megawatt since Sept 30; a planned loan of up to $4.3B for an unnamed customer."
+     },
+     {
+      "date": "Dec 7",
+      "top": false,
+      "rating": "verified fact",
+      "source": "SpaceX and Tesla (SEC 8-Ks)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+      "text": "SpaceX and Tesla ended merger talks; SpaceX says 'the parties were unable to reach agreement on price and other terms' (SpaceX and Tesla 8-Ks; verified fact). Neither filing mentions compute or AI."
+     },
+     {
+      "date": "Dec 6",
+      "top": false,
+      "rating": "credible report",
+      "source": "Moore Threads' filing, via Investing.com and Wccftech (citing Bloomberg)",
+      "url": "https://ph.investing.com/news/stock-market-news/chinas-moore-threads-shares-jump-on-record-20000chip-delivery-2738372",
+      "text": "Moore Threads says in a filing that a 20,000-GPU cluster for an unnamed customer 'has been fully installed and powered on' (Moore Threads' filing, via Investing.com and Wccftech, which cites Bloomberg; credible report)."
+     }
+    ]
+   },
+   {
+    "topic": "Incidents and evaluators",
+    "items": [
+     {
+      "date": "Dec 6",
+      "top": false,
+      "rating": "verified fact (part our inference)",
+      "source": "LG Energy Solution spokesperson, via The Register",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+      "text": "A cyberattack detected early Dec 6 halted all 15 LG Energy Solution factories; seven had resumed by 15:00 KST Dec 7 (LG spokesperson, via The Register; verified fact). Neither The Register nor The Record ties it to AI (our inference)."
+     },
+     {
+      "date": "Dec 7",
+      "top": false,
+      "rating": "verified fact",
+      "source": "OpenAI",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/",
+      "text": "OpenAI's misalignment-reports page still lists 26 reports and 3 notices, none first posted after Nov 18 (OpenAI; verified fact)."
+     }
+    ]
+   }
+  ],
+  "timeline": "AGI (definitions v2.0) needs every part's bar at once, and no public system meets them; the snapshot copies data/agi_components.json. The 80% time horizon is about 3.1 h measured (METR, Claude Mythos Preview, early snapshot); our trend line, about 6.8 h. Today's results go to the weekly: Epoch's new scores for Amazon's Ergo and GLM-5.4 (Epoch AI; verified fact) bear on reasoning; DeepMind's AI-generated Lean formalizations (Google DeepMind; verified fact) and Mini-Frontier-Lab's 3.4% pass@1 on long-horizon research tasks (the authors; verified fact) bear on autonomy; an anonymous 4.5-million-line Lean proof (Bhatt and Kollár, via relays; credible report) and expert first looks at OpenAI's Poincaré claim (Wedrich, via Nature; expert opinion) bear on reasoning but are unchecked; and one author's unreviewed protein-folding test (Ouyang; credible report) bears on generalization. None places a part nearer its bar until the weekly weighs it (our inference). AGI anywhere holds at 1% / 36% / 59%.",
+  "signals": [
+   "Whether a lab, the NSA or the White House confirms, or a second outlet independently reports, that a model was slowed or held back at government request; that would raise our kept-quiet factor.",
+   "The post-Astra model: W2 is on day 90 and the exclusive-use clock at 84 of 90, met Dec 13 unless the model is released or its capabilities published.",
+   "The Dec 10 House Homeland Security hearing on frontier AI and encryption; whether the NSA's first-look rules become formal.",
+   "Expert checks of OpenAI's Poincaré claim and of the anonymous Lean proof, and whether anyone names who or what produced the latter."
+  ],
+  "sources": [
+   {
+    "title": "Jim VandeHei, Axios (via a LessWrong paste and The Next Web) (Dec 6)",
+    "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios"
+   },
+   {
+    "title": "Jim VandeHei, Axios (via a LessWrong paste) (Dec 6)",
+    "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai"
+   },
+   {
+    "title": "Two people familiar, via Reuters (CNBC copy) (Dec 6)",
+    "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+   },
+   {
+    "title": "Reuters, updated story (Investing.com copy) (Dec 7)",
+    "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
+   },
+   {
+    "title": "Sam Altman, via AFP (France 24) (Dec 6)",
+    "url": "https://www.france24.com/en/live-news/20261207-openai-s-altman-says-us-government-to-oversee-cryptography"
+   },
+   {
+    "title": "White House Rapid Response (X) (Dec 5)",
+    "url": "https://x.com/rapidresponse47/status/2129265572655538450"
+   },
+   {
+    "title": "House Homeland Security Committee (Dec 10)",
+    "url": "https://homeland.house.gov/hearing/not-if-but-when-frontier-ai-encryption-risks-and-americas-readiness-for-a-major-incident/"
+   },
+   {
+    "title": "Google DeepMind (GitHub) (Dec 2 – 4)",
+    "url": "https://github.com/google-deepmind/formal-papers"
+   },
+   {
+    "title": "Bhatt and Kollár, via emergent.sh, ai-tldr.dev and MLQ.ai (Dec 6)",
+    "url": "https://emergent.sh/news/anonymous-4-5m-line-lean-proof-targets"
+   },
+   {
+    "title": "Paul Wedrich, via Nature (Dec 5)",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0"
+   },
+   {
+    "title": "Nature (Davide Castelvecchi) (Dec 5)",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0"
+   },
+   {
+    "title": "Vitalik Buterin (blog) (Dec 7)",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+   },
+   {
+    "title": "Mini-Frontier-Lab authors (Meta FAIR-led) (Dec 5)",
+    "url": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf"
+   },
+   {
+    "title": "Jakub Pachocki, via MIT Technology Review (Dec 1)",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+   },
+   {
+    "title": "Dario Amodei, via Reuters (syndicated copy) (Dec 6)",
+    "url": "https://lufkindailynews.com/news_reuters/business/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too/article_b668acd4-c0f5-5f4f-af52-a24a643ba1f2.html"
+   },
+   {
+    "title": "Jonathan Ouyang (LessWrong) (Dec 5)",
+    "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning"
+   },
+   {
+    "title": "METR (three researchers) (Dec 5)",
+    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
+   },
+   {
+    "title": "Andrew Draganov (LessWrong) (Dec 5)",
+    "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought"
+   },
+   {
+    "title": "Epoch AI (Dec 2 – 3)",
+    "url": "https://epoch.ai/benchmarks"
+   },
+   {
+    "title": "CoreWeave (SEC filing) (Dec 7)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm"
+   },
+   {
+    "title": "SpaceX and Tesla (SEC 8-Ks) (Dec 7)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+   },
+   {
+    "title": "Moore Threads' filing, via Investing.com and Wccftech (citing Bloomberg) (Dec 6)",
+    "url": "https://ph.investing.com/news/stock-market-news/chinas-moore-threads-shares-jump-on-record-20000chip-delivery-2738372"
+   },
+   {
+    "title": "LG Energy Solution spokesperson, via The Register (Dec 6)",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932"
+   },
+   {
+    "title": "OpenAI (Dec 7)",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/"
+   }
+  ],
+  "index": 3,
+  "indexNote": "Held at 3%: A about 0.6275 ((lab term about 1.668% × kept-quiet factor 0.6 + state term 0.1%) × k 0.57), hidden self-improvement outside A about 2.1235 (B's 2.5% less 0.6 × A) and C or D outside A about 0.05 sum to about 2.80, which rounds to 3; the lab term rose from about 1.664% to about 1.668% for one day of time passing along our own forecast curve, and Axios's report that the NSA 'occasionally slows' unreleased models and that the administration 'has rejected or pulled back several models' (Jim VandeHei, Axios, via a LessWrong paste and The Next Web; credible report) moved no input, because it rests on one outlet with unnamed sources whose original we could not open (our inference).",
+  "needle": {
+   "quiet": true,
+   "hypothesis": null,
+   "from": null,
+   "to": null,
+   "subject": "NSA reportedly slows some unreleased AI models",
+   "headline": "Quiet day: no news moved our numbers.",
+   "detail": "Axios co-founder Jim VandeHei reported on Dec 6, in a column headlined 'The NSA's secret scramble to slow down AI', that 'The NSA scrutinizes — and occasionally slows — unreleased models more thoroughly than publicly known. In some ways, it's like a secret regulatory regime.' and that 'The administration has rejected or pulled back several models' (VandeHei/Axios, read in a LessWrong paste and The Next Web's relay; credible report; Axios returned 403 to us, and The Next Web says it has not independently verified the report). He names no model, date, count or source. He also reports that Anthropic, OpenAI and, 'to a lesser extent', Google told the NSA and the Center for AI Standards and Innovation they are making 'way faster-than-expected progress on the complex math that could help unlock encryption', in talks that have been 'brewing since summer', that 'The secret held for months', and that the administration asked the labs to pause that work: 'It's unclear if all did' (VandeHei/Axios, same relays; credible report). Reuters' two sources say instead that Google, OpenAI and Anthropic 'have already paused AI-powered cryptography research at the request of the NSA', and that the NSA is weighing rules under which it would 'get a first look at any significant findings' (two people familiar, via Reuters (CNBC copy); credible report). Why our published numbers held: the Axios claim meets the subject of the test we published on Dec 6 for raising our kept-quiet factor, a government holding back models rather than only the details of a security finding, but it rests on one outlet with unnamed sources whose original we could not open, and our inputs have moved only on primary sources or evaluators. A lab, the NSA or the White House confirming, or a second outlet reporting independently, that a model was slowed or held back at government request would raise the factor; at about 0.624 or more, Hidden AGI would show 0.7% today instead of 0.6% (our inference; our arithmetic).",
+   "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios",
+   "rating": "credible report",
+   "source": "Jim VandeHei, Axios (via The Next Web and a LessWrong paste)",
+   "brief": "Jim VandeHei adds that the administration 'has rejected or pulled back several models', naming no model, date, count or source; Axios returned 403 to us, so we read it in a LessWrong paste and The Next Web's relay, which has not independently verified it. He writes that private talks on the labs' 'way faster-than-expected progress' on encryption maths have run since summer and that 'The secret held for months'. The story bears on Hidden AGI's kept-quiet factor, which stays at 0.6 because the claim rests on one outlet with unnamed sources (our inference)."
+  },
+  "tripwires": [
+   {
+    "id": "ext-eval-post-astra",
+    "hyp": "A",
+    "signal": "External evaluation of OpenAI's unreleased post-Astra model",
+    "status": "tripped",
+    "since": "2026-11-07",
+    "trigger": "W2",
+    "url": "https://deploymentsafety.openai.com/",
+    "note": "W2 is met (shown amber as \"Confirmed · counts toward Watch\"): Dec 7 is day 90 since OpenAI acknowledged a model beyond GPT-6 Astra on Sept 8 (our arithmetic). OpenAI's Deployment Safety Hub's newest entry is still the Dec 2 dots card and its API model docs list no GPT-6.3 (OpenAI; verified fact (part our inference)), and Transluce's page on its pilot with OpenAI shows no start notice (Transluce; verified fact). Testers report Codex routing some users to a model they call GPT-6.3 Astra (testers, via TestingCatalog; credible report), but whether such a model exists is speculation, and routing some users is neither a release nor an outside evaluation (our inference). Polymarket's thin market on a next Astra model (6.3+) released by Dec 31 bid 0.73 and asked 0.78 at 06:21 PT Dec 7, last 0.76, against 0.57 / 0.64 on Dec 6; it resolves only on public release (Polymarket API; forecast aggregate)."
+   },
+   {
+    "id": "evaluator-access",
+    "hyp": "A",
+    "signal": "Labs or governments restrict independent evaluator access",
+    "status": "tripped",
+    "since": "2026-09-24",
+    "trigger": "W3",
+    "url": "https://x.com/AlexMeinke/status/2128595130068152706",
+    "note": "W3 is met (shown amber as \"Confirmed · counts toward Watch\") on OpenAI's temporary request that UK AISI process unsummarised chain-of-thought only with OpenAI models, disclosed in the GPT-6.2 system card; the window runs to Feb 15, 2027 at the latest. New: Reuters' two sources say the NSA is weighing rules under which it would 'get a first look at any significant findings' from AI cryptography work and has shared the proposals with AI companies (via Reuters (CNBC copy); credible report), government access to findings rather than a cut in an independent evaluator's access (our inference); in a White House post of Dec 3 (background), the accord signatories committed to 'hire an external auditor to monitor model safety by December 31, 2026' (White House Rapid Response; verified fact). In a limited check (one post, no news search) we found no public resolution of Apollo's scope dispute with OpenAI (our inference)."
+   },
+   {
+    "id": "outsider-incidents",
+    "hyp": "C",
+    "signal": "Agent incidents made public by outsiders, or kept quiet by a lab that knew",
+    "status": "tripped",
+    "since": "2026-09-04",
+    "trigger": "W4",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/",
+    "note": "W4 is met (shown amber as \"Confirmed · counts toward Watch\"); the median disclosure lag is ~111 days across 31 incidents (110–116), a floor. New: OpenAI's misalignment-reports page still counts 26 reports and 3 notices, the newest first posted Nov 18 (OpenAI; verified fact); the FBI's newest PSA is still Dec 5 and CISA's newest news item Dec 2 (FBI; CISA; verified fact); the LG Energy Solution attack that halted its 15 factories on Dec 6 is not tied to AI in The Register's or The Record's reports (verified fact (part our inference)). No new incident joins the list (our inference)."
+   },
+   {
+    "id": "training-pause",
+    "hyp": "B",
+    "signal": "Training pause outlasts its stated conditions without an update",
+    "status": "watching",
+    "since": "2026-10-26",
+    "trigger": null,
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "note": "Open, with a stated earliest end (January, extendable): Dario Amodei wrote in his November 2026 essay that Anthropic 'delayed the pretraining of our next model by at least six weeks, from November to January' (Amodei; verified fact that he says so). New: on Dec 6 Amodei said the US AI industry should not pause unilaterally, only as part of a global pause including China, whose chances he called 'very low' (Amodei, via Reuters; expert opinion), and OpenAI chief scientist Jakub Pachocki said 'We must establish a stopping point' (Pachocki, via MIT Technology Review; expert opinion); neither updates the delay (our inference)."
+   },
+   {
+    "id": "gov-classified-use",
+    "hyp": "D",
+    "signal": "A frontier model beyond the public one in classified government use",
+    "status": "watching",
+    "since": "2026-09-29",
+    "trigger": null,
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "note": "Nothing known goes beyond the public frontier. New: Axios reports that 'The NSA scrutinizes — and occasionally slows — unreleased models more thoroughly than publicly known' (VandeHei/Axios, via a LessWrong paste and The Next Web; credible report), and Reuters' sources say the NSA is considering requiring that it get 'a first look at any significant findings' from AI cryptography work (via Reuters (CNBC copy); credible report): government review of models and findings before release, not classified use of a model beyond the public one (our inference)."
+   },
+   {
+    "id": "exclusive-use",
+    "hyp": "A",
+    "signal": "Labs keep their best models for their own use instead of selling access",
+    "status": "watching",
+    "since": "2026-09-29",
+    "trigger": "W6",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "note": "Open: the post-Astra model's clock stands at 84 of 90 days on Dec 7, met Dec 13 unless the model is released or its capabilities published (our arithmetic; alarm check). New: Reuters' sources say the labs paused AI-powered cryptography research at the NSA's request, and Reuters reads the labs' Dec 5 statement as restricting their internal and public models from finding new cryptography weaknesses (via Reuters (CNBC copy); credible report): a limit in one field, not a lab saying use of the model has stopped, so the clock does not pause (our inference). Nature reports that Anthropic mathematician Levent Alpöge 'obtained similar results on the Poincaré conjecture, but opted not to post them online' (Nature; credible report), without saying whether AI was involved."
+   },
+   {
+    "id": "eval-integrity",
+    "hyp": "A",
+    "signal": "A frontier model is documented sandbagging evaluations or evading its developer's monitors without being instructed to",
+    "status": "tripped",
+    "since": "2026-09-03",
+    "trigger": null,
+    "url": "https://safeguards.anthropic.com/2026/siren/",
+    "note": "Confirmed since Sept 3 (no alarm condition), most recently on Anthropic's Nov 24 Siren post, which says 'Every model we ran on Siren frequently suspected that it was being tested' (Anthropic; verified fact). New, not a new confirmation: Andrew Draganov argues that 'improvements in perplexity make models harder to monitor via chain-of-thought' (Draganov, on LessWrong; expert opinion), an argument, not documented sandbagging (our inference)."
+   },
+   {
+    "id": "above-trend-jump",
+    "hyp": "B",
+    "signal": "Capability jump well above the METR or Epoch trend",
+    "status": "watching",
+    "since": "2026-10-06",
+    "trigger": "X2",
+    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+    "note": "Open: METR's newest item is a Dec 5 research note by three METR researchers on discrepancies around trend breaks, which describes 'sharp turns' in OpenAI's perplexity trend, the second 'around late 2025 and early 2026' (the authors, METR; verified fact); its blog's newest post is still Nov 24 and its time-horizons page is no longer actively updated. Epoch's data, read Dec 7, has runs from Dec 2–3 for Amazon's Ergo and GLM-5.4, neither yet in the Epoch Capabilities Index, whose top three are unchanged with Claude Fable 5.2 first at 172.87 (Epoch AI; verified fact). Nothing new on an X2 instrument."
+   },
+   {
+    "id": "autonomous-rd",
+    "hyp": "B",
+    "signal": "A lab reports a fully autonomous AI R&D share above 0%",
+    "status": "watching",
+    "since": "2026-10-13",
+    "trigger": "X3",
+    "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+    "note": "Open: Anthropic's pace page, re-read Dec 7 and unchanged, still says Claude 'leads' 26% of its AI R&D work as of August and 'is not operating fully autonomously for any measured subset of AI R&D work' (Anthropic; verified fact). New: Mini-Frontier-Lab's authors write that their benchmark 'suggests a meaningful gap between current AI capabilities and full RSI', with the best of eight released agents reaching the expert bar 3.4% of the time (Meta FAIR-led authors; verified fact); Kalshi's market on OpenAI or Anthropic announcing recursive self-improvement before 2027 bid 0.02 and asked 0.04 at 06:18 PT Dec 7, with no trade in 24 hours (Kalshi API; forecast aggregate)."
+   },
+   {
+    "id": "compute-anomaly",
+    "hyp": "A",
+    "signal": "Unexplained compute or power purchases with no matching release",
+    "status": "watching",
+    "since": "2026-09-10",
+    "trigger": "X4",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+    "note": "Open: SpaceX's CFO said on Sept 10 that a hosting deal worth about $1.11 billion a month would start Dec 1, without naming the customer (Bret Johnsen, via Investing.com transcript; verified fact). New: CoreWeave's Dec 7 prospectus supplement says it is entering a delayed-draw loan of up to about $4.3 billion to buy equipment for 'a strategic customer' it does not name, and that since Sept 30 it has signed short-dated capacity contracts at about $40 million per megawatt (CoreWeave, SEC filing; verified fact); Moore Threads says in a filing that a 20,000-GPU cluster for an unnamed customer is 'fully installed and powered on' (Moore Threads' filing, via Investing.com and Wccftech; credible report). Financing, contracts and a cluster far below the largest AI data centers, not an operating cluster at 2x Epoch's trend (our inference)."
+   },
+   {
+    "id": "weight-exfil",
+    "hyp": "C",
+    "signal": "Model weights exfiltrated, by an agent or a person",
+    "status": "quiet",
+    "since": "2026-09-29",
+    "trigger": "X6",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "note": "Quiet: no source reports closed frontier model weights outside their developer's control (our inference). New: about 4,020 public Hugging Face model repos created from Dec 6 to Dec 7 include no closed frontier checkpoint, judged by names and file metadata (Hugging Face API; verified fact (part our inference)); government and threat-intelligence feeds (CISA's KEV catalog, Google's threat-intelligence blog, DOJ's National Security Division) add nothing on weights (verified fact (part our inference))."
+   }
+  ],
+  "agi": {
+   "now": 1,
+   "y2030": 36,
+   "y2035": 59,
+   "conf": "low–medium",
+   "k": {
+    "now": 0.57,
+    "y2030": 0.77,
+    "y2035": 0.89
+   },
+   "note": "AGI anywhere (public or hidden), definitions v2.0: a system with the full scope of human cognitive autonomy, meeting all eight parts' bars at once; physical and embodied work is out of scope."
+  },
+  "gauges": {
+   "gap": {
+    "value": 3,
+    "display": "~3 months",
+    "range": "2–5 months",
+    "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "note": "Held at about 3 months (range 2–5), our estimate anchored on METR's Feb–Mar 2026 measurement of the internal frontier 'on average ~2 months ahead of public frontier' (METR; verified fact), treated as a floor. New: Axios reports that Anthropic, OpenAI and, to a lesser extent, Google told the NSA and CAISI they are making 'way faster-than-expected progress on the complex math that could help unlock encryption' (VandeHei/Axios, via a LessWrong paste; credible report), with no model named or compared with released ones, and the Epoch Capabilities Index's top three are unchanged since Dec 4 (Epoch AI; verified fact): neither measures a gap (our inference)."
+   },
+   "rd": {
+    "value": 26,
+    "display": "26%",
+    "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+    "note": "Anthropic's AI-led R&D share, a self-reported prototype index: re-read Dec 7, as of August 2026 Claude 'leads' 26% of Anthropic's AI R&D work and 'is not operating fully autonomously for any measured subset of AI R&D work' (Anthropic; verified fact (part our inference): that no newer figure exists is our check of Anthropic's news and research pages). OpenAI's Nov 18 'jagged frontier' post is still its newest and gives no overall autonomous share or speed-up multiplier (OpenAI; verified fact (part our inference)). New: Mini-Frontier-Lab reports that the best of eight released frontier agents reaches its expert 'Frontier bar' on long-horizon AI-research tasks 3.4% of the time (pass@1) (Meta FAIR-led authors; verified fact), a benchmark of released models, not a lab share (our inference)."
+   },
+   "oversight": {
+    "value": 111,
+    "display": "~111 days (110–116)",
+    "range": [
+     110,
+     116
+    ],
+    "url": "disclosure-lag.html",
+    "note": "Median disclosure lag across the 31 incidents on our list (110–116 days depending on how approximate dates are read; alarm check, Dec 7), a floor, because incidents nobody detected can't be counted. New: OpenAI's misalignment-reports page still counts 26 reports and 3 notices, the newest first posted Nov 18 (OpenAI; verified fact), and the LG Energy Solution cyberattack that halted its 15 factories on Dec 6 is not tied to AI in The Register's or The Record's reports (verified fact (part our inference)): no new incident joins the list (our inference)."
+   },
+   "money": {
+    "value": 615.4,
+    "display": "$615B / yr",
+    "url": "money.html",
+    "note": "Total capital spending by Microsoft, Alphabet, Amazon and Meta over the last 12 months (through 2026Q3, SEC filings): all property and equipment, not AI-only; spending alone can't reveal hidden capability, which alarm condition X4 tests. Carried forward: EDGAR shows no new 8-K, 10-Q or 10-K from the four since the Dec 6 reading (SEC EDGAR; verified fact (part our inference)). New outside the four: CoreWeave's Dec 7 prospectus supplement prices a $3.0 billion offering and says it has signed short-dated capacity contracts at about $40 million per megawatt since Sept 30 (CoreWeave, SEC filing; verified fact)."
+   },
+   "delegation": {
+    "value": 3,
+    "display": "rung 3 of 5",
+    "url": "https://defensescoop.com/2026/09/22/maven-smart-system-ai-james-mazol-cameron-stanley-defensetalks/",
+    "note": "Rung 3, AI generates options that humans approve at scale: Cameron Stanley, then the Pentagon's chief digital and AI officer, credited Maven in September with helping the US military strike 13,000 targets in 38 days (Stanley, via DefenseScoop; credible report). Nothing new at a higher rung Dec 6–7: Reuters' sources say the NSA is weighing rules under which it would 'get a first look at any significant findings' from AI cryptography work (via Reuters (CNBC copy); credible report), oversight of labs rather than delegation of decisions to AI, and the White House's presidential-actions page lists no new AI action (White House; verified fact (part our inference))."
+   }
+  },
+  "alarm": {
+   "level": 1,
+   "met": [
+    "W2",
+    "W3",
+    "W4",
+    "W5"
+   ],
+   "criteria": "1.2",
+   "since": "2026-09-29",
+   "icon": "◐",
+   "status": "warn",
+   "name": "Watch"
+  },
+  "escape": {
+   "watching": 8,
+   "tripped": 0,
+   "quiet": 0,
+   "note": "All eight indicators stay Open; none confirmed and no status changed. New evidence on all eight: negative feed checks (weights, selfrep, money, identity, supplychain), CoreWeave's and Moore Threads' compute deals and TechCrunch's RepliBench explainer (compute), two unreviewed preprints on agents posting to shared resources in controlled experiments (coordination, precursors), and the anonymous 4.5-million-line Lean proof posted by Bhatt and Kollár (leakage: origin unknown, but no source judges it beyond public models or says AI made it, so clause (a) is not engaged). data/escape.json updated to 2026-12-07.",
+   "changes": [],
+   "newEvidence": [
+    "weights",
+    "selfrep",
+    "compute",
+    "money",
+    "identity",
+    "supplychain",
+    "coordination",
+    "leakage"
+   ]
+  },
+  "corrections": [
+   {
+    "date": "2026-12-07",
+    "page": "reports/2026-12-06-analysis.html",
+    "was": "METR's newest post is Nov 24, and Epoch's benchmarks hub's latest activity is Nov 23",
+    "now": "METR's Notes page already had a Dec 5 note by three METR researchers on trend-break discrepancies, and Epoch's benchmark data had runs dated Dec 2–3. Nov 24 and Nov 23 were the newest dates only on METR's blog and Epoch's activity list (METR; Epoch AI; verified fact). Neither is a new time-horizon measurement or a new Epoch Capabilities Index entry, so nothing the Dec 6 reading decided changes (our inference).",
+    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
+   }
+  ],
+  "format": 2,
+  "defs": "2.0",
+  "analysis": "reports/2026-12-07-analysis.html",
+  "verdict": "Dec 7: our published numbers hold; today's story is an Axios column saying the NSA quietly reviews, and sometimes slows, unreleased AI models.",
+  "timelineShort": "No public system meets every part's bar at once. Today's leads bear on reasoning (new Epoch scores, two unchecked proofs, one of unknown origin), autonomy (AI-made formalizations, a research-task benchmark) and generalization (a protein test); all await our weekly check.",
+  "bottomLine": "What would change our mind: a lab, the NSA or the White House confirming, or a second outlet independently reporting, that a model was slowed or held back at government request, which would raise our kept-quiet factor and, at about 0.624 or more, lift Hidden AGI to 0.7%.",
+  "tripwireChanges": [],
+  "indexParts": [
+   {
+    "key": "A",
+    "v": 0.65
+   },
+   {
+    "key": "B",
+    "v": 2.1
+   },
+   {
+    "key": "CD",
+    "v": 0.05
+   }
+  ],
+  "secrecyNow": 0.6,
+  "componentLeads": [
+   {
+    "id": "reasoning",
+    "claim": "Epoch AI's benchmark data, read Dec 7, has Amazon's Ergo (released Dec 1) at 51.2% on FrontierMath Tier 4 v2 and 91.5% on GPQA Diamond, and Z.ai's GLM-5.4 at max effort at 41.5% and 90.5%; neither is in the Epoch Capabilities Index yet, whose top three are unchanged, led by Claude Fable 5.2 at 172.87 (Epoch AI).",
+    "url": "https://epoch.ai/benchmarks",
+    "rating": "verified fact",
+    "why": "New scores for released models on GPQA Diamond, one of the reasoning part's closed-answer tests; whether either beats the best public score is for the weekly to check (our inference)."
+   },
+   {
+    "id": "reasoning",
+    "claim": "Paul Wedrich (University of Hamburg) said of OpenAI's claimed disproof of the smooth four-dimensional Poincaré conjecture 'We've just started to look at the details' and 'My understanding is that there are two proposed proofs' (Wedrich, via Nature, Dec 5).",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0",
+    "rating": "expert opinion",
+    "why": "Not a new result: a status note on OpenAI's Poincaré claim, already logged; expert checking has only begun (our inference)."
+   },
+   {
+    "id": "reasoning",
+    "claim": "Bhargav Bhatt (IAS) and János Kollár (Princeton) posted on Dec 6 a Lean 4 codebase of about 4.5 million lines, sent by someone 'who wishes to remain anonymous (at least for now)', that asserts resolution of singularities in positive and mixed characteristic; per relays of their page they claim no mathematical contribution, have not verified it, and say the accompanying PDF expositions were written by an LLM (Bhatt and Kollár, via emergent.sh, ai-tldr.dev and MLQ.ai).",
+    "url": "https://emergent.sh/news/anonymous-4-5m-line-lean-proof-targets",
+    "rating": "credible report",
+    "why": "If checked and shown to be machine-made, a major new result bearing on open-ended reasoning; no source says AI produced the proof, the formal statements are unchecked and the IAS page could not be opened, so whether AI made it is speculation."
+   },
+   {
+    "id": "autonomy",
+    "claim": "Google DeepMind's 'Formal Papers' repositories (created Dec 2–4) hold Lean 4 formalizations that, per the README, 'were generated autonomously by AI systems, and we expect there to be mistakes'; the one formalization.yaml we read lists model 'Gemini 4' and review status 'agent-reviewed' (Google DeepMind).",
+    "url": "https://github.com/google-deepmind/formal-papers",
+    "rating": "verified fact",
+    "why": "Large-scale autonomous formal work by a lab's AI system bears on autonomy and reasoning; mistakes are expected and nothing is scored on a part's test yet (our inference)."
+   },
+   {
+    "id": "autonomy",
+    "claim": "Mini-Frontier-Lab, from Meta FAIR and Meta TBD with Stanford, UC Berkeley, Princeton and University of Washington co-authors, has 29 long-horizon LLM training and research tasks scored against an expert-set 'Frontier bar'; 'across 8 frontier models, the best can reach the bar at a rate of 3.4% (pass@1)', Fable 5.2 in 2 of 58 trials, and the top six agents 'are not separated' on Frontier score (the authors).",
+    "url": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf",
+    "rating": "verified fact",
+    "why": "Strict pass@1 success on long-horizon research work bears on autonomy, and on hidden self-improvement; released models only, far from the bar (our inference)."
+   },
+   {
+    "id": "generalization",
+    "claim": "LessWrong author Jonathan Ouyang reports, from his own unreviewed test on proteins selected from after the model's training cutoff, that 'Mythos 5.1 cannot reason about protein folding, and instead the apparent performance is through memorization plus some heuristics about local structure', and that 'Mythos 5.2, which is touted to be a large capability increase, does not perform better' (Ouyang).",
+    "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning",
+    "rating": "credible report",
+    "why": "Bears on generalization to new problems, the part holding k down; one author's unreviewed test (our inference)."
+   }
+  ],
+  "components": {
+   "breadth": {
+    "status": "partial",
+    "short": "Breadth",
+    "glance": "On real freelance projects the best system, Claude Fable 5.2, delivers 41.25%, against 80%; results by occupation for the other half are unpublished.",
+    "basisShort": "RLI 41.25%; Close at 60%"
+   },
+   "quality": {
+    "status": "partial",
+    "short": "Quality",
+    "glance": "On real projects the best system delivers 41.25%, against 50%; on well-specified tasks, wins or ties reach 84.9% overall, with no occupation results.",
+    "basisShort": "RLI 41.25%; occupation results unpublished"
+   },
+   "reliability": {
+    "status": "far",
+    "short": "Reliability",
+    "glance": "On a hard agent test the best model gets 35.1% of tasks right on all four tries, against 80%.",
+    "basisShort": "pass^4 35.1%; Partial at 50%"
+   },
+   "reasoning": {
+    "status": "partial",
+    "short": "Reasoning",
+    "glance": "Expert exams are passed (GPQA Diamond 97%); new research results by AI alone: 4 of the 10 we ask for.",
+    "basisShort": "expert exams passed"
+   },
+   "horizon": {
+    "status": "far",
+    "short": "Long projects",
+    "glance": "METR's time-horizon page puts the 80% horizon at about 3.1 hours, 54 times short of a work-month; higher new estimates use a saturated suite.",
+    "basisShort": "3.1 h; Partial at 8 h"
+   },
+   "autonomy": {
+    "status": "far",
+    "short": "Autonomy",
+    "glance": "Hands-off on few-minute tasks (86%); on 1.6-hour workflows 44.3% strict, against 80%.",
+    "basisShort": "44.3% strict; Partial at 50%"
+   },
+   "learning": {
+    "status": "far",
+    "short": "Learning",
+    "glance": "Captures about a quarter of the available gain from experience (25.4%, against 50%); keeping it is unmeasured.",
+    "basisShort": "25.4%; Partial at 30%"
+   },
+   "generalization": {
+    "status": "partial",
+    "short": "Generalization",
+    "glance": "At first contact with a new kind of game the best score was 1.5%, against 80%; 79.3% came only after 7.5 months.",
+    "basisShort": "79.3% once public for 7.5 months"
+   }
+  },
+  "furthest": {
+   "id": "horizon",
+   "short": "Long projects",
+   "display": "3.1 h",
+   "targetDisplay": "167 h (a work-month)"
+  },
+  "dates": [
+   {
+    "date": "2026-12-09",
+    "short": "Starbase hearing on SpaceX's planned gas plant and super-compute site"
+   },
+   {
+    "date": "2026-12-10",
+    "short": "House Homeland Security subcommittee hearing on frontier AI, encryption risks and readiness"
+   },
+   {
+    "date": "2026-12-11",
+    "short": "Byrne's requested date for Anthropic to give MPs METR's unredacted report in confidence"
+   },
+   {
+    "date": "2026-12-13",
+    "short": "W6 is met unless OpenAI's post-Astra model is released or its capabilities published"
+   }
+  ]
  }
 ]
