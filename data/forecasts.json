@@ -155,9 +155,9 @@
    "original_context": "Kalshi prices 62% on \"any company announces AGI before Apr 1, 2027\". We are lower because offhand \"AGI era\" remarks don't count.",
    "original_url": "https://www.tradingview.com/news/benzinga:282574e02094b:0-openai-s-gpt-6-astra-beats-all-levels-of-i-m-not-a-robot-challenge-here-s-when-agi-will-arrive-according-to-prediction-markets/",
    "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
-   "market": 14,
-   "marketAsOf": "2026-12-04",
-   "marketSource": "Kalshi KXAGICO-COMP-27Q1, last trade via the public API at 13:15 PT (bid/ask 13/14, but only 5 contracts sit at the 13 bid; the nearest levels with 10 or more contracts give 12/14; the last trade, 14, was 3 contracts at 06:03 PT Dec 3, and nothing traded in the 24 h before the read; about 3,024 contracts in 28 trades since the Nov 27 read, between 11 and 15; about 43.0k contracts traded in all; not thin by our rule: 20k+ contracts and a 2-point spread at the 10-contract levels)",
+   "market": 12,
+   "marketAsOf": "2026-12-11",
+   "marketSource": "Kalshi KXAGICO-COMP-27Q1, last trade via the public API at 13:18 PT (bid/ask 12/15, with about 4.3k contracts at the 12 bid and 1.0k at the 15 ask; the last trade, 12, was 1 contract at 22:22 PT Dec 10; about 3.3k contracts traded in the 24 h before the read, and about 3,290 contracts in 22 trades since the Dec 4 read, between 9 and 15; about 46.3k contracts traded in all; thin by our rule this week: a 3-point spread, where it was not thin on Dec 4)",
    "marketUrl": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
    "outcome": null,
    "resolved": null,
@@ -254,7 +254,14 @@
     "W5"
    ],
    "outcome": null,
-   "resolved": null
+   "resolved": null,
+   "corrections": [
+    {
+     "date": "2026-12-11",
+     "text": "Clarification (the question, probability and resolution rule are unchanged): Anthropic's AI R&D Risk Update of Dec 10 gives no value of the share of its AI R&D led by Claude (Anthropic; verified fact (part our inference): the absence is our reading). It says fully autonomous contributions 'are still not a large contributor to overall AI progress' and that it plans to report input metrics such as internal token spend 'soon in a forthcoming public artifact' (Anthropic; verified fact). Anthropic's pace page, re-read Dec 11, still gives only the August value of 26% (Anthropic; verified fact (part our inference): 'only the August value' is our reading). Neither resolves this forecast (our inference).",
+     "url": "https://www.anthropic.com/dec-2026-aird-risk-update"
+    }
+   ]
   },
   {
    "id": "anthropic-public-s1-by-nov15",
@@ -316,9 +323,9 @@
    "resolution": "Yes if, by the end of Dec 31, 2026 (Eastern), OpenAI, or an official representative speaking for it (such as its CEO in an official post, statement or interview), explicitly states that OpenAI has created or achieved artificial general intelligence (AGI). Saying it is close to AGI, has 'AGI-level' or 'near-AGI' systems, or knows how to build AGI doesn't count. It resolves on the announcement, not on whether the system meets our definitions or on any later check by the independent expert panel in OpenAI's agreement with Microsoft. No otherwise. Polymarket's matching market resolves on the same kind of announcement.",
    "context": "OpenAI credits an unreleased internal model with its Navier–Stokes result and with the mathematics manuscripts it published on Oct 6, but its frontier training has been paused since Sept 25, and California's Attorney General served it an investigative subpoena on Sept 30 in an inquiry into cybersecurity incidents and risks involving the company and its models. Microsoft says that under their October 2025 agreement an OpenAI AGI declaration \"will now be verified by an independent expert panel\". We think a formal claim in the next 12 weeks is unlikely while the pause lasts. Markets price more (forecast aggregate, Oct 9): Polymarket's matching market is at a 15.5% midpoint, Kalshi's similar OpenAI contract is thin (bid/ask 8.1/12.9), and Kalshi's any-company contract for the same date last traded at 9%. We sit near Kalshi and below Polymarket.",
    "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
-   "market": 3.35,
-   "marketAsOf": "2026-12-04",
-   "marketSource": "Polymarket \"OpenAI announces it has achieved AGI before 2027?\", midpoint via the public API at 13:15 PT (bid/ask 3.0/3.7; the last trade, 2.8, sits below the bid, a stale print; about $440.1k traded, $4.4k in the 24 h before the read, liquidity about $15.2k; not thin). Kalshi's similar OpenAI contract (OAIAGI-26) has bid/ask 2.1/3.1 and a last trade of 3.2, above the ask, a stale print; not thin by our rule this week (a 1.0-point spread, 10+ contracts at both quotes, about 403k contracts traded), though a 1-point spread is wide next to its 2.6 midpoint. Kalshi's any-company contract for the same date (KXAGICO-COMP-26Q4) last traded at 3 (bid/ask 2/3; not thin)",
+   "market": 2.6,
+   "marketAsOf": "2026-12-11",
+   "marketSource": "Polymarket \"OpenAI announces it has achieved AGI before 2027?\", midpoint via the public API at 13:18 PT (bid/ask 2.3/2.9; the last trade, 2.8, is inside the bid/ask; about $445.5k traded, about $238 in the 24 h before the read and $5.4k in the week, liquidity about $10.7k, down from $15.2k on Dec 4; not thin). Kalshi's similar OpenAI contract (OAIAGI-26) has bid/ask 1.6/2.6 and a last trade of 1.6, at the bid (1.57 contracts at 11:19 PT Dec 11), and traded between 1.6 and 4.9 since the Dec 4 read; not thin by our rule this week (a 1.0-point spread, 10+ contracts at both quotes, about 415k contracts traded), though a 1-point spread is wide next to its 2.1 midpoint. Kalshi's any-company contract for the same date (KXAGICO-COMP-26Q4) last traded at 1, a 2,000-contract trade at 15:41 PT Dec 10 (bid/ask 1/2; not thin)",
    "marketUrl": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
    "outcome": null,
    "resolved": null,
@@ -502,6 +509,11 @@
      "date": "2026-12-04",
      "text": "Clarification (the question, probability and resolution rule are unchanged): UK AISI's Nov 29 letter says 'the most capable models are used internally within AI companies for months before they are released' (AISI; expert opinion) but gives no measured gap in months (our inference); its note that OpenAI's September model is believed to be GPT-6.2, 'released ten weeks later' (AISI; credible report), dates a release, not a capability gap (our inference). Dario Amodei's Nov 30 essay says US frontier AI companies are 'rarely more than a few months apart' (Amodei; expert opinion) but gives no gap between Anthropic's internal models and the public frontier (our inference). Neither counts under the rule (our inference).",
      "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Clarification (the question, probability and resolution rule are unchanged): Jared Kaplan's Dec 4 post on measuring model capabilities for pacing the frontier plots Anthropic's internal models on its capability index, and Anthropic's Dec 10 AI R&D Risk Update dates models by internal release and names unreleased Models 5, 6 and 7 (Anthropic; verified fact). Neither states, in months, how far Anthropic's internal models were ahead of the best publicly available model (Anthropic; verified fact (part our inference): the absence is our reading). A gap we derive from a lab's chart is our own estimate, which the rule excludes (our inference).",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     }
    ]
   },
@@ -537,7 +549,14 @@
     "gap"
    ],
    "outcome": null,
-   "resolved": null
+   "resolved": null,
+   "corrections": [
+    {
+     "date": "2026-12-11",
+     "text": "Clarification (the question, probability and resolution rule are unchanged): Anthropic's AI R&D Risk Update of Dec 10 says a later snapshot of the model METR called 'Model 3' 'is now released as Claude Mythos 5.2', that 'Models 5, 6, and 7 are subsequent internal models that have not been publicly released as of this update', and that 'A team from METR now has such access in order to investigate alignment and control risks from our models' (Anthropic; verified fact). Its Alignment Risk Update of the same day says that, through Anthropic's embedded evaluation program, METR 'is currently preparing two reports on alignment and control risks at Anthropic', not yet finalized, and describes Anthropic's own tests of Model 7 (Anthropic; verified fact). Neither says that METR or another outside evaluator has tested Model 7 or any other model Anthropic says is more capable than Mythos 5.2, so part (b) is not met (our inference). We found no new Anthropic model release through our Dec 11 read of Anthropic's news page (our inference).",
+     "url": "https://www.anthropic.com/dec-2026-aird-risk-update"
+    }
+   ]
   },
   {
    "id": "rli-50pct-by-feb28",
@@ -571,6 +590,11 @@
      "date": "2026-12-04",
      "text": "Clarification (the question, probability and resolution rule are unchanged): UK AISI's Nov 29 letter to the Prime Minister says OpenAI's September Navier–Stokes model is 'believed now but not confirmed to be GPT-6.2, which was released ten weeks later' (AISI; credible report). That doesn't resolve this forecast, which needs OpenAI itself to say a released model is that model or to publish scores for it. Through Dec 4 we found no such statement and no such scores in OpenAI's news posts (our inference, from our search); the closest OpenAI link, the Nov 22 perplexity chart our alarm record notes, is still our reading rather than OpenAI's statement (our inference).",
      "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Clarification (the question, probability and resolution rule are unchanged): OpenAI released GPT-6.3 Astra on Dec 11. Neither its announcement nor its system card mentions Navier–Stokes or the unreleased model OpenAI acknowledged on Sept 8, or says GPT-6.3 Astra is a version of it (OpenAI; verified fact (part our inference): the absence is our reading). The card says OpenAI 'prioritized third-party evaluations of a more capable, representative model in the same model family' and plans to publish those results 'with a future release', but it does not identify that model as the Sept 8 model or publish named capability scores for it (OpenAI; verified fact (part our inference): the absence is our reading), so neither path of the rule is met (our inference).",
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
     }
    ]
   },
@@ -605,13 +629,15 @@
    "p": 45,
    "deadline": "2027-02-28",
    "resolution": "Yes if, by the end of Feb 28, 2027 (Pacific), either (a) OpenAI makes available to outside users for the first time after Nov 27, 2026 (in ChatGPT, through its paid API, or in a preview open to paying customers) a model that it says is more capable overall than GPT-6.2 Astra, either in words or by showing it above GPT-6.2 Astra on most of the capability evaluations in its announcement or system card; or (b) after Nov 27, 2026, an outside evaluator (such as METR, UK AISI, NIST's CAISSI or Apollo Research), or OpenAI, publicly announces that an outside evaluator has tested an unreleased OpenAI model that OpenAI has said or shown to be ahead of GPT-6.2 Astra, such as the 'Internal model' plotted below it on OpenAI's Nov 22 perplexity chart. A model specialised for one domain counts for (a) only if OpenAI says it is more capable overall. Access limited to a named set of vetted partners doesn't count for (a). For (b), OpenAI's own evaluations, outside testing of GPT-6.2 Astra itself, and outside access nobody announces don't count. No otherwise.",
-   "context": "OpenAI's GPT-6.2 Astra, released Nov 17, is available to Plus, Pro, Enterprise and Edu users in ChatGPT Work and Codex and to developers through the OpenAI API, and its announcement names no more capable model (OpenAI; verified fact (part our inference): 'names no more capable model' is our reading). On Nov 22 OpenAI's chief scientist, Jakub Pachocki, published the base-model log-perplexity OpenAI tracks on held-out data from its internal codebase. The chart puts a separate 'Internal model' at 0.732 in November 2026, below GPT-6.2 Astra's 0.761, on an axis titled 'Release or evaluation date' (OpenAI; verified fact). OpenAI's math repository, read Nov 27, credits most of its results to 'an unreleased internal OpenAI model' (OpenAI; verified fact). Pachocki proposes 'common limits, based on perplexity and other measurements, that developers are committed to not crossing' until the ability to monitor AI behaviour reaches a concrete milestone (Jakub Pachocki, OpenAI; expert opinion). The deadline is about 15 weeks after GPT-6.2 Astra's release, with the holidays inside it (our arithmetic). OpenAI clearly has a stronger model in hand, but talk of limits suggests it may hold its strongest models back longer (our inference). OpenAI's Nov 16 embedded assessments give Apollo Research and Transluce access to selected unreleased models, and Transluce's six-week pilot with at least one internal-only model starts in early December (OpenAI; Transluce; verified fact). Those engagements count for (b) only if an announcement after Nov 27 says the tested model is one OpenAI has said or shown to be ahead of GPT-6.2 Astra. Transluce says its agreement bars it from publishing results on internal-only models, and neither post names a model (Transluce; OpenAI; verified fact), so we expect no such announcement (our inference). We put about 42% on a qualifying release and a few points on (b) (our inference). A Yes would narrow, or let an evaluator measure, the gap our capability-gap gauge estimates at about 3 months. It wouldn't by itself clear alarm condition W2 or W6 for the model OpenAI acknowledged on Sept 8, unless OpenAI says the released model is that one, which our Dec 31 forecast tracks (our inference). This is a proxy for the capability-gap gauge.",
-   "url": "https://openai.com/index/perplexity-and-intelligence/",
+   "context": "Resolved Yes: on Dec 11, 2026 OpenAI released GPT-6.3 Astra, 'our new flagship model for your hardest work', which 'is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users' and is available 'in the API as gpt-6.3-astra' (OpenAI; verified fact). Its system card, published Dec 11, puts its OpenAI Epoch Capabilities Index score 1.7 points above GPT-6.2 Astra's and shows it ahead of GPT-6.2 Astra on 9 of the 14 capability evaluations in its four Preparedness results tables, behind on 4 and level on 1, among them four of the five AI self-improvement evaluations (NanoGPT 89.43% against 42.87%, KernelGen 1P 90.04% against 76.92%; behind on PostTrainBench Lite, 73.22% against 74.79%) (OpenAI; verified fact (part our inference): the count is ours). The rule counts a general release shown above GPT-6.2 Astra on most of the capability evaluations in its announcement or system card (our inference). The card also says OpenAI 'prioritized third-party evaluations of a more capable, representative model in the same model family', a model it has not released (OpenAI; verified fact (part our inference): 'not released' is our reading of the card), so OpenAI still holds a stronger model (our inference). Neither page says GPT-6.3 Astra is the model OpenAI acknowledged on Sept 8, which our Dec 31 forecast tracks (our inference).",
+   "original_context": "OpenAI's GPT-6.2 Astra, released Nov 17, is available to Plus, Pro, Enterprise and Edu users in ChatGPT Work and Codex and to developers through the OpenAI API, and its announcement names no more capable model (OpenAI; verified fact (part our inference): 'names no more capable model' is our reading). On Nov 22 OpenAI's chief scientist, Jakub Pachocki, published the base-model log-perplexity OpenAI tracks on held-out data from its internal codebase. The chart puts a separate 'Internal model' at 0.732 in November 2026, below GPT-6.2 Astra's 0.761, on an axis titled 'Release or evaluation date' (OpenAI; verified fact). OpenAI's math repository, read Nov 27, credits most of its results to 'an unreleased internal OpenAI model' (OpenAI; verified fact). Pachocki proposes 'common limits, based on perplexity and other measurements, that developers are committed to not crossing' until the ability to monitor AI behaviour reaches a concrete milestone (Jakub Pachocki, OpenAI; expert opinion). The deadline is about 15 weeks after GPT-6.2 Astra's release, with the holidays inside it (our arithmetic). OpenAI clearly has a stronger model in hand, but talk of limits suggests it may hold its strongest models back longer (our inference). OpenAI's Nov 16 embedded assessments give Apollo Research and Transluce access to selected unreleased models, and Transluce's six-week pilot with at least one internal-only model starts in early December (OpenAI; Transluce; verified fact). Those engagements count for (b) only if an announcement after Nov 27 says the tested model is one OpenAI has said or shown to be ahead of GPT-6.2 Astra. Transluce says its agreement bars it from publishing results on internal-only models, and neither post names a model (Transluce; OpenAI; verified fact), so we expect no such announcement (our inference). We put about 42% on a qualifying release and a few points on (b) (our inference). A Yes would narrow, or let an evaluator measure, the gap our capability-gap gauge estimates at about 3 months. It wouldn't by itself clear alarm condition W2 or W6 for the model OpenAI acknowledged on Sept 8, unless OpenAI says the released model is that one, which our Dec 31 forecast tracks (our inference). This is a proxy for the capability-gap gauge.",
+   "original_url": "https://openai.com/index/perplexity-and-intelligence/",
+   "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
    "tests": [
     "gap"
    ],
-   "outcome": null,
-   "resolved": null
+   "outcome": true,
+   "resolved": "2026-12-11"
   },
   {
    "id": "ai-rd-speedup-3x-estimate-by-may31",
@@ -627,7 +653,14 @@
     "rd"
    ],
    "outcome": null,
-   "resolved": null
+   "resolved": null,
+   "corrections": [
+    {
+     "date": "2026-12-11",
+     "text": "Clarification (the question, probability and resolution rule are unchanged): Anthropic's AI R&D Risk Update of Dec 10 says it has crossed its Responsible Scaling Policy threshold for 'Automated R&D in key domains'. Its central estimate is that the slope of its AECI capability trend 'increased by 2.17× (95% CI 1.74× to 2.67×)', or 2.28× counting multi-agent scores, and it says 'it seems very plausible (though with significant uncertainty) that we are sped up in aggregate by a factor of 2 or more' (Anthropic; verified fact that it says so). It also reports Slack polls of researchers giving 'an average response of 12×' for Model 4, which it calls 'likely a significant overestimate' (Anthropic; verified fact). The rule excludes polls, and the headline central estimate, 2.17×, is below 3x, so the update doesn't resolve this forecast (our inference).",
+     "url": "https://www.anthropic.com/dec-2026-aird-risk-update"
+    }
+   ]
   },
   {
    "id": "metr-frontier-risk-report-2-by-apr30",
@@ -654,6 +687,33 @@
    "resolution": "Yes if, by the end of Jan 31, 2027 (Pacific), correspondence published on the UK Parliament committees website, or a public statement by the Committee, Anthropic or METR, shows that Anthropic or METR has given the House of Commons Business, Innovation, Science and Trade Committee the full unredacted METR report on AI research and development acceleration at Anthropic, or the information redacted from it in writing, on a confidential basis or otherwise. An offer or agreement to provide it counts only if the same sources show it was provided by the deadline. An oral briefing, a summary, or a partial disclosure that leaves out redacted material doesn't count, and a confidential handover that no published correspondence or public statement confirms by the deadline resolves No. No otherwise.",
    "context": "The Committee's chair, Liam Byrne MP, asked Anthropic on Nov 27 for a full and unredacted version of METR's Nov 5 report on AI R&D acceleration at Anthropic and for the basis of its redactions (UK Parliament; verified fact). In a reply dated Dec 4 and published by the Committee, Anthropic says the redactions removed 'confidential information, which is highly commercially sensitive, and which could accelerate other AI developers', that it is 'not able to provide the Committee with the unredacted report or with the omitted information', and that this is 'a trade-off, and one that we continue to assess' (Anthropic; verified fact that it says so). The same day Byrne asked again, for a copy 'on a confidential basis by Friday 11 December', writing that withholding material from publication 'does not preclude its confidential disclosure to a parliamentary committee' (UK Parliament; verified fact). Anthropic has refused once in writing and gives a commercial reason that a confidential copy would only partly meet, so we put a Yes at under one in three (our inference). Anthropic's letter also says 'METR’s findings are serious' and that it values its partnership with the UK Government (Anthropic; verified fact that it says so); with the narrower request, those are the reasons a Yes is still possible (our inference). The report is the main outside evidence behind our reading of AI-driven acceleration at Anthropic, which bears on hypothesis B, Hidden self-improvement (our inference).",
    "url": "https://committees-api.parliament.uk/api/Publications/56190/Document/316849/OriginalFormat",
+   "outcome": null,
+   "resolved": null
+  },
+  {
+   "id": "openai-beyond-gpt63-release-by-mar31",
+   "made": "2026-12-11",
+   "question": "OpenAI releases a model it says or shows is more capable overall than GPT-6.3 Astra by Mar 31, 2027",
+   "p": 60,
+   "deadline": "2027-03-31",
+   "resolution": "Yes if, by the end of Mar 31, 2027 (Pacific), OpenAI makes available to outside users for the first time after Dec 11, 2026 (in ChatGPT, through its paid API, or in a preview open to paying customers) a model that it says is more capable overall than GPT-6.3 Astra, either in words or by showing it above GPT-6.3 Astra on most of the capability evaluations, in its announcement or system card, that report both models. A model specialised for one domain counts only if OpenAI says it is more capable overall. Access limited to a named set of vetted partners doesn't count. No otherwise.",
+   "context": "OpenAI released GPT-6.3 Astra on Dec 11, 24 days after GPT-6.2 Astra, and its system card shows it ahead of GPT-6.2 Astra on most of the capability evaluations that report both (OpenAI; verified fact (part our inference): the interval and the count are ours). The same card says OpenAI 'prioritized third-party evaluations of a more capable, representative model in the same model family', a model it has not released (OpenAI; verified fact (part our inference): 'not released' is our reading of the card), so OpenAI already holds a stronger model (our inference). Two general upgrades in under four weeks, and a stronger model in hand, make another release that beats GPT-6.3 Astra within about 16 weeks more likely than not; against that, the deadline spans the holidays, and OpenAI may hold its strongest models back longer while it tests them (our inference). We put a Yes at about three in five (our inference). A Yes would narrow the lead of unreleased over public models that our capability-gap gauge estimates at about 3 months (our inference). This is a proxy for the capability-gap gauge.",
+   "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+   "tests": [
+    "gap"
+   ],
+   "outcome": null,
+   "resolved": null
+  },
+  {
+   "id": "ca-ab1-passes-assembly-by-jun11",
+   "made": "2026-12-11",
+   "question": "California's AB 1, the ASSURE Act on frontier AI, passes the Assembly by Jun 11, 2027",
+   "p": 65,
+   "deadline": "2027-06-11",
+   "resolution": "Yes if, by the end of Jun 11, 2027 (Pacific), the full California Assembly passes AB 1 of the 2027–28 Regular Session (Bauer-Kahan), introduced Dec 7, 2026, on a floor vote, as shown by its history or votes on leginfo.legislature.ca.gov, the Assembly Daily Journal, or a release from the author's office or the Assembly that names the vote. The bill's content when it passes doesn't matter. Committee votes alone, or passage of a different bill carrying its text, don't count. No otherwise.",
+   "context": "Assemblymember Rebecca Bauer-Kahan introduced AB 1, the ASSURE Act, on Dec 7, 2026. Her office's fact sheet says the bill 'requires large frontier developers to undergo ongoing independent assessments by state-assigned embedded evaluators, authorizes the Office of Emergency Services to issue emergency orders to prevent or mitigate critical safety incidents, and increases civil penalties for violations', with the Attorney General, Encode and Secure AI Project as sponsors (Bauer-Kahan; verified fact that her office says so). Her release quotes Assembly Speaker Rivas, a coauthor: 'AB 1 means real testing, independent watchdogs inside the biggest labs, and the power to hit pause in an emergency' (Rivas, via Bauer-Kahan's release; credible report). In 2025, the last odd-numbered year, the Legislature's tentative calendar, compiled by the Secretary of the Senate and the Assembly Chief Clerk, set June 6 as the 'Last day for each house to pass bills introduced in that house' (California Legislature; verified fact); we found no published 2027 calendar, and a bill held past that date in an odd year can still move the next January as a two-year bill, which counts as No here (our inference). The Speaker's backing and the Attorney General's sponsorship mark it as a priority bill; against that, frontier developers are likely to oppose embedded evaluators and emergency orders, and the author may hold the bill to negotiate (our inference). We put a Yes at about two in three (our inference).",
+   "url": "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform",
    "outcome": null,
    "resolved": null
   }
