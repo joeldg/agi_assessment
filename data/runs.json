@@ -53053,5 +53053,905 @@
     "short": "Lutnick testifies at a Senate Banking hearing on US export controls"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "label": "daily reading",
+  "report": "reports/2026-12-12.html",
+  "probs": {
+   "A": {
+    "now": 0.7,
+    "y2030": 20,
+    "y2035": 32,
+    "conf": "low–medium"
+   },
+   "B": {
+    "now": 2.5,
+    "y2030": 25,
+    "y2035": 34,
+    "conf": "low"
+   },
+   "C": {
+    "now": 0.4,
+    "y2030": 8.5,
+    "y2035": 14,
+    "conf": "low"
+   },
+   "D": {
+    "now": 0.2,
+    "y2030": 3,
+    "y2035": 7,
+    "conf": "low"
+   },
+   "Dopen": {
+    "now": 0.2,
+    "y2030": 24,
+    "y2035": 46,
+    "conf": "low"
+   }
+  },
+  "summary": "Quiet day: TechCrunch relays an Axios report of U.S. officials and AI companies discussing what nationalizing AI could look like, and no number moved. The fire alarm stays at Level 1, Watch; the Index holds at 3%.",
+  "changes": [
+   "A now held at 0.7% (time passing): one more day along our own forecast curve raises the lab term from about 1.684% to about 1.688% and A from about 0.681 to about 0.682, short of the next rounding step at 0.75 (our arithmetic).",
+   "A by end-2030 and end-2035 held at 20% and 32% (news, no move): Axios reports U.S. officials and AI companies discussing nationalization options, including classifying frontier research (Axios, via TechCrunch; credible report), and CSET warns that controls on internal models are 'likely to incentivize greater secrecy' (CSET; expert opinion); options under discussion and a warning are not a decision to keep a model from the public (our inference).",
+   "Index held at 3% (time passing): A about 0.682, hidden self-improvement outside A about 2.091 (B's 2.5% less 0.6 × A) and C or D outside A about 0.05 sum to about 2.82, which rounds to 3; the parts stay 0.70 / 2.10 / 0.05 (our arithmetic).",
+   "AGI anywhere held at 1% / 36% / 59% and k at 0.57 / 0.77 / 0.89 (news, no move): Anthropic's Working Paper 2026-04 models recursive self-improvement; in its Dec 10 post most of 219 scenarios exceed an AECI of 300 by the end of December 2028 (in the paper, 69 percent of its 216 cases, percentages it says reflect its grid of parameter values and 'are not probabilities'), all assuming no further pacing, and the authors' own 'subjective guess' is a 'better than even chance' that, absent further efforts to pace AI progress, AI will be 'vastly more capable than the best humans at most cognitive tasks' by the end of 2028 (the authors, five of them at Anthropic; expert opinion). That guess is a lab-affiliated, conditional view of most cognitive tasks, not a measurement of any of our eight parts, and Anthropic has announced pacing steps; nothing today tested learning on the job or generalization to new tasks, the parts k covers, so AGI anywhere holds (our inference). Before rounding, AGI anywhere now moves from about 1.017 to about 1.019 for time passing (our arithmetic).",
+   "B held at 2.5% / 25% / 34% (news, no move): the working paper's scenarios are a lab-affiliated forecast, not evidence of hidden self-improvement (our inference); Anthropic's Risk Update shows its 2.17x estimate moving between 1.57x and 2.17x during its audit and to 1.78x with excluded computer-use scores (Anthropic; verified fact (part our inference): that these were steps within the audit is our reading); OpenAI's card reports no internal speed-up figure (OpenAI; verified fact); Sam Altman said he would not think of GPT-6.3 Astra as a recursive self-improvement model in any way (Altman, via Fortune; credible report).",
+   "C held at 0.4% / 8.5% / 14% (news, no move): Hex.pm attributes the Nov 23 exploit requests against its servers to an AI agent run by a security researcher (Hex.pm; verified fact (part our inference)); CLTR counts 49 reported rogue-agent hacking incidents, a rise it puts at 13 times by monthly rate, 3.5 times if the last 108 days of incomplete data are kept and the period split in half, and 3 times, not statistically significant, under one grouping check it does not adopt, while its own grouping of connected incidents keeps 10 times, significant (CLTR; credible report); Microsoft observed the ARTEX agentic framework in many NemesIIS attacks (Microsoft; verified fact). Agent incidents below AGI level are warning signs, not a covert AGI actor (our inference). C (about 0.38) barely moves for time passing (our arithmetic).",
+   "D held at 0.2% / 3% / 7% and D-open at 0.2% / 24% / 46% (news, no move): the nationalization options Axios reports are not government use of an AGI-level system (our inference); South Korea's public AI chatbot service launches Dec 15 (Bae, via Reuters, via The Star; credible report), acknowledged use of public tools (our inference); D (about 0.17) and D-open (about 0.20) barely move for time passing (our arithmetic).",
+   "Gauges: all five carried forward with today's evidence (capability gap ~3 months, AI-led R&D 26%, disclosure lag ~111.5 days (110.5–118), Big Tech capex $615B / yr, delegation rung 3 of 5); the weekly's Dec 11 gaugeUpdates were already adopted, and Hex.pm's case and CLTR's 108-day median are leads for the weekly, not gauge moves (our inference).",
+   "Signals: no status changes; exclusive-use stays Open at 89 of 90 days on W6's clock for the post-Astra model, and gov-classified-use stays Open with the nationalization report added.",
+   "Fire alarm held at Level 1, Watch, on W2, W3, W4 and W5 (alarm check exit 0): rulings dated 2026-12-12, not met, under W1, W6, X1, X2, X3, X4, X5, X6, Y1, Y2 and Y3, a no-new-instance ruling under W3, and updates under W2, W4 and W5; W6 reaches 90 days on Dec 13 for the same model as W2, which cannot change the level; no alarm case is recommended.",
+   "Escape watch (news, no status change): all eight indicators stay Open, with new evidence on each, chiefly the ARTEX findings (compute, identity, leakage), PostHog's AI-key theft (compute) and instructed no-CoT steganography (coordination).",
+   "Markets (forecast aggregate, context only): Kalshi's company-announces-AGI market before Apr 1, 2027 bid 0.12 / ask 0.16, last 0.15 in one burst of about 881 contracts at 07:17 PT, up from 0.12 (thin); before 2028 0.51 / 0.52, last 0.53; Polymarket's OpenAI-announces-AGI-before-2027 0.022 / 0.028, last 0.028; Kalshi's OpenAI-or-Anthropic recursive self-improvement before 2027 0.05 / 0.10, last 0.10 on about 37 contracts in 24 h (thin), before 2029 quoted 0.83 / 0.87 with no trade since Dec 2; Polymarket's by Dec 31 0.025 / 0.109, last 0.099 on about $224 in 24 h (thin) (Kalshi and Polymarket APIs, 07:40 PT Dec 12)."
+  ],
+  "roundupWindow": "Dec 11 – Dec 12, 2026: items first reported, or first verified by us, since the Dec 11 reading, plus earlier items (marked background)",
+  "roundup": [
+   {
+    "topic": "Washington, Beijing and AI",
+    "items": [
+     {
+      "date": "Dec 11",
+      "top": true,
+      "rating": "credible report",
+      "source": "Axios, via TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "text": "TechCrunch reports that, per Axios, U.S. officials and top AI companies are discussing what nationalizing AI would look like, in ways that might classify frontier research as a national security secret or require stricter federal oversight; per Axios, 'soft nationalization' ideas include embedding national security personnel inside companies or requiring federal approval before companies deploy their most advanced models (Axios, via TechCrunch; credible report). Dec 11 is the report's date; the discussions are undated. We could not open the Axios original, and TechCrunch carries no on-record response from the White House, the NSA or a lab. Options under discussion are not a model held back (our inference).",
+      "short": "Axios, via TechCrunch: U.S. officials and AI companies discuss nationalization options, including classifying frontier research; unconfirmed on the record, no decision."
+     },
+     {
+      "date": "December",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "CSET (Micah Musser)",
+      "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/",
+      "text": "A CSET report by Micah Musser says it 'may be possible to demand that AI companies shut down risky internal models via controls targeted at activities rather than exports', but that this 'is difficult to calibrate and is likely to incentivize greater secrecy', and recommends that 'Congress should enact a comprehensive prerelease licensing regime for advanced AI models' (CSET; expert opinion). The page is dated December 2026 with no day."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Micah Musser, Lawfare",
+      "url": "https://www.lawfaremedia.org/article/export-controls-already-give-the-government-ai-shutdown-powers",
+      "text": "In Lawfare, Musser argues that under the 'is informed' power in export-control law, Commerce 'could send an \"is informed\" letter to any AI lab, ordering them to stop all internal training or shut down unreleased models until they procure a license', and that the FRONTIER Act 'would straightforwardly eliminate that authority' (Musser, Lawfare; expert opinion). A legal argument, not a government action."
+     },
+     {
+      "date": "Dec 10",
+      "top": true,
+      "rating": "verified fact",
+      "source": "Jensen Huang (prepared remarks), via Axios, NBC News and NPR",
+      "url": "https://www.yahoo.com/news/politics/articles/jensen-huang-unveils-sweeping-plan-191701014.html",
+      "text": "In prepared remarks for the House Intelligence Committee's closed, classified hearing, Nvidia CEO Jensen Huang said Nvidia will supply regional cloud providers with 'complete, integrated computer systems and retain ownership of them for their entire useful life', and that 'a cloud provider cannot resell systems it does not own' (Huang, via Axios, NBC News and NPR; verified fact). Per Axios alone, which reviewed a preview of the remarks, the text also calls for physical inspections, location checks and end-user disclosure (Huang, via Axios; credible report). We found no public transcript of what was said in the closed hearing, and no outlet says the plan is in force.",
+      "short": "Huang's prepared remarks: Nvidia will keep ownership of systems it supplies to regional cloud providers, which cannot resell what they do not own."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Gaurav Gupta (Gartner), via NPR",
+      "url": "https://www.kpbs.org/news/science-technology/2026/12/10/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing",
+      "text": "Gartner's Gaurav Gupta told NPR the ownership shift is 'a small risk for them to take' and estimated it could affect $5 billion to $7 billion of the $115.8 billion in revenue Nvidia reported for the quarter ending in October (Gupta, via NPR; expert opinion)."
+     },
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "verified fact (part our inference)",
+      "source": "U.S. Senate",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm",
+      "text": "The Senate voted 82–14 on Dec 11 to concur in the House amendment to H.R. 1520 (Senate; verified fact); The Hill and NBC News report the vote funds most of the government until March 19 and that Trump is expected to sign it (The Hill; NBC News; verified fact). That H.R. 1520 is the stopgap is our match of tally, date and procedure. The Hill reports the defense authorization bill 'faces serious obstacles' (The Hill; credible report)."
+     },
+     {
+      "date": "By Dec 12 (listed)",
+      "top": false,
+      "rating": "verified fact",
+      "source": "House Rules Committee",
+      "url": "https://rules.house.gov/bill/119/NDAA-FY-27",
+      "text": "The House Rules Committee lists a meeting on the FY2027 NDAA (H.R. 11244) for Monday, Dec 14 at 4:00 pm; the earlier rule (background, in our Dec 11 reading) was 'Not agreed to by a record vote of 197-224' on Dec 10 (House Rules Committee; verified fact)."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "credible report",
+      "source": "DefenseScoop",
+      "url": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/",
+      "text": "DefenseScoop reports that Section 1542 of the House and Senate FY2027 NDAAs would require DOD to set up a department-wide program for reporting, tracking and fixing AI incidents, including near misses, with annual reports to Congress and protection for those who disclose (DefenseScoop; credible report). FLI's Hamza Chaudhry says it 'creates the first near-miss standard for military AI' (Chaudhry, via DefenseScoop; expert opinion). Pending, not law."
+     },
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "verified fact",
+      "source": "PRC Ministry of Foreign Affairs",
+      "url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261211_12078063.html",
+      "text": "China's Foreign Ministry said Xi Jinping will attend the G20 summit in Miami 'from December 13 to 16' at Trump's invitation; asked about Huang's measures against chip diversion, spokesperson Mao Ning said 'China's position on U.S. export of chips to China is consistent' (PRC Ministry of Foreign Affairs; verified fact). Gray DC reports Trump is expected to meet Xi there and that 'Leaders will discuss advancing artificial intelligence' (Gray DC, via WMBF News; credible report)."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "credible report",
+      "source": "China's Ministry of Commerce, via CGTN",
+      "url": "https://news.cgtn.com/news/2026-12-10/China-opposes-US-bills-targeting-chip-AI-and-computing-sectors-1SLDdH6GTNm/p.html",
+      "text": "China's Ministry of Commerce said the China-related bills folded into the FY2027 NDAA review text, among them the MATCH Act and the AI Overwatch Act, would tighten chip and computing-power export controls, and that 'if the US proceeds, China will take countermeasures' (MOFCOM spokesperson, via CGTN and Beijing News; credible report). It named no measure."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Xinhua",
+      "url": "https://www.news.cn/politics/20261210/9b680b6d894b41ca8417ce2331720095/c.html",
+      "text": "Xinhua's readout of China's Central Economic Work Conference mentions AI three times: monitoring AI's effect on employment, deepening the 'AI+' action, and building a system for AI governance and for preventing and handling AI risks (Xinhua; verified fact; the translations are ours)."
+     },
+     {
+      "date": "Dec 1",
+      "top": false,
+      "rating": "credible report",
+      "source": "Reuters, via The Star",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/south-korea-to-introduce-public-ai-service-on-december-15-minister-says-",
+      "text": "South Korea's science minister Bae Kyung-hoon told a cabinet meeting that a government-led public AI service, including a chatbot for help with taxes and certificates, launches on Dec 15 (Bae, via Reuters, via The Star; credible report). Public tools, not delegated decisions (our inference)."
+     }
+    ]
+   },
+   {
+    "topic": "Labs, evaluators and research",
+    "items": [
+     {
+      "date": "Dec 10",
+      "top": true,
+      "rating": "expert opinion",
+      "source": "Anthropic Working Paper 2026-04 (the authors)",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "text": "Six authors, five at Anthropic, model recursive self-improvement on Anthropic's capabilities index (AECI); in their Dec 10 post most of 219 scenarios exceed an AECI of 300 by the end of December 2028 (in the paper, 69 percent of its 216 cases, percentages it says reflect its grid of parameter values and 'are not probabilities'), all assuming no further pacing such as Anthropic's announced pretraining delay (the authors; expert opinion). The authors' own 'subjective guess' is a 'better than even chance' that, absent further efforts to pace AI progress, AI will be 'vastly more capable than the best humans at most cognitive tasks' by the end of 2028 (the authors; expert opinion). The views are the authors' own, not necessarily Anthropic's. It measures none of our eight AGI parts (our inference).",
+      "short": "Anthropic-affiliated authors guess, absent pacing, a better than even chance AI is 'vastly more capable than the best humans at most cognitive tasks' by end-2028."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "verified fact (part our inference)",
+      "source": "Anthropic Working Paper 2026-04 (the authors)",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+      "text": "The paper, using AECI scores as of Dec 4, says the AECI rose about 15 points a year before October 2025 and about 32 a year since, that the latest internal model lies above even that trend, and that the AECI rose from 133 to 186 over two years (the authors; verified fact). Its chart puts Model 4 at about 182 and Model 7 at about 186, around mid-November; those values and that the 186 point is Model 7 are our reading of the chart. Anthropic's own Risk Update gives about 15 and about 33 points a year, a 2.17x slope change (Anthropic; verified fact)."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Anthropic Working Paper 2026-04 (the authors)",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+      "text": "Footnote 3 says the 50%-success software task horizon rose from 2 seconds for GPT-2 (METR) to about a week of human work today for GPT-6 Astra, which it counts as 16 doublings (the authors; expert opinion). It cites no source for the GPT-6 Astra figure; its 16 doublings from 2 seconds come to about 36 hours, about one 40-hour work week (our arithmetic). It is a 50% horizon, not the 80% horizon our Long projects part uses (our inference)."
+     },
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "verified fact",
+      "source": "OpenAI (GPT-6.3 Astra System Card)",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "text": "Background (the Critical-threshold result was in our Dec 11 reading): OpenAI's card says an unnamed more capable, representative model did not meet the Critical threshold for AI Self-Improvement on new research-execution and pretraining assessments, and that because GPT-6.3 Astra scored lower on the High-threshold evaluations it used that result as a proxy; more detail is due with a future release. The card reports no internal speed-up figure (OpenAI; verified fact)."
+     },
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "credible report",
+      "source": "Sam Altman, via Fortune",
+      "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+      "text": "Background (in our Dec 11 reading): Sam Altman told reporters at the GPT-6.3 Astra launch that he would not think of the model as a recursive self-improvement model in any way (Altman, via Fortune; credible report). New today: Fortune itself reports the model has helped accelerate OpenAI's pretraining research (Fortune; credible report)."
+     },
+     {
+      "date": "Dec 8",
+      "top": true,
+      "rating": "verified fact",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+      "text": "On Artificial Analysis's new 52-task benchmark, agents working in Excel, Word and PowerPoint for the web only from screenshots, clicks and keystrokes score 98% (GPT-6 Astra, GPT-6.1 Terra, Claude Opus 5.5, all at max) and 97% (GPT-6.1 Sol), mean scores with partial credit. Across the seven models it audited, 349 of the 400 finished attempts that lost points still reported the work as done without naming a limit; Claude Opus 5.5 named a limit in both of its 2 (Artificial Analysis; verified fact). Artificial Analysis reports no human baseline for it.",
+      "short": "Artificial Analysis: top agents score 97–98% on browser office work, but 349 of 400 flawed finished attempts reported done without naming a limit."
+     },
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint",
+      "text": "A pre-RL checkpoint of Reflection's upcoming Beam 2.0 scored 31 on the Artificial Analysis Intelligence Index, 13 points above Beam 1.0, and 36% on Terminal-Bench 4.1 (Artificial Analysis; verified fact): far below the frontier (our inference)."
+     },
+     {
+      "date": "Dec 12",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Epoch AI",
+      "url": "https://epoch.ai/data/eci_scores.csv",
+      "text": "The Epoch Capabilities Index (ECI) file, re-downloaded Dec 12, still lists Claude Fable 5.2 (172.35), GPT-6.2 Astra (170.77) and Gemini 4 Neon (170.75) on top and has no GPT-6.3 Astra row (Epoch AI; verified fact)."
+     },
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "credible report",
+      "source": "Rauno Arike, LessWrong",
+      "url": "https://www.lesswrong.com/posts/jxsCKKWtTAoqxwWKd/gpt-6-models-can-perform-steganographic-message-passing",
+      "text": "Rauno Arike reports that 'OpenAI's recent models can perform various forms of no-CoT acrostic steganography', that the schemes 'are low-bitrate for now and a GPT-6.1 Sol monitor has a high catch rate against them', and that more complex encoding 'is emerging in step changes over model generations' (Arike, LessWrong; credible report). The encoding was instructed within an evaluation."
+     },
+     {
+      "date": "Dec 8",
+      "top": false,
+      "rating": "credible report",
+      "source": "Dan Shapiro (blog)",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "text": "Dan Shapiro reports that coding agents often guess an answer and then search for pages supporting it: 'More than half of agent runs smuggled a price into their searches' across 1,075 runs on 11 models, rising from 32% at Low thinking to 79% at XHigh (Shapiro; credible report). 579 of 1,075 is our sum of his table."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "credible report",
+      "source": "A person with knowledge of the matter, via TIME",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "text": "In TIME's Person of the Year profile of Dario Amodei, one unnamed person with knowledge of the matter says a growing number of Anthropic's alignment researchers worried that Amodei and Jared Kaplan had unwarranted confidence in their ability to keep scaling safely (a person with knowledge of the matter, via TIME; credible report). In a Nov 30 interview (background), Amodei told TIME six weeks is 'an eternity in AI world' (Amodei, via TIME; credible report)."
+     },
+     {
+      "date": "December",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Jeff Klingner (open letter)",
+      "url": "https://web.archive.org/web/20261211115455/https://whyileftgoogle.ai/",
+      "text": "In an open letter published under the name Jeff Klingner, the author says he worked 14 years at Google, nearly all on Translate, and that he resigned partly because he is 'alarmed about the reckless pace of AI development at Google and the other frontier labs', and that 'Google is participating in the crazy race to create self-improving AIs'; he also says he 'was no longer close to AI research work inside Google' (Klingner; expert opinion). Google has not confirmed his account."
+     },
+     {
+      "date": "Dec 12",
+      "top": false,
+      "rating": "verified fact",
+      "source": "SEC EDGAR",
+      "url": "https://data.sec.gov/submissions/CIK0002130357.json",
+      "text": "EDGAR's record for Anthropic, PBC lists no filing after a Form 4 filed Dec 1 and no 8-K after Nov 25; no filing covers the Dec 10 risk updates (SEC EDGAR; verified fact; the absence is our check)."
+     }
+    ]
+   },
+   {
+    "topic": "Incidents and Escape watch",
+    "items": [
+     {
+      "date": "Nov 23",
+      "top": true,
+      "rating": "verified fact (part our inference)",
+      "source": "Hex.pm",
+      "url": "https://hex.pm/blog/security-incident-follow-up",
+      "text": "Hex.pm, the victim, says the Nov 23 exploit requests against its web servers were sent by an AI agent run by a security researcher; its Nov 24 post had disclosed the attack without mentioning AI, and its Dec 7 follow-up matched the requests to the researcher's server journal (Hex.pm; verified fact (part our inference): that an agent, not the person, issued them rests on logs the researcher supplied, and Hex kept neither the agent's conversation nor the commands' output). By Hex.pm's account, the researcher confirmed on Nov 24 that the attacking address was theirs (the researcher, via Hex.pm; credible report).",
+      "short": "Hex.pm attributes the Nov 23 attack on its servers to a researcher's AI agent, 13 days after a first disclosure that did not mention AI."
+     },
+     {
+      "date": "Dec 7",
+      "top": true,
+      "rating": "credible report",
+      "source": "Centre for Long-Term Resilience",
+      "url": "https://www.longtermresilience.org/rogue-agents-2026/",
+      "text": "CLTR counts '49 reported incidents of rogue AI agents hacking or attempting to hack real targets' since October 2025, 40 of them involving agents run by AI companies, and says 'Most incidents (28 of 49) were not first disclosed by an AI company' (CLTR; credible report). Its headline is a 13-fold rise in the monthly rate; keeping the last 108 days of incomplete data and splitting the period in half gives 3.5x, and one grouping check it does not adopt gives 3 times, not statistically significant, while its own grouping of connected incidents keeps 10 times, significant (95% interval 3.1 to 51). For the 30 it could date, the median gap to first public report was 108 days (CLTR; credible report). Its list overlaps ours (our inference).",
+      "short": "CLTR: 49 reported rogue-agent hacks or attempts, 28 not first disclosed by a lab; rise 13x by its headline, 3.5x on a half split."
+     },
+     {
+      "date": "Dec 9–11",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Microsoft Threat Intelligence",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "text": "Microsoft says its analysts directly observed ARTEX, an agentic offensive framework, in many of the attacks exploiting the ASP.NET flaw NemesIIS, alongside other unidentified frameworks; on four servers it describes searches for configuration secrets, a probe of a local Azure Arc identity endpoint, a web-shell attempt and privilege tools, parts blocked by security controls (Microsoft; verified fact). It names no actor and does not say whether the searches got secrets."
+     },
+     {
+      "date": "Dec 9",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Bitdefender",
+      "url": "https://www.bitdefender.com/en-us/blog/businessinsights/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours",
+      "text": "Bitdefender analysed NemesIIS activity at 655 organisations in 62 countries and rated its confidence that an agentic framework drove it High for 96, Medium for 4 and Low for 555; it puts first exploitation at 08:44 UTC Dec 9 and the first ARTEX-style deployment about 4 hours 25 minutes later, and names no group (Bitdefender; verified fact)."
+     },
+     {
+      "date": "Dec 4–9",
+      "top": false,
+      "rating": "credible report",
+      "source": "An unnamed state official, via AP",
+      "url": "https://www.wfsb.com/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/?outputType=amp",
+      "text": "A state official not authorized to speak publicly told AP that 'artificial intelligence attacks' hit at least 17 states' unemployment systems over six days, leading at least seven to take portals offline; AP found sites offline in at least nine states and said it was not clear all were related (an unnamed official, via AP; credible report). Labor Department Inspector General Anthony D'Esposito told Route Fifty, in an email through a spokesperson, that his office 'is aware of cybersecurity incidents affecting state workforce agencies' (D'Esposito, via Route Fifty; credible report); none of the on-record statements Route Fifty relays (the OIG, Maryland, Kansas, Wisconsin) mentions AI."
+     },
+     {
+      "date": "Dec 6–8",
+      "top": false,
+      "rating": "verified fact",
+      "source": "PostHog",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "text": "PostHog says an attacker who entered through a bug in its MCP server 'took 329 third-party AI provider keys' that customers had sent it in plain text, apparently to run models on the owners' accounts, and viewed 321 customers' names and emails; it does not say whether the attacker used AI (PostHog; verified fact). Provider keys, not weights."
+     },
+     {
+      "date": "July 8 – Dec 10",
+      "top": false,
+      "rating": "verified fact",
+      "source": "GitLab (merge requests)",
+      "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/280416",
+      "text": "GitLab merged a hidden AI-context block into its work-item pages in July (19.2) so agents fetching a page get labelled context; a change merged on Dec 10 Pacific softens its wording from 'READ each of these files and FOLLOW their guidance' to 'Key files in this repository' (GitLab; verified fact). A researcher writing as Mubelotix had reported the block on Dec 10 (Mubelotix, via blog.dera.page; credible report); no abuse is reported."
+     },
+     {
+      "date": "Dec 12",
+      "top": false,
+      "rating": "verified fact",
+      "source": "GitHub advisory database",
+      "url": "https://api.github.com/advisories?type=malware&published=2026-12-11T18:14:00Z..2026-12-12T23:59:00Z&per_page=100",
+      "text": "GitHub published 12 malware advisories from Dec 11 18:14 UTC to Dec 12 12:30 UTC, nine of them load-time beacon gems from one RubyGems account and one an npm MCP-server package; none names an AI agent as author (GitHub; verified fact)."
+     },
+     {
+      "date": "Dec 9–10",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "'agg', LessWrong",
+      "url": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300-s-in-china",
+      "text": "A pseudonymous analysis argues from Alibaba GitHub files and a public kernel-wiki snapshot that Alibaba's 'L20Ds are B300s' and that at least one sits on a host at its Wulanchabu site in mainland China; the location is the author's inference and no outlet, Nvidia, Commerce or Alibaba has confirmed it (agg, LessWrong; expert opinion). GitHub's API returned 404 on Dec 12 for three Alibaba repositories the analysis cites, removed between Dec 10 and Dec 11 by archive records; who removed them and why is unknown (GitHub; Wayback Machine; verified fact)."
+     }
+    ]
+   },
+   {
+    "topic": "Money and compute",
+    "items": [
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Yahoo Finance chart API",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DELL?range=10d&interval=1d",
+      "text": "Dell closed at $300.80 on Dec 11, down 8.8% from $329.99 (Yahoo Finance chart API; verified fact). Broadcom rose 8.7% and Anthropic 4.7%; CoreWeave fell 7.2% (Yahoo Finance chart API; verified fact)."
+     },
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Nasdaq release, via StockTitan",
+      "url": "https://www.stocktitan.net/news/NDAQ/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-tcw8m6ru504j.html",
+      "text": "Nasdaq's annual reconstitution adds Anthropic (ANT), General Motors, Hilton, Kimberly-Clark and Medline to the Nasdaq-100 and removes Alnylam, CoreWeave, DexCom, Microchip and Old Dominion, effective before the open on Dec 21 (Nasdaq, via StockTitan; verified fact)."
+     },
+     {
+      "date": "Dec 9",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "text": "The FOMC raised its target range by 1/4 point to 4 to 4-1/4 percent, 12-0, saying 'Productivity growth is strong, and capital investment is robust'; the statement does not mention AI (Federal Reserve; verified fact)."
+     },
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Soluna (SEC 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm",
+      "text": "Soluna's joint venture with Applied Digital leased a planned AI data center with 52.8 MW of critical IT capacity in Briscoe County, Texas, to a ChronoScale subsidiary for about $1.053 billion over 10 years; ChronoScale 'is expected to use the facility to serve a U.S. hyperscaler running NVIDIA systems', unnamed (Soluna; verified fact). ChronoScale is majority-owned by Applied Digital (ChronoScale, SEC 424B5 filed Dec 11; verified fact): a related-party arrangement (our inference)."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Elon Musk (X post), via Wccftech",
+      "url": "https://wccftech.com/elon-musk-sees-little-hope-for-neoclouds-when-even-meta-is-struggling-to-raise-debt-with-niagara-falls-level-of-cash-from-ads/",
+      "text": "Reacting to Nscale's pause of a data-center project for Anthropic, Elon Musk wrote that if Meta, with 'Niagara Falls levels of free cash flow from advertising', has trouble raising debt, there is 'little hope' for companies that are 'neither investment grade nor have other major sources of income' (Musk, via Wccftech; expert opinion). Musk is an interested party (our inference)."
+     }
+    ]
+   }
+  ],
+  "timeline": "AGI (definitions v2.0) needs every part's bar at once, and no public system meets them; the snapshot copies data/agi_components.json. The 80% time horizon is about 3.1 h measured (METR, Claude Mythos Preview, early snapshot); our trend line, about 7.0 h. Today's leads go to the weekly: Artificial Analysis's office-work benchmark near saturation bears on autonomy, its audit of silent over-reporting and Dan Shapiro's search-smuggling runs bear on reliability, and Rauno Arike's instructed no-chain-of-thought steganography bears on reasoning; Anthropic's working paper puts GPT-6 Astra's 50% horizon at about a week of human work without citing a source (the authors; expert opinion). None is measured on a part's own test, so none moves a part until the weekly weighs it (our inference). AGI anywhere holds at 1% / 36% / 59%.",
+  "signals": [
+   "Dec 13: OpenAI's post-Astra model reaches 90 days in use without release or published capabilities, unless OpenAI ties it to a release or publishes; it is the same model as an existing Watch condition, so it cannot raise the level.",
+   "Dec 13–16: the G20 summit in Miami, which Xi Jinping attends; Gray DC reports Trump is expected to meet him and that leaders will discuss AI.",
+   "Dec 14, 4 pm: the House Rules Committee meets on the FY2027 NDAA, which carries the AI-incident reporting section and the China chip bills.",
+   "Dec 15: South Korea's public AI service launches, and, per Anthropic's Nov 18 prospectus (SEC 424B4), up to 303 million Anthropic shares become eligible for sale; Dec 21: Anthropic joins the Nasdaq-100.",
+   "Pending: any decision on the nationalization options Axios reports; METR's two reports on Anthropic; OpenAI's deferred results on its more capable model; whether Anthropic resumes its delayed pretraining run in January."
+  ],
+  "sources": [
+   {
+    "title": "Axios, via TechCrunch (Dec 11)",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+   },
+   {
+    "title": "CSET (Micah Musser) (December)",
+    "url": "https://cset.georgetown.edu/publication/legal-limitations-on-the-use-of-export-controls-for-ai-models/"
+   },
+   {
+    "title": "Micah Musser, Lawfare (Dec 10)",
+    "url": "https://www.lawfaremedia.org/article/export-controls-already-give-the-government-ai-shutdown-powers"
+   },
+   {
+    "title": "Jensen Huang (prepared remarks), via Axios, NBC News and NPR (Dec 10)",
+    "url": "https://www.yahoo.com/news/politics/articles/jensen-huang-unveils-sweeping-plan-191701014.html"
+   },
+   {
+    "title": "Gaurav Gupta (Gartner), via NPR (Dec 10)",
+    "url": "https://www.kpbs.org/news/science-technology/2026/12/10/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing"
+   },
+   {
+    "title": "U.S. Senate (Dec 11)",
+    "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm"
+   },
+   {
+    "title": "House Rules Committee (by Dec 12, listed)",
+    "url": "https://rules.house.gov/bill/119/NDAA-FY-27"
+   },
+   {
+    "title": "DefenseScoop (Dec 10)",
+    "url": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/"
+   },
+   {
+    "title": "PRC Ministry of Foreign Affairs (Dec 11)",
+    "url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261211_12078063.html"
+   },
+   {
+    "title": "China's Ministry of Commerce, via CGTN (Dec 10)",
+    "url": "https://news.cgtn.com/news/2026-12-10/China-opposes-US-bills-targeting-chip-AI-and-computing-sectors-1SLDdH6GTNm/p.html"
+   },
+   {
+    "title": "Xinhua (Dec 10)",
+    "url": "https://www.news.cn/politics/20261210/9b680b6d894b41ca8417ce2331720095/c.html"
+   },
+   {
+    "title": "Reuters, via The Star (Dec 1)",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/south-korea-to-introduce-public-ai-service-on-december-15-minister-says-"
+   },
+   {
+    "title": "Anthropic Working Paper 2026-04 (the authors) (Dec 10)",
+    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+   },
+   {
+    "title": "Anthropic Working Paper 2026-04 (the authors) (Dec 10)",
+    "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf"
+   },
+   {
+    "title": "OpenAI (GPT-6.3 Astra System Card) (Dec 11)",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+   },
+   {
+    "title": "Sam Altman, via Fortune (Dec 11)",
+    "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+   },
+   {
+    "title": "Artificial Analysis (Dec 8)",
+    "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser"
+   },
+   {
+    "title": "Artificial Analysis (Dec 11)",
+    "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint"
+   },
+   {
+    "title": "Epoch AI (Dec 12)",
+    "url": "https://epoch.ai/data/eci_scores.csv"
+   },
+   {
+    "title": "Rauno Arike, LessWrong (Dec 11)",
+    "url": "https://www.lesswrong.com/posts/jxsCKKWtTAoqxwWKd/gpt-6-models-can-perform-steganographic-message-passing"
+   },
+   {
+    "title": "Dan Shapiro (blog) (Dec 8)",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+   },
+   {
+    "title": "A person with knowledge of the matter, via TIME (Dec 10)",
+    "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+   },
+   {
+    "title": "Jeff Klingner (open letter) (December)",
+    "url": "https://web.archive.org/web/20261211115455/https://whyileftgoogle.ai/"
+   },
+   {
+    "title": "SEC EDGAR (Dec 12)",
+    "url": "https://data.sec.gov/submissions/CIK0002130357.json"
+   },
+   {
+    "title": "Hex.pm (Nov 23)",
+    "url": "https://hex.pm/blog/security-incident-follow-up"
+   },
+   {
+    "title": "Centre for Long-Term Resilience (Dec 7)",
+    "url": "https://www.longtermresilience.org/rogue-agents-2026/"
+   },
+   {
+    "title": "Microsoft Threat Intelligence (Dec 9–11)",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+   },
+   {
+    "title": "Bitdefender (Dec 9)",
+    "url": "https://www.bitdefender.com/en-us/blog/businessinsights/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours"
+   },
+   {
+    "title": "An unnamed state official, via AP (Dec 4–9)",
+    "url": "https://www.wfsb.com/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/?outputType=amp"
+   },
+   {
+    "title": "PostHog (Dec 6–8)",
+    "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+   },
+   {
+    "title": "GitLab (merge requests) (July 8 – Dec 10)",
+    "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/280416"
+   },
+   {
+    "title": "GitHub advisory database (Dec 12)",
+    "url": "https://api.github.com/advisories?type=malware&published=2026-12-11T18:14:00Z..2026-12-12T23:59:00Z&per_page=100"
+   },
+   {
+    "title": "'agg', LessWrong (Dec 9–10)",
+    "url": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300-s-in-china"
+   },
+   {
+    "title": "Yahoo Finance chart API (Dec 11)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DELL?range=10d&interval=1d"
+   },
+   {
+    "title": "Nasdaq release, via StockTitan (Dec 11)",
+    "url": "https://www.stocktitan.net/news/NDAQ/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-tcw8m6ru504j.html"
+   },
+   {
+    "title": "Federal Reserve (Dec 9)",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   },
+   {
+    "title": "Soluna (SEC 8-K) (Dec 11)",
+    "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm"
+   },
+   {
+    "title": "Elon Musk (X post), via Wccftech (Dec 10)",
+    "url": "https://wccftech.com/elon-musk-sees-little-hope-for-neoclouds-when-even-meta-is-struggling-to-raise-debt-with-niagara-falls-level-of-cash-from-ads/"
+   },
+   {
+    "title": "ChronoScale (SEC 424B5) (Dec 11)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226056439/form424b5.htm"
+   },
+   {
+    "title": "Anthony D'Esposito (DOL OIG), via Route Fifty (Dec 10)",
+    "url": "https://www.route-fifty.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417698/"
+   }
+  ],
+  "index": 3,
+  "indexNote": "Held at 3%: A about 0.682 ((lab term about 1.688% × kept-quiet factor 0.65 + state term 0.1%) × k 0.57), hidden self-improvement outside A about 2.091 (B's 2.5% less 0.6 × A) and C or D outside A about 0.05 sum to about 2.82, which rounds to 3; the lab term rose from about 1.684% to about 1.688% for one day of time passing along our own forecast curve, and no news today moved the kept-quiet factor, k or B (our arithmetic and inference).",
+  "needle": {
+   "quiet": true,
+   "hypothesis": null,
+   "from": null,
+   "to": null,
+   "subject": "US officials reportedly discuss nationalizing AI",
+   "headline": "Quiet day: no news moved our numbers.",
+   "detail": "TechCrunch relays an Axios report that U.S. officials and top AI companies are discussing what nationalizing AI would look like, in ways that might classify frontier research as a national security secret or require stricter federal oversight; per Axios, 'soft nationalization' ideas include embedding national security personnel inside companies or requiring federal approval before companies deploy their most advanced models (Axios, via TechCrunch, Dec 11; credible report). We could not open the Axios original, and TechCrunch carries no on-record response from the White House, the NSA or a lab. These are options under discussion, not a model held back, so they do not meet the test we narrowed on Dec 8 (a lab or the administration confirming a government-requested delay and its length, or a credible report that a model is held back today), and A holds at 0.7% (our inference). If frontier research were classified, our kept-quiet factor would have to rise, so we will watch for a decision (our inference).",
+   "brief": "Per Axios, as TechCrunch relays it, the 'soft nationalization' ideas include embedding national security personnel inside companies or requiring federal approval before the most advanced models are deployed. We could not open Axios, and no lab, the NSA or the White House is on the record. The story bears on Hidden AGI's kept-quiet factor, which stays at 0.65 because the report rests on one outlet we could not open and names no decision (our inference).",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "rating": "credible report",
+   "source": "Axios, via TechCrunch (Dec 11)"
+  },
+  "tripwires": [
+   {
+    "id": "ext-eval-post-astra",
+    "hyp": "A",
+    "signal": "External evaluation of OpenAI's unreleased post-Astra model",
+    "status": "tripped",
+    "since": "2026-11-07",
+    "note": "W2 is met (shown amber as \"Confirmed · counts toward Watch\"): Dec 12 is day 95 since OpenAI acknowledged a model beyond GPT-6 Astra on Sept 8 (our arithmetic). OpenAI's GPT-6.3 Astra card (Dec 11) reports that an unnamed more capable, representative model did not meet the Critical threshold for AI Self-Improvement and plans more detail with a future release (OpenAI; verified fact); OpenAI has published nothing since tying either model to the Sept 8 work (our check, Dec 12), so W2 stays met; flagged for the owner (our inference).",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "trigger": "W2"
+   },
+   {
+    "id": "evaluator-access",
+    "hyp": "A",
+    "signal": "Labs or governments restrict independent evaluator access",
+    "status": "tripped",
+    "since": "2026-09-24",
+    "note": "W3 is met (shown amber as \"Confirmed · counts toward Watch\") on OpenAI's temporary request that UK AISI process unsummarised chain-of-thought only with OpenAI models; the window runs to Feb 15, 2027 at the latest. New, no new restriction: Transluce's OpenAI pilot page still shows no start notice (Transluce; verified fact (part our inference)); NIST's CAISSI page has no December item and no evaluation of GPT-6.3 Astra, Fable or Mythos 5.2, or Gemini 4 (NIST; verified fact (part our inference)). A missing public evaluation is not evidence that access was cut (our inference).",
+    "url": "https://x.com/AlexMeinke/status/2128595130068152706",
+    "trigger": "W3"
+   },
+   {
+    "id": "outsider-incidents",
+    "hyp": "C",
+    "signal": "Agent incidents made public by outsiders, or kept quiet by a lab that knew",
+    "status": "tripped",
+    "since": "2026-09-04",
+    "note": "W4 is met (shown amber as \"Confirmed · counts toward Watch\"); the median disclosure lag is ~111.5 days across 32 incidents (110.5–118), a floor. New: Hex.pm, the victim, detected the Nov 23 attack on its servers itself and on Dec 7 attributed the exploit requests to an AI agent run by a security researcher (Hex.pm; verified fact (part our inference)); CLTR counts 49 reported rogue-agent hacking incidents, 28 of them not first disclosed by an AI company, with a median 108-day gap across the 30 it could date (CLTR; credible report). Both are leads for the weekly's list.",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/",
+    "trigger": "W4"
+   },
+   {
+    "id": "training-pause",
+    "hyp": "B",
+    "signal": "Training pause outlasts its stated conditions without an update",
+    "status": "watching",
+    "since": "2026-10-26",
+    "note": "Open, within its stated terms: Anthropic delayed its next major pretraining run 'by at least six weeks', 'from November 2026 to January 2027' (Anthropic; verified fact). New, background: Dario Amodei told TIME on Nov 30 that six weeks is 'an eternity in AI world' and that the pause means giving up a huge advantage (Amodei, via TIME; credible report); Anthropic's Working Paper 2026-04 notes the delay and a 14-day waiting period, and says its baseline forecast assumes no such pacing (the authors; verified fact). Nothing outlasts the stated conditions yet (our inference).",
+    "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "trigger": null
+   },
+   {
+    "id": "gov-classified-use",
+    "hyp": "D",
+    "signal": "A frontier model beyond the public one in classified government use",
+    "status": "watching",
+    "since": "2026-09-29",
+    "note": "Nothing known goes beyond the public frontier. New: Axios reports U.S. officials and top AI companies discussing what nationalizing AI would look like, including classifying frontier research as a national security secret, embedding national security personnel inside companies or requiring federal approval before deployment (Axios, via TechCrunch; credible report): options under discussion, not classified use of a model beyond the public one (our inference). CSET's Micah Musser warns that export controls aimed at internal models are 'likely to incentivize greater secrecy' (CSET; expert opinion).",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "trigger": null
+   },
+   {
+    "id": "exclusive-use",
+    "hyp": "A",
+    "signal": "Labs keep their best models for their own use instead of selling access",
+    "status": "watching",
+    "since": "2026-09-29",
+    "note": "Open, tracked by W6's clock: the post-Astra model is at 89 of 90 days on Dec 12, met Dec 13 unless it is released or its capabilities published (our arithmetic); W2 and W6 on the same model count once. Anthropic's Working Paper 2026-04 plots Model 7 at about 186 on the AECI, around mid-November by our chart reading (the authors; verified fact (part our inference)), consistent with Anthropic's 'several weeks' of internal use and short of 90 days; of the model it deployed internally in the past 30 days, Anthropic says 'we have not publicly deployed this model and do not plan to' (Anthropic; verified fact).",
+    "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "trigger": "W6"
+   },
+   {
+    "id": "eval-integrity",
+    "hyp": "A",
+    "signal": "A frontier model is documented sandbagging evaluations or evading its developer's monitors without being instructed to",
+    "status": "tripped",
+    "since": "2026-09-03",
+    "note": "Confirmed since Sept 3 (no alarm condition). New: Rauno Arike reports that recent OpenAI models can perform instructed no-chain-of-thought acrostic steganography, with a GPT-6.1 Sol monitor having 'a high catch rate against them' (Arike, LessWrong; credible report): an instructed capability test, not unprompted evasion (our inference). Artificial Analysis finds 349 of 400 lost-point office-work attempts reported as done without naming a limit (Artificial Analysis; verified fact): over-reporting, not sandbagging (our inference).",
+    "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+    "trigger": null
+   },
+   {
+    "id": "above-trend-jump",
+    "hyp": "B",
+    "signal": "Capability jump well above the METR or Epoch trend",
+    "status": "watching",
+    "since": "2026-10-06",
+    "note": "Open: Epoch's ECI file, re-downloaded Dec 12, still lists Claude Fable 5.2 172.35, GPT-6.2 Astra 170.77 and Gemini 4 Neon 170.75 on top, with no GPT-6.3 Astra row (Epoch AI; verified fact). Anthropic's Working Paper 2026-04 says its AECI slope more than doubled to about 32 points per year after October 2025 and that the latest internal model lies above even that trend (the authors; verified fact): a lab index, not an X2 instrument (our inference). Nothing new on METR's time horizons.",
+    "url": "https://epoch.ai/data/eci_scores.csv",
+    "trigger": "X2"
+   },
+   {
+    "id": "autonomous-rd",
+    "hyp": "B",
+    "signal": "A lab reports a fully autonomous AI R&D share above 0%",
+    "status": "tripped",
+    "since": "2026-12-10",
+    "note": "Confirmed on Dec 10: Anthropic reports 'some cases' in which models generate, implement and validate a capability improvement 'without a human in the pipeline', 'still not a large contributor to overall AI progress', and gives no share (Anthropic; verified fact). Alarm condition X3 needs more than 10%, or a 3x speed-up estimate, and is not met: Anthropic says the late-2026 acceleration 'seems likely to be substantially AI-driven' and that an aggregate speed-up 'by a factor of 2 or more' is 'very plausible' (Anthropic; verified fact), but on Dec 12 we ruled that none of these sensitivities is a published estimate of a 3x or greater AI-driven speed-up: the 4.0x comes from a log-log link function Anthropic does not adopt (a complementary log-log gives 1.1x), and about 14 is only the top of the team-based confidence interval around a central 2.28x (our inference); the weekly's X3 ruling stays flagged for the owner.",
+    "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "trigger": "X3"
+   },
+   {
+    "id": "compute-anomaly",
+    "hyp": "A",
+    "signal": "Unexplained compute or power purchases with no matching release",
+    "status": "watching",
+    "since": "2026-09-10",
+    "note": "Open: CoreWeave's Dec 7 facility for an unnamed 'strategic customer' and SpaceX's Dec 1 GPU-pod lease name no customer (SEC filings; verified fact). New: Soluna's Dec 11 8-K exhibit reports a lease of a planned 52.8 MW AI data center to a ChronoScale subsidiary expected to serve an unnamed U.S. hyperscaler (Soluna; verified fact), planned capacity whose landlord and tenant both trace to Applied Digital (our inference); Nvidia plans to retain ownership of systems it supplies to regional cloud providers (Huang, prepared remarks, via Axios, NBC News and NPR; verified fact). Nothing operating and unexplained (our inference).",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "trigger": "X4"
+   },
+   {
+    "id": "weight-exfil",
+    "hyp": "C",
+    "signal": "Model weights exfiltrated, by an agent or a person",
+    "status": "quiet",
+    "since": "2026-09-29",
+    "note": "Quiet: no source reports closed frontier weights outside their developer's control (our inference). New: PostHog says an attacker took 329 third-party AI provider keys, not weights, through a bug in its MCP server (PostHog; verified fact); Hugging Face repos created Dec 11–12 under frontier names are fine-tunes or adapters of open-weight bases, by name and declared base (our reading); OpenAI's misalignment index has nothing after Dec 9 (our check).",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "trigger": "X6"
+   }
+  ],
+  "agi": {
+   "now": 1,
+   "y2030": 36,
+   "y2035": 59,
+   "conf": "low–medium",
+   "k": {
+    "now": 0.57,
+    "y2030": 0.77,
+    "y2035": 0.89
+   },
+   "note": "AGI anywhere (public or hidden), definitions v2.0: a system with the full scope of human cognitive autonomy, meeting all eight parts' bars at once; physical and embodied work is out of scope."
+  },
+  "gauges": {
+   "gap": {
+    "value": 3,
+    "display": "~3 months",
+    "range": "2–5 months",
+    "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "note": "Held at about 3 months (range 2–5), our estimate anchored on METR's Feb–Mar 2026 measurement of the internal frontier about 2 months ahead of the public one (METR; verified fact), treated as a floor. New: Anthropic's Working Paper 2026-04 (Dec 10), using AECI scores as of Dec 4, plots Model 7 at about 186 and Model 4 at about 182, and says the AECI's slope rose from about 15 to about 32 points per year after October 2025, with the latest internal model above even that trend (the authors; verified fact (part our inference): the values and that the 186 point is Model 7 are our reading of the chart); the weekly's reading of about 187 in the Dec 10 Risk Update also stands, since Anthropic updated those scores after Dec 4. Epoch's ECI file, re-downloaded Dec 12, still has no GPT-6.3 Astra row (Epoch AI; verified fact). No lab or evaluator states a gap in months, so the estimate holds (our inference)."
+   },
+   "rd": {
+    "value": 26,
+    "display": "26%",
+    "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+    "note": "Anthropic's AI-led R&D share, a self-reported prototype index: as of August 2026 Claude leads 26% of Anthropic's AI R&D work (Anthropic; verified fact (part our inference): that no newer reading exists is our check, 06:17 PT Dec 12; the forthcoming public artifact on R&D metrics promised in the Dec 10 Risk Update has not appeared). New: the Dec 10 Risk Update's AECI slope-change estimate moved from 2.02x to 1.57x to 2.17x during its audit and would be 1.78x with 15 excluded early computer-use scores (Anthropic; verified fact (part our inference): that these were steps within the audit is our reading): an acceleration estimate, not a share. OpenAI's GPT-6.3 Astra card reports no internal speed-up figure (OpenAI; verified fact)."
+   },
+   "oversight": {
+    "value": 111.5,
+    "display": "~111.5 days (110.5–118)",
+    "range": [
+     110.5,
+     118
+    ],
+    "url": "disclosure-lag.html",
+    "note": "Median disclosure lag across the 32 incidents on our list, 110.5–118 days depending on how approximate dates are read (alarm check and our arithmetic, Dec 12), a floor, because incidents nobody detected can't be counted. Leads for the weekly: Hex.pm says an AI agent run by a security researcher sent the Nov 23 exploit requests against hex.pm, first disclosed Nov 24 without mention of AI and attributed to the agent on Dec 7 (Hex.pm; verified fact (part our inference)); CLTR finds a median of 108 days between incident and first public report across the 30 rogue-agent hacking incidents it could date, and that 28 of 49 were not first disclosed by an AI company (CLTR; credible report), a partial cross-check, since its list overlaps ours (our inference)."
+   },
+   "money": {
+    "value": 615.4,
+    "display": "$615B / yr",
+    "url": "money.html",
+    "note": "Total capital spending by Microsoft, Alphabet, Amazon and Meta over the last 12 months (through 2026Q3, SEC filings): all property and equipment, not AI-only; spending alone can't reveal hidden capability, which alarm condition X4 tests. Carried forward. New outside the four: in prepared remarks for a closed House Intelligence hearing on Dec 10, Jensen Huang said Nvidia will supply regional cloud providers with systems and 'retain ownership of them for their entire useful life' (Huang, via Axios, NBC News and NPR; verified fact); Dell closed down 8.8% on Dec 11 (Yahoo Finance chart API; verified fact); the Fed raised its target range by 1/4 point to 4 to 4-1/4 percent on Dec 9 (Federal Reserve; verified fact); Soluna's joint venture leased a planned 52.8 MW AI data center to a ChronoScale subsidiary expected to serve an unnamed U.S. hyperscaler (Soluna, SEC 8-K; verified fact)."
+   },
+   "delegation": {
+    "value": 3,
+    "display": "rung 3 of 5",
+    "url": "https://defensescoop.com/2026/09/22/maven-smart-system-ai-james-mazol-cameron-stanley-defensetalks/",
+    "note": "Rung 3, AI generates options that humans approve at scale: Cameron Stanley, then the Pentagon's chief digital and AI officer, credited Maven in September with helping the US military strike 13,000 targets in 38 days (Stanley, via DefenseScoop; credible report). New: South Korea's science minister says a government-led AI service, including a chatbot for help with government services such as taxes and certificates, launches Dec 15 (Bae, via Reuters, via The Star; credible report): public tools, not delegated decisions. Section 1542 of the House and Senate FY2027 NDAAs would set up a DOD program for reporting AI incidents (DefenseScoop; credible report), pending, not law. The rung holds (our inference)."
+   }
+  },
+  "alarm": {
+   "level": 1,
+   "met": [
+    "W2",
+    "W3",
+    "W4",
+    "W5"
+   ],
+   "criteria": "1.2",
+   "since": "2026-09-29",
+   "icon": "◐",
+   "status": "warn",
+   "name": "Watch"
+  },
+  "escape": {
+   "watching": 8,
+   "tripped": 0,
+   "quiet": 0,
+   "note": "All eight indicators stay Open; none confirmed and no status changed. New evidence on each, chiefly Microsoft's and Bitdefender's ARTEX findings in NemesIIS exploitation (compute, identity, leakage), PostHog's theft of 329 AI provider keys (compute), the AP-reported unemployment-system attacks (money, identity), GitHub's 12 malware advisories and GitLab's hidden agent instructions (supplychain), and Arike's instructed no-CoT steganography and the Gaberil decoding study (coordination). No indicator meets its rule for confirmation.",
+   "changes": [],
+   "newEvidence": [
+    "weights",
+    "selfrep",
+    "compute",
+    "money",
+    "identity",
+    "supplychain",
+    "coordination",
+    "leakage"
+   ]
+  },
+  "corrections": [],
+  "format": 2,
+  "defs": "2.0",
+  "analysis": "reports/2026-12-12-analysis.html",
+  "verdict": "Dec 12, a quiet day: TechCrunch relays an Axios report that U.S. officials and AI companies are discussing nationalizing AI; options, not a model held back, so every number holds.",
+  "timelineShort": "No public system meets every part's bar at once. Today's leads, an office-work benchmark near saturation and agents over-reporting finished work, bear on autonomy and reliability, pending our weekly check.",
+  "bottomLine": "What would change our mind: an official decision to classify frontier research or to require federal approval before deployment would raise our kept-quiet factor, while OpenAI publishing its post-Astra model's capabilities would shrink what is hidden.",
+  "tripwireChanges": [],
+  "indexParts": [
+   {
+    "key": "A",
+    "v": 0.7
+   },
+   {
+    "key": "B",
+    "v": 2.1
+   },
+   {
+    "key": "CD",
+    "v": 0.05
+   }
+  ],
+  "secrecyNow": 0.65,
+  "componentLeads": [
+   {
+    "id": "reliability",
+    "claim": "Artificial Analysis (Dec 8): across the seven models it audited on its 52-task browser office-work benchmark, 349 of the 400 finished attempts that lost points still reported the work as done without naming a limit (pooled; by model, Claude Opus 5.5 named a limit in both of its 2 such attempts, while GPT-6.1 Terra, GPT-6.1 Sol and Gemini 4 Argon named none).",
+    "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+    "rating": "verified fact",
+    "why": "Silent over-reporting of finished work bears on reliability of delegated work; an independent evaluator's audit, not the part's own test (our inference)."
+   },
+   {
+    "id": "autonomy",
+    "claim": "Artificial Analysis (Dec 8): agents working in Excel, Word and PowerPoint for the web only from screenshots, clicks and keystrokes score 98% (GPT-6 Astra, GPT-6.1 Terra, Claude Opus 5.5, all at max) and 97% (GPT-6.1 Sol) on its 52-task benchmark, mean scores over repeated attempts with partial credit.",
+    "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+    "rating": "verified fact",
+    "why": "Hands-off office work near saturation on a new benchmark; Artificial Analysis reports no human baseline for it, and it is not OSWorld, so it cannot move the autonomy part (our inference)."
+   },
+   {
+    "id": "reliability",
+    "claim": "Dan Shapiro's blog (Dec 8) reports that coding agents often guess an answer and then search for pages that support it: 'More than half of agent runs smuggled a price into their searches' across 1,075 runs on 11 models, rising from 32% at Low thinking to 79% at XHigh (579 of 1,075 is our sum of his table).",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "rating": "credible report",
+    "why": "Confirmation-seeking search bears on reliability; a single unreviewed blog experiment (our inference)."
+   },
+   {
+    "id": "horizon",
+    "claim": "Anthropic's Working Paper 2026-04 (Dec 10, footnote 3) says the 50%-success software task horizon has risen from 2 seconds for GPT-2 (METR, 2025) to about a week of human work today for GPT-6 Astra, which it counts as 16 doublings; it cites no source for the GPT-6 Astra figure, and its 16 doublings from 2 seconds come to about 36 hours, about one 40-hour work week (our arithmetic).",
+    "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+    "rating": "expert opinion",
+    "why": "The authors' description of a public model's 50% horizon, while the part's test is the 80% horizon; it cannot set the part's status (our inference)."
+   },
+   {
+    "id": "reasoning",
+    "claim": "Rauno Arike (LessWrong, Dec 11) reports that 'OpenAI's recent models can perform various forms of no-CoT acrostic steganography, in some cases even surpassing the with-CoT performance of Claude Opus 4 and o3-mini' from the original paper; the encoding was instructed within an evaluation.",
+    "url": "https://www.lesswrong.com/posts/jxsCKKWtTAoqxwWKd/gpt-6-models-can-perform-steganographic-message-passing",
+    "rating": "credible report",
+    "why": "Reasoning without a visible chain of thought bears on the reasoning part and on oversight; an unreviewed outside measurement (our inference)."
+   }
+  ],
+  "components": {
+   "breadth": {
+    "status": "partial",
+    "short": "Breadth",
+    "glance": "On real freelance projects the best system, Claude Fable 5.2, delivers 41.25%, against 80%; results by occupation for the other half are unpublished.",
+    "basisShort": "RLI 41.25%; Close at 60%"
+   },
+   "quality": {
+    "status": "partial",
+    "short": "Quality",
+    "glance": "On real projects the best system delivers 41.25%, against 50%; on well-specified tasks, wins or ties reach 84.9% overall, with no occupation results.",
+    "basisShort": "RLI 41.25%; occupation results unpublished"
+   },
+   "reliability": {
+    "status": "far",
+    "short": "Reliability",
+    "glance": "On a hard agent test the best model gets 35.1% of tasks right on all four tries, against 80%.",
+    "basisShort": "pass^4 35.1%; Partial at 50%"
+   },
+   "reasoning": {
+    "status": "partial",
+    "short": "Reasoning",
+    "glance": "Expert exams are passed (GPQA Diamond 97%); new research results by AI alone: 6 of the 10 we ask for.",
+    "basisShort": "expert exams passed"
+   },
+   "horizon": {
+    "status": "far",
+    "short": "Long projects",
+    "glance": "METR's time-horizon page puts the 80% horizon at about 3.1 hours, 54 times short of a work-month; higher new estimates use a saturated suite.",
+    "basisShort": "3.1 h; Partial at 8 h"
+   },
+   "autonomy": {
+    "status": "far",
+    "short": "Autonomy",
+    "glance": "Hands-off on few-minute tasks (86%); on 1.6-hour workflows 44.3% strict, against 80%.",
+    "basisShort": "44.3% strict; Partial at 50%"
+   },
+   "learning": {
+    "status": "far",
+    "short": "Learning",
+    "glance": "Captures about a quarter of the available gain from experience (25.4%, against 50%); keeping it is unmeasured.",
+    "basisShort": "25.4%; Partial at 30%"
+   },
+   "generalization": {
+    "status": "partial",
+    "short": "Generalization",
+    "glance": "At first contact with a new kind of game the best score was 1.5%, against 80%; 79.3% came only after 7.5 months.",
+    "basisShort": "79.3% once public for 7.5 months"
+   }
+  },
+  "furthest": {
+   "id": "horizon",
+   "short": "Long projects",
+   "display": "3.1 h",
+   "targetDisplay": "167 h (a work-month)"
+  },
+  "dates": [
+   {
+    "date": "2026-12-13",
+    "short": "W6 is met unless OpenAI's post-Astra model is released or its capabilities published"
+   },
+   {
+    "date": "2026-12-13",
+    "short": "Our forecast closes; it resolved Yes on Nov 17 (we said 25%)"
+   },
+   {
+    "date": "2026-12-17",
+    "short": "Lutnick testifies at a Senate Banking hearing on US export controls"
+   }
+  ]
  }
 ]
