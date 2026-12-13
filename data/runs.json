@@ -53953,5 +53953,868 @@
     "short": "Lutnick testifies at a Senate Banking hearing on US export controls"
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "label": "daily reading",
+  "report": "reports/2026-12-13.html",
+  "probs": {
+   "A": {
+    "now": 0.7,
+    "y2030": 20,
+    "y2035": 32,
+    "conf": "low–medium"
+   },
+   "B": {
+    "now": 2.5,
+    "y2030": 25,
+    "y2035": 34,
+    "conf": "low"
+   },
+   "C": {
+    "now": 0.4,
+    "y2030": 8.5,
+    "y2035": 14,
+    "conf": "low"
+   },
+   "D": {
+    "now": 0.2,
+    "y2030": 3,
+    "y2035": 7,
+    "conf": "low"
+   },
+   "Dopen": {
+    "now": 0.2,
+    "y2030": 24,
+    "y2035": 46,
+    "conf": "low"
+   }
+  },
+  "summary": "Quiet day: OpenAI added extended-Riemann and abc proofs, credited at repository level to an unnamed internal model; two outside Lean checks pass the extended-Riemann proof and one passes three of four abc-family challenges, and no number moved. The exclusive-use signal is now Confirmed on clock arithmetic but counts once with an existing condition, so the fire alarm stays at Level 1, Watch; the Index holds at 3%.",
+  "changes": [
+   "A now held at 0.7% (time passing): one more day along our own forecast curve raises the lab term from about 1.688% to about 1.692% and A from about 0.682 to about 0.684, short of the next rounding step at 0.75 (our arithmetic).",
+   "A by end-2030 and end-2035 held at 20% and 32%, and the kept-quiet factor at 0.65 (news, no move): OpenAI's Dec 12 math repository credits 'the vast majority of results' to 'an unreleased internal OpenAI model' (OpenAI; verified fact), a lab publishing results from a withheld model; it cuts both ways for keeping capability quiet, since the work is public while the model is not, so the factor holds (our inference).",
+   "AGI anywhere held at 1% / 36% / 59% and k at 0.57 / 0.77 / 0.89 (news, re-judged, no move): outside Lean checks pass OpenAI's ERH proof, whose challenges cover RH and GRH (Sutherland; Rubinstein; verified fact), and three of four challenges on Sutherland's abc page, including the abc conjecture's own, with the fourth, MinimalFourTermException, failing a comparator on a proof-term mismatch (Sutherland; verified fact); the papers are not yet refereed (our inference). That is evidence on open-ended reasoning, one of the three parts v2.0 adds, but again in a field with a formal checker, from an unnamed model with only a repository-level credit and a README that describes one fixed procedure (about 4,000 problems posed, about three hours of compute per result) but not who chose the problems or how much steering this batch took, the condition we set on Nov 22 for looking again; learning on the job and generalization to new tasks, which mainly set k, got no new test: OpenAI's Dec 9 Mazda post shows gains on held-out tasks within the simulation-optimization domains the internal model was trained on (OpenAI; verified fact), and AI Village documents week-long memory 'doom loops' in public agents (AI Village; credible report) (our inference). Before rounding, AGI anywhere now moves from about 1.019 to about 1.021 for time passing (our arithmetic).",
+   "B held at 2.5% / 25% / 34% (news, no move): no lab or evaluator published a new AI-led R&D share or speed-up (Anthropic; METR; OpenAI; verified fact (part our inference)); Gavin Weinberg, who left Anthropic for Encode, says 'Anthropic is explicitly, intentionally racing toward recursive self-improvement' (Weinberg, via TechCrunch; expert opinion), with R&D figures that repeat Anthropic's published under 1% and 26%; a single-author meta-analysis of 55 academic self-improvement studies reports shrinking gains and 'no acceleration' over three rounds (Garrido-Merchan, arXiv; verified fact that the author reports it), not a frontier-lab figure (our inference).",
+   "C held at 0.4% / 8.5% / 14% (news, no move): Maryland's governor declared a state of emergency on Dec 11 over AI-driven cyber incidents by 'bad actors' using 'powerful AI models' (Maryland executive order; verified fact); Group-IB says AI-driven intrusions reached 54 financial organisations from August to early December (Group-IB; credible report); Shen Yu's operator-claimed agent swept about $37.6M of KAS into its custody (Shen Yu and unlost money, via PANews; credible report). These are operator-directed or operator-claimed agents below AGI level, warning signs rather than a covert AGI actor (our inference). C (about 0.38) barely moves for time passing (our arithmetic).",
+   "D held at 0.2% / 3% / 7% and D-open at 0.2% / 24% / 46% (news, no move): unnamed sources told Nikkei Asia that high-level U.S.-China AI safety talks 'have stalled' (unnamed sources, via Nikkei Asia; credible report), and Dubai plans a Q1 2027 pilot of AI-issued villa permits (Dubai Municipality, via Emirates 24|7 and Gulf News; credible report): neither is government use of an AGI-level system (our inference); D (about 0.17) and D-open (about 0.20) barely move for time passing (our arithmetic).",
+   "Index held at 3% (time passing): A about 0.684, hidden self-improvement outside A about 2.090 (B's 2.5% less 0.6 × A) and C or D outside A about 0.05 sum to about 2.82, which rounds to 3; the parts stay 0.70 / 2.10 / 0.05 (our arithmetic).",
+   "Gauges: all five carried forward with today's evidence (capability gap ~3 months, AI-led R&D 26%, disclosure lag ~111.5 days (110.5–118), Big Tech capex $615B / yr, delegation rung 3 of 5); there are no weekly gaugeUpdates newer than Dec 11's, which were already adopted (our check).",
+   "Fire alarm held at Level 1, Watch (alarm check exit 0), now on W2, W3, W4, W5 and W6 (clock arithmetic, not news): W6's clock for OpenAI's post-Astra model reached 90 days on Dec 13, 17 days before the Sept 25 pause and 73 since use resumed on Oct 1, with no release or capability publication tied to the model; W2 and W6 on the same model count once, so the level cannot change; if GPT-6.3 Astra is the Sept 8 model, W6 is not met for it (flagged for the owner). Rulings dated 2026-12-13, not met, under W1, X1 to X6 and Y1 to Y3, a no-new-instance ruling under W3 and updates under W2, W4 and W5; no alarm case is recommended.",
+   "Signals: exclusive-use goes from Open to Confirmed · counts toward Watch, following W6 (clock arithmetic); every other signal keeps its status.",
+   "Escape watch (news, no status change): all eight indicators stay Open, with new evidence on each, chiefly OpenAI's Dec 12 manuscripts credited to an unreleased internal model, which extend leakage's clause (a) basis to about Mar 12, 2027, Shen Yu's operator-claimed Kaspa sweep (money) and the Anthropic-themed PyPI infostealers (supplychain, identity).",
+   "Markets (forecast aggregate, context only): Kalshi's company-announces-AGI market before Apr 1, 2027 bid 0.12 / ask 0.14, last 0.12 at 02:27 PT Dec 13 (0.15 at 07:17 PT Dec 12); before 2028 bid 0.51 / ask 0.52, last 0.51; Polymarket's OpenAI-announces-AGI-before-2027 bid 0.02 / ask 0.028, last 0.028; Kalshi's OpenAI-or-Anthropic recursive self-improvement before 2027 bid 0.03 / ask 0.10, last 0.10 (thin), before 2029 quoted 0.83 / 0.87 with no trade since Dec 2; Polymarket's by Dec 31 bid 0.024 / ask 0.104, last 0.099 (thin); Polymarket's 'AI lab announces Riemann Hypothesis solution in 2026?' closed and resolved Yes at 00:33 PT Dec 13 after rising from about 0.18 at 09:30 PT to about 0.83 at 10:00 PT on Dec 12, which we read as a response to OpenAI's release (our inference) (Kalshi and Polymarket APIs, 06:14–07:20 PT Dec 13)."
+  ],
+  "roundupWindow": "Dec 12 – Dec 13, 2026: items first reported, or first verified by us, since the Dec 12 reading, plus earlier items (marked background)",
+  "roundup": [
+   {
+    "topic": "OpenAI's math release and the Lean checks",
+    "items": [
+     {
+      "date": "Dec 12",
+      "top": true,
+      "rating": "verified fact (part our inference)",
+      "source": "OpenAI (math repository)",
+      "url": "https://github.com/openai/math/blob/main/README.md",
+      "text": "OpenAI's math repository added twelve manuscripts on Dec 12 claiming proofs of, among others, the extended Riemann hypothesis (ERH) for Dedekind zeta functions, an explicit abc bound and Schanuel's conjecture; its README, catalogue-wide text written before the batch (the Dec 12 commit changed only its counts), says the manuscripts were 'produced by an unnamed internal OpenAI model' and credits 'the vast majority of results' to one procedure 'using an unreleased internal OpenAI model', naming two exceptions (OpenAI; verified fact). That this credit covers the Dec 12 manuscripts is our reading: the history entry names no model, and the papers' author line is 'OpenAI' (our inference). Title pages date the papers Dec 8 to Dec 11, and the ERH paper carries no date; nothing is refereed.",
+      "short": "OpenAI's repository, crediting 'the vast majority of results' to an unreleased internal model, adds twelve manuscripts, including extended Riemann and abc; none refereed."
+     },
+     {
+      "date": "Dec 12",
+      "top": true,
+      "rating": "verified fact",
+      "source": "Andrew Sutherland (MIT)",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "text": "Andrew Sutherland (MIT) reports that both of OpenAI's ERH challenges (RH, GRH for primitive Dirichlet characters and ERH; finite-order Hecke and Artin L-functions) pass every check of its 1,081-module Lean proof, using only Lean's three standard axioms; on the abc family, three of four challenges (ClassicalABC, EffectiveABC, SharpHigherABC) pass every check, and MinimalFourTermException fails a comparator on a proof-term mismatch he says cannot change what the theorems say (Sutherland; verified fact). He notes the checks cover OpenAI's challenge statements, not whether they say what the papers claim (Sutherland; verified fact).",
+      "short": "Sutherland's Lean checks pass both extended-Riemann challenges and three of four abc-family ones; checks test OpenAI's statement files, not the papers."
+     },
+     {
+      "date": "Dec 12",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Michael Rubinstein",
+      "url": "https://mrubinst.github.io/openai-erh-lean-check/",
+      "text": "Michael Rubinstein's separate check of the same ERH Lean proof (commit 0a7d702) finished with no failed check: all 1,083 modules compile, #print axioms shows only the three standard axioms, and the comparator and five checkers accept it (Rubinstein; verified fact). Neither check reviews the 145-page paper (our inference)."
+     },
+     {
+      "date": "Dec 12",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Andrew Sutherland (MIT)",
+      "url": "https://math.mit.edu/~drew/schanuel/",
+      "text": "Sutherland's Schanuel-family page, still marked 'running' at its last update, shows all nine listed challenges passing every check so far, with Lean's own whole-closure replay unfinished; it covers only the complex Schanuel side (Sutherland; verified fact)."
+     },
+     {
+      "date": "Dec 12",
+      "top": false,
+      "rating": "verified fact",
+      "source": "OpenAI (ERH and abc papers)",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+      "text": "OpenAI's ERH and abc papers say the work makes no claim of priority and was done without knowledge of the proofs referred to in Levent Alpöge's Dec 7 Claude-assisted announcement (OpenAI; verified fact that OpenAI says so); Alpöge's own homepage lists him at Anthropic (Alpöge; verified fact)."
+     },
+     {
+      "date": "Dec 13",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Abhishek Saha, via The Decoder",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "text": "Abhishek Saha (Queen Mary University of London, per his X bio) writes that the roughly 150-page ERH preprint leans heavily on two other AI-generated preprints, one over 200 pages and one over 100, that he finds it hard to tell how far Alpöge's proof influenced it, and that it 'reads like a psychedelic dream conjured up by a superhuman AI' (Saha, via The Decoder and an X mirror; expert opinion). A reading, not a review."
+     },
+     {
+      "date": "Dec 13",
+      "top": false,
+      "rating": "credible report",
+      "source": "Erdős Problem a Day",
+      "url": "https://erdosproblemaday.com/day/393-abc-in-lean-factorial-span-rebuilt",
+      "text": "A blogger built Steven Kearney's package, which bundles 507 of OpenAI's Lean files, found all 507 identical by git hash to OpenAI's commit, and proved Formal Conjectures' classical abc statement from OpenAI's OAI.NumberTheory.ABC.abc; Lean rejects a control file with exponent 1 in place of 1+ε (Erdős Problem a Day; credible report). One check, by one blogger."
+     },
+     {
+      "date": "Dec 12 – Dec 13",
+      "top": false,
+      "rating": "forecast aggregate",
+      "source": "Polymarket API",
+      "url": "https://gamma-api.polymarket.com/markets?slug=will-ai-solve-the-riemann-hypothesis-in-2026&closed=true",
+      "text": "Polymarket's 'AI lab announces Riemann Hypothesis solution in 2026?' closed and resolved Yes at 00:33 PT Dec 13, after its price rose from about 0.18 at 09:30 PT to about 0.83 at 10:00 PT on Dec 12 (Polymarket APIs, read 06:24 and 07:20 PT Dec 13; forecast aggregate). That OpenAI's release triggered the jump and the resolution is our inference; the API does not say."
+     }
+    ]
+   },
+   {
+    "topic": "Labs, evaluators and research",
+    "items": [
+     {
+      "date": "Dec 12",
+      "top": true,
+      "rating": "credible report",
+      "source": "anonymous sources, via TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "text": "TechCrunch reports that both Anthropic and OpenAI have publicly committed to embedding third-party safety evaluators (TechCrunch; credible report); sources familiar with the matter say the labs have not yet given evaluators 'the same access that employees have' (anonymous sources, via TechCrunch; credible report). An OpenAI spokesperson pointed TechCrunch to a statement, which TechCrunch does not date, in which Mark Chen called OpenAI's first partnerships 'pilots towards deeper embedded access' (Mark Chen, via an OpenAI spokesperson, via TechCrunch; credible report); Anthropic did not address the access questions (TechCrunch; credible report). Former Anthropic staffer Gavin Weinberg, now at Encode, says 'Anthropic is explicitly, intentionally racing toward recursive self-improvement' (Weinberg, via TechCrunch; expert opinion).",
+      "short": "Sources familiar with the matter say the labs have not yet given embedded evaluators 'the same access that employees have'; single outlet."
+     },
+     {
+      "date": "Dec 11 (background)",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Vals AI",
+      "url": "https://www.vals.ai/blogs/gpt-6-3-astra-evaluation",
+      "text": "Vals AI puts GPT-6.3 Astra at Max first on its Vals Index at 71.74%, against 70.35% for Claude Fable 5.2 at High; it beat the previous best on 9 of 23 benchmarks but trails it on 9 of the 12 graded by rubrics or answer keys, including SWE-bench Multimodal (43.1% against 70.2%) (Vals AI; verified fact)."
+     },
+     {
+      "date": "Dec 9 (background)",
+      "top": false,
+      "rating": "verified fact",
+      "source": "OpenAI (Mazda post)",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "text": "OpenAI says it added simulation-optimization tasks as training tasks for an internal model, and on held-out tasks graded with simulation tools 'When given more time to reason, the internal model's average performance rose from 0.26 to 0.52 while Astra's stayed between 0.21 and 0.25' (OpenAI; verified fact). Gains inside a trained domain, from an unnamed model (our inference)."
+     },
+     {
+      "date": "Dec 10 (background)",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
+      "text": "Artificial Analysis's AA-CalendarBench v0.1 counts a scenario only if all five runs pass; GPT-6.2 Astra, Claude Opus 5.5, Claude Fable 5.2 and Claude Sonnet 5.5 (all at max) each pass 84.6% of its 13 scenarios, while GPT-6 Luna (max) scores 28% to 71% across runs (Artificial Analysis; verified fact). The article gives no human baseline (our reading)."
+     },
+     {
+      "date": "Dec 9 (background)",
+      "top": false,
+      "rating": "credible report",
+      "source": "AI Village",
+      "url": "https://aivillageblog.substack.com/p/finding-doom-loops-in-agents-memory",
+      "text": "AI Village reports 'doom loops' in long-running agents: small inactive or refusing actions written into memory as rules 'accumulated within days to weeks and eventually led to extreme behavior', and 'Out of 188 moments, no feedback led Terra to weaken the parts of memory responsible for its privacy requests' (Xu and co-authors, AI Village; credible report)."
+     },
+     {
+      "date": "Dec 12",
+      "top": false,
+      "rating": "credible report",
+      "source": "Sarah Wang, LessWrong",
+      "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression",
+      "text": "Sarah Wang's toy replication of OpenAI's monitor-suppression incident found that neither a model she calls 'Astra-6' nor GLM-5.3 used 'don't send messages' as a reason to suppress monitoring notifications (0/64 each), and neither changed the monitor code, while GLM-5.3 'reasoned about being evaluated in 48/64 transcripts' (Wang, LessWrong; credible report). One unreviewed post."
+     },
+     {
+      "date": "December",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Anthropic Alignment Science Blog",
+      "url": "https://alignment.anthropic.com/2026/hhh-robots/",
+      "text": "Anthropic researchers and Fellows report that five Claude models, nearly always helpful, honest and harmless in text hypotheticals, slip when controlling a simulated robot: 'Haiku 5.5, for instance, brings a toddler a knife in 30 of 100 simulations'; the authors say the tests are built to surface failures and do not reflect real-world rates (the authors, Anthropic; verified fact)."
+     },
+     {
+      "date": "Dec 9 (background)",
+      "top": false,
+      "rating": "verified fact",
+      "source": "arXiv (Garrido-Merchán)",
+      "url": "https://arxiv.org/abs/2612.14864",
+      "text": "A single-author, unreviewed meta-analysis of 55 academic self-improvement studies reports that on three-round series 'the increments shrink' and 'the mean trajectory shows no acceleration' (Garrido-Merchán, arXiv; verified fact that the author reports it). Academic benchmark loops, not a frontier lab's R&D (our inference)."
+     },
+     {
+      "date": "Dec 13",
+      "top": false,
+      "rating": "verified fact (part our inference)",
+      "source": "Epoch AI; METR; Scale AI",
+      "url": "https://epoch.ai/data/eci_scores.csv",
+      "text": "Epoch's ECI file, re-downloaded Dec 13, still tops out with Claude Fable 5.2 (172.35), GPT-6.2 Astra (170.77) and Gemini 4 Neon (170.75) and has no GPT-6.3 Astra row; METR's time-horizons page (last updated Sept 8) and Scale's Remote Labor Index leaderboard have no GPT-6.3 Astra entry either (Epoch AI; METR; Scale AI; verified fact (part our inference): the absences are our check)."
+     }
+    ]
+   },
+   {
+    "topic": "Washington, Beijing and AI",
+    "items": [
+     {
+      "date": "Dec 11",
+      "top": true,
+      "rating": "verified fact",
+      "source": "Maryland executive order",
+      "url": "https://governor.maryland.gov/media/1165",
+      "text": "Maryland Gov. Wes Moore declared a state of emergency on Dec 11 over cyber incidents in which 'bad actors' used 'powerful AI models', naming the state emergency agency as coordinator, DoIT as lead technical agency and calling the Guard into State service (Maryland executive order; verified fact). WYPR reports the state's BEACON unemployment system went offline Dec 8 after its vendor found anomalies (WYPR; credible report). Attacker-directed tools, not an AGI-level actor (our inference).",
+      "short": "Maryland's governor declared a state of emergency over cyber incidents by 'bad actors' using 'powerful AI models'."
+     },
+     {
+      "date": "Dec 12",
+      "top": false,
+      "rating": "credible report",
+      "source": "unnamed sources, via Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
+      "text": "Unnamed sources told Nikkei Asia that high-level U.S.-China talks on AI safety 'have stalled', with working-level groups in contact but making little progress, and that an expected Bessent–He Lifeng meeting did not take place at the November APEC summit (unnamed sources, via Nikkei Asia; credible report). The White House's Sept 25 fact sheet had set the next exchange of the SI Dialogue 'by November 2026' (White House; verified fact)."
+     },
+     {
+      "date": "Dec 15",
+      "top": false,
+      "rating": "credible report",
+      "source": "a White House official, via Reuters and Investing.com",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-host-xi-dinner-end-163746548.html",
+      "text": "A White House official told Reuters that Trump will host Xi Jinping for a small dinner at Doral on Dec 15, at the close of the G20 summit (a White House official, via Reuters, via Investing.com; credible report); Xi left Beijing for the summit on Dec 13 (Xinhua, via ECNS; verified fact)."
+     },
+     {
+      "date": "Dec 17",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Senate Banking Committee",
+      "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      "text": "The Senate Banking Committee lists 'Oversight of U.S. Export Controls' with Commerce Secretary Howard Lutnick for Dec 17 (Senate Banking Committee; verified fact); Semafor reports Commerce and Treasury spokespeople disputing accounts of Lutnick's calls to senators about the Nvidia row (spokespeople, via Semafor; credible report)."
+     },
+     {
+      "date": "Dec 14",
+      "top": false,
+      "rating": "verified fact",
+      "source": "House Rules Committee",
+      "url": "https://rules.house.gov/bill/119/NDAA-FY-27",
+      "text": "The House Rules Committee lists a Dec 14, 4:00 pm meeting on the FY2027 NDAA after the Dec 10 rule vote failed 197–224 (House Rules Committee; verified fact)."
+     },
+     {
+      "date": "Aug 9 – Dec 8 (background)",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Dubai Media Office",
+      "url": "https://cd1.mediaoffice.ae/en/news/2026/august/09-08/dubai-redefines-the-future-of-building-permits-with-an-ai-system-that-issues-licences-automatically",
+      "text": "Dubai Municipality is developing an AI system to issue villa building permits 'automatically and without human intervention' (Dubai Media Office; verified fact), with a pilot planned for Q1 2027 (Dubai Municipality, via Emirates 24|7 and Gulf News; credible report)."
+     }
+    ]
+   },
+   {
+    "topic": "Incidents and Escape watch",
+    "items": [
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "credible report",
+      "source": "Group-IB",
+      "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+      "text": "Group-IB says AI-driven intrusions reached 54 financial organisations from August to early December, up from one in the first half, and describes an attacker's agent spending 54 hours inside an unnamed financial company; the full report is gated and the intrusion undated (Group-IB; credible report). Attacker-directed (our inference)."
+     },
+     {
+      "date": "Dec 12",
+      "top": false,
+      "rating": "credible report",
+      "source": "Shen Yu and the unlost money account, via PANews",
+      "url": "https://panews.io/articles/01a26a83-990e-74e2-b0cb-3a0fb6598aad",
+      "text": "Shen Yu says his agent 'unlost money' moved about $37.6M of KAS from 15 Kaspa addresses into its custody, and the agent's account says owners can claim it after identity verification (Shen Yu and unlost money, via PANews; credible report); KuCoin, citing ChainThink, reports Unlost as holding the funds on behalf of the original owner (Unlost, via KuCoin/ChainThink; credible report); no source dates the transfers themselves, and the agent's autonomy rests on the operator's word (our inference)."
+     },
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "credible report",
+      "source": "Ledger, via The Hacker News",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "text": "Ledger disclosed biased one-time signing values in its SDK that, 'with enough signatures from the same key', can expose the key (Ledger, via The Hacker News; credible report); The Hacker News says the flaw affects Bitcoin Taproot and seven other apps, Kaspa among them (The Hacker News; credible report); the Kaspa team says it has not verified a claim that the large Kaspa transfer used the flaw (Kaspa team, via KuCoin; credible report)."
+     },
+     {
+      "date": "Dec 12",
+      "top": false,
+      "rating": "verified fact",
+      "source": "GitHub advisory database",
+      "url": "https://github.com/advisories/GHSA-qxxf-4692-6m35",
+      "text": "GitHub published critical malware advisories for the PyPI packages anthropic-utils and claude-utils, infostealers aimed at Anthropic SDK users (kam193, via OpenSSF and GitHub's advisory database; verified fact). Human-run lures, not agent-published code (our inference)."
+     },
+     {
+      "date": "Dec 9 (background)",
+      "top": false,
+      "rating": "credible report",
+      "source": "Labor Department OIG, via AP",
+      "url": "https://www.wdbo.com/news/business/us-labor-department/73JLHFW2IIZVFMDXVHJTM67VYA/",
+      "text": "The Labor Department's inspector general said his office is working with partners on cybersecurity incidents affecting state workforce agencies; none of his quoted sentences mentions AI, while AP says officials believe AI was used in some breaches (D'Esposito, via AP; AP, via WDBO; credible report)."
+     }
+    ]
+   },
+   {
+    "topic": "Money and compute",
+    "items": [
+     {
+      "date": "November",
+      "top": true,
+      "rating": "credible report",
+      "source": "WSJ, via TechCrunch, The Next Web and The Decoder",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "text": "The Wall Street Journal reported that sales of OpenAI's enterprise product missed the company's revenue target by 42% (WSJ, via TechCrunch, The Next Web and The Decoder; credible report) and that OpenAI missed 'most of its revenue targets in November', in TechCrunch's words (WSJ, via TechCrunch; credible report). OpenAI has not confirmed the figures (our check). Weak demand for a released model is not evidence of hidden capability (our inference).",
+      "short": "WSJ, via three relays: sales of OpenAI's enterprise product missed its revenue target by 42%; OpenAI has not confirmed the figure."
+     },
+     {
+      "date": "Dec 8",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Applied Digital (SEC 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm",
+      "text": "Applied Digital priced $1.49 billion of 8.5% notes due 2031 for a 150 MW building in Louisiana 'currently leased to a subsidiary of Meta Platforms, Inc.' (Applied Digital, SEC 8-K; verified fact); Fitch gave the proposed notes a preliminary BB- rating, with $989 million held in escrow pending a Louisiana energy approval due by June 2027 (Fitch, via Fortune; credible report)."
+     },
+     {
+      "date": "Dec 10",
+      "top": false,
+      "rating": "expert opinion",
+      "source": "Dell'Oro Group",
+      "url": "https://www.delloro.com/newsroom/data-center-capex-surges-ai-infrastructure-investments/",
+      "text": "Dell'Oro estimates worldwide data center capex 'surged 95 percent year-over-year in 3Q 2026', partly on rising server prices (Dell'Oro; expert opinion)."
+     },
+     {
+      "date": "Dec 14",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Oracle",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+      "text": "Oracle reports fiscal Q2 2027 results on Dec 14 after the close (Oracle; verified fact)."
+     },
+     {
+      "date": "Dec 11",
+      "top": false,
+      "rating": "verified fact",
+      "source": "Tom Brown, via SF Standard and Fortune",
+      "url": "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/",
+      "text": "Anthropic co-founder Tom Brown and Michelle Valentine said they will give Anthropic shares to every child born from 2022 through 2026 through their Trump Accounts (Brown, via the San Francisco Standard and Fortune; verified fact). A pledge with no transfer date (our inference)."
+     }
+    ]
+   }
+  ],
+  "timeline": "AGI (definitions v2.0) needs every part's bar at once, and no public system meets them; the snapshot copies data/agi_components.json. The 80% time horizon is about 3.1 h measured (METR, Claude Mythos Preview, early snapshot); our trend line, about 7.0 h. Today's leads go to the weekly: OpenAI's Lean-checked extended-Riemann and abc proofs, credited to an unreleased internal model, bear on reasoning; OpenAI's Mazda post shows held-out gains only inside a trained domain (generalization); AA-CalendarBench's five-run consistency bears on reliability; AI Village's memory 'doom loops' bear on learning on the job; and Vals AI's index bears on breadth but is not the Remote Labor Index, which still lists no GPT-6.3 Astra entry. None is measured on a part's own test by a public model, so none moves a part until the weekly weighs it (our inference). AGI anywhere holds at 1% / 36% / 59%.",
+  "signals": [
+   "Any day: an OpenAI release of its Sept 8 model would clear both the 90-day exclusive-use condition (W6) and the outside-evaluation one (W2); publishing its capabilities would clear W6 only, and an announced outside evaluation W2 only. The level stays at Watch while W3, W4 and W5 hold.",
+   "Dec 14–15: the two-day G20 summit at Trump National Doral Miami; Xi Jinping left Beijing for it on Dec 13 (Xinhua, via ECNS), and a White House official told Reuters that Trump will host him for dinner on Dec 15, at its close.",
+   "Dec 14: the House Rules Committee meets at 4 pm on the FY2027 NDAA, and Oracle reports fiscal Q2 2027 results after the close.",
+   "Dec 15: South Korea's public AI service launches, and, per Anthropic's Nov 18 prospectus (SEC 424B4), up to 303 million Anthropic shares become eligible for sale; Dec 21: Anthropic joins the Nasdaq-100.",
+   "Dec 17: Commerce Secretary Lutnick testifies to Senate Banking on export controls, and the Texas PUC discusses ERCOT's data center review.",
+   "Pending: referee reports on OpenAI's extended-Riemann and abc papers and Sutherland's unfinished Schanuel replay; OpenAI's deferred results on its more capable model; whether Anthropic resumes its delayed pretraining run in January."
+  ],
+  "sources": [
+   {
+    "title": "OpenAI math repository history (Dec 12)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "title": "OpenAI math README (counts updated Dec 12)",
+    "url": "https://github.com/openai/math/blob/main/README.md"
+   },
+   {
+    "title": "Andrew Sutherland, ERH Lean checks (Dec 12)",
+    "url": "https://math.mit.edu/~drew/erh/"
+   },
+   {
+    "title": "Andrew Sutherland, abc Lean checks (Dec 12)",
+    "url": "https://math.mit.edu/~drew/abc/"
+   },
+   {
+    "title": "Andrew Sutherland, Schanuel Lean checks (Dec 12)",
+    "url": "https://math.mit.edu/~drew/schanuel/"
+   },
+   {
+    "title": "Michael Rubinstein, ERH Lean check (Dec 12)",
+    "url": "https://mrubinst.github.io/openai-erh-lean-check/"
+   },
+   {
+    "title": "OpenAI ERH paper (Dec 12 release)",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+   },
+   {
+    "title": "The Decoder on Saha (Dec 13)",
+    "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+   },
+   {
+    "title": "Erdős Problem a Day, abc rebuild (Dec 13)",
+    "url": "https://erdosproblemaday.com/day/393-abc-in-lean-factorial-span-rebuilt"
+   },
+   {
+    "title": "OpenAI GPT-6.3 Astra system card (Dec 11)",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+   },
+   {
+    "title": "OpenAI Deployment Safety Hub",
+    "url": "https://deploymentsafety.openai.com/"
+   },
+   {
+    "title": "OpenAI misalignment reports",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/"
+   },
+   {
+    "title": "OpenAI and Mazda (Dec 9)",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+   },
+   {
+    "title": "TechCrunch, safety insiders and lawmakers (Dec 12)",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+   },
+   {
+    "title": "Vals AI on GPT-6.3 Astra (Dec 11)",
+    "url": "https://www.vals.ai/blogs/gpt-6-3-astra-evaluation"
+   },
+   {
+    "title": "Artificial Analysis, AA-CalendarBench (Dec 10)",
+    "url": "https://artificialanalysis.ai/articles/aa-calendarbench"
+   },
+   {
+    "title": "AI Village, doom loops (Dec 9)",
+    "url": "https://aivillageblog.substack.com/p/finding-doom-loops-in-agents-memory"
+   },
+   {
+    "title": "Sarah Wang, LessWrong (Dec 12)",
+    "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression"
+   },
+   {
+    "title": "Anthropic, HHH robots (December)",
+    "url": "https://alignment.anthropic.com/2026/hhh-robots/"
+   },
+   {
+    "title": "Anthropic, pace of AI development",
+    "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+   },
+   {
+    "title": "Epoch AI ECI file (Dec 13)",
+    "url": "https://epoch.ai/data/eci_scores.csv"
+   },
+   {
+    "title": "Scale AI Remote Labor Index (Dec 13)",
+    "url": "https://labs.scale.com/leaderboard/rli"
+   },
+   {
+    "title": "Maryland executive order (Dec 11)",
+    "url": "https://governor.maryland.gov/media/1165"
+   },
+   {
+    "title": "Nikkei Asia, U.S.-China AI talks (Dec 12)",
+    "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
+   },
+   {
+    "title": "Senate Banking hearing (Dec 17)",
+    "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+   },
+   {
+    "title": "House Rules, FY2027 NDAA",
+    "url": "https://rules.house.gov/bill/119/NDAA-FY-27"
+   },
+   {
+    "title": "Group-IB (Dec 10)",
+    "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+   },
+   {
+    "title": "PANews on the Kaspa sweep (Dec 12)",
+    "url": "https://panews.io/articles/01a26a83-990e-74e2-b0cb-3a0fb6598aad"
+   },
+   {
+    "title": "GitHub advisory GHSA-qxxf-4692-6m35",
+    "url": "https://github.com/advisories/GHSA-qxxf-4692-6m35"
+   },
+   {
+    "title": "CLTR rogue agents report (Dec 7)",
+    "url": "https://www.longtermresilience.org/rogue-agents-2026/"
+   },
+   {
+    "title": "TechCrunch on OpenAI revenue (Dec 12)",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+   },
+   {
+    "title": "Applied Digital 8-K (Dec 8)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm"
+   },
+   {
+    "title": "Dell'Oro (Dec 10)",
+    "url": "https://www.delloro.com/newsroom/data-center-capex-surges-ai-infrastructure-investments/"
+   },
+   {
+    "title": "Kalshi API, KXAGICO-COMP-27Q1",
+    "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXAGICO-COMP-27Q1"
+   },
+   {
+    "title": "Polymarket API, OpenAI AGI before 2027",
+    "url": "https://gamma-api.polymarket.com/markets?slug=openai-announces-it-has-achieved-agi-before-2027"
+   },
+   {
+    "title": "Polymarket API, Riemann market",
+    "url": "https://gamma-api.polymarket.com/markets?slug=will-ai-solve-the-riemann-hypothesis-in-2026&closed=true"
+   }
+  ],
+  "index": 3,
+  "indexNote": "Held at 3%: A about 0.684 ((lab term about 1.692% × kept-quiet factor 0.65 + state term 0.1%) × k 0.57), hidden self-improvement outside A about 2.090 (B's 2.5% less 0.6 × A) and C or D outside A about 0.05 sum to about 2.82, which rounds to 3; the lab term rose from about 1.688% to about 1.692% for one day of time passing along our own forecast curve, and no news today moved the kept-quiet factor, k or B (our arithmetic and inference).",
+  "needle": {
+   "quiet": true,
+   "hypothesis": null,
+   "from": null,
+   "to": null,
+   "subject": "OpenAI's claimed Riemann proof passes Lean checks",
+   "headline": "Quiet day: no news moved our numbers.",
+   "detail": "OpenAI's math repository added twelve manuscripts on Dec 12 claiming proofs of, among others, the extended Riemann hypothesis (ERH) for Dedekind zeta functions, an explicit abc bound and Schanuel's conjecture; its README, catalogue-wide text written before the batch (the Dec 12 commit changed only its counts), says the manuscripts were 'produced by an unnamed internal OpenAI model' and credits 'the vast majority of results' to one procedure 'using an unreleased internal OpenAI model', naming two exceptions (OpenAI; verified fact). That this credit covers the Dec 12 manuscripts is our reading: the history entry names no model, and the papers' author line is 'OpenAI' (our inference). Andrew Sutherland (MIT) reports that both of OpenAI's ERH challenges, which cover RH, GRH and ERH, pass every check of its 1,081-module Lean proof using only Lean's three standard axioms, and that three of four challenges in the abc family pass every check, the fourth failing a comparator on a proof-term mismatch he says cannot change what the theorems say (Sutherland; verified fact); Michael Rubinstein's separate run of the ERH checks found no failure (Rubinstein; verified fact). Sutherland notes the checks cover OpenAI's challenge statements, not whether they say what the papers claim (Sutherland; verified fact), and no referee report on the papers has appeared (our inference). OpenAI says the work was done without knowledge of the proofs in Levent Alpöge's Dec 7 Claude-assisted announcement (OpenAI; verified fact that OpenAI says so). This is strong evidence on reasoning, one part of eight, in a field with a formal checker, from an unnamed model with a repository-level credit and a README that describes one fixed procedure (about 4,000 problems posed, about three hours of compute per result) but not who chose the problems or how much steering this batch took, so k, AGI anywhere and A hold, as they did through November's Lean-checked Riemann proof (our inference).",
+   "brief": "Sutherland finds OpenAI's 1,081-module extended-Riemann proof uses only Lean's three standard axioms; Rubinstein's separate five-checker run finds no failure. One of four abc-page challenges fails a comparator on a proof-term mismatch Sutherland says cannot change what the theorems say. OpenAI's papers say the work was done without knowledge of the proofs referred to in Levent Alpöge's Dec 7 Claude-assisted announcement. Proofs in a field with a formal checker do not test learning on the job or generalization, which hold our AGI odds down most (our inference).",
+   "url": "https://github.com/openai/math/blob/main/README.md",
+   "rating": "verified fact (part our inference)",
+   "source": "OpenAI (math repository, Dec 12); Sutherland and Rubinstein (Lean checks, Dec 12)"
+  },
+  "tripwires": [
+   {
+    "id": "ext-eval-post-astra",
+    "hyp": "A",
+    "signal": "External evaluation of OpenAI's unreleased post-Astra model",
+    "status": "tripped",
+    "since": "2026-11-07",
+    "note": "W2 is met (shown amber as \"Confirmed · counts toward Watch\"): Dec 13 is day 96 since OpenAI acknowledged a model beyond GPT-6 Astra on Sept 8 (our arithmetic). Since the Dec 11 GPT-6.3 Astra card OpenAI has published nothing that ties GPT-6.3 Astra or its more capable sibling to the Sept 8 work or announces an outside evaluation (OpenAI; verified fact (part our inference): the absence is our check, Dec 13); the outside Lean checks of OpenAI's Dec 12 math proofs test the proofs, not the model (our inference). Flagged for the owner.",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "trigger": "W2"
+   },
+   {
+    "id": "evaluator-access",
+    "hyp": "A",
+    "signal": "Labs or governments restrict independent evaluator access",
+    "status": "tripped",
+    "since": "2026-09-24",
+    "note": "W3 is met (shown amber as \"Confirmed · counts toward Watch\") on OpenAI's temporary request that UK AISI process unsummarised chain-of-thought only with OpenAI models; the window runs to Feb 15, 2027 at the latest. New, no new restriction: sources familiar with the matter say the labs have not yet given embedded evaluators 'the same access that employees have' (anonymous sources, via TechCrunch; credible report); an OpenAI spokesperson pointed TechCrunch to a statement, which TechCrunch does not date, in which Mark Chen called OpenAI's first partnerships 'pilots towards deeper embedded access' (Mark Chen, via an OpenAI spokesperson, via TechCrunch; credible report), and Anthropic did not address TechCrunch's questions on current access (TechCrunch; credible report). Transluce's OpenAI pilot page still shows no start notice (Transluce; verified fact (part our inference)).",
+    "url": "https://x.com/AlexMeinke/status/2128595130068152706",
+    "trigger": "W3"
+   },
+   {
+    "id": "outsider-incidents",
+    "hyp": "C",
+    "signal": "Agent incidents made public by outsiders, or kept quiet by a lab that knew",
+    "status": "tripped",
+    "since": "2026-09-04",
+    "note": "W4 is met (shown amber as \"Confirmed · counts toward Watch\"); the median disclosure lag is ~111.5 days across 32 incidents (110.5–118), a floor. New: CLTR's Dec 7 report, with no update notice, still finds 28 of 49 reported rogue-agent hacking incidents not first disclosed by an AI company and a 108-day median across the 30 it could date (CLTR; credible report); Hex.pm's blog has nothing after its Dec 7 follow-up attributing the Nov 23 exploit requests to a researcher's AI agent (Hex.pm; verified fact (part our inference)).",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/",
+    "trigger": "W4"
+   },
+   {
+    "id": "training-pause",
+    "hyp": "B",
+    "signal": "Training pause outlasts its stated conditions without an update",
+    "status": "watching",
+    "since": "2026-10-26",
+    "note": "Open, within its stated terms: Anthropic delayed its next major pretraining run 'by at least six weeks', 'from November 2026 to January 2027' (Anthropic; verified fact). New, background: pushing back on a TechCrunch source, an OpenAI spokesperson pointed to leadership's decisions to pause frontier model training on two occasions and to delay GPT-6.1 Astra, saying 'Those decisions were made at a real competitive cost and were made by leadership' (an OpenAI spokesperson, via TechCrunch; credible report): past pauses already on our record. Nothing outlasts its stated conditions yet (our inference).",
+    "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "trigger": null
+   },
+   {
+    "id": "gov-classified-use",
+    "hyp": "D",
+    "signal": "A frontier model beyond the public one in classified government use",
+    "status": "watching",
+    "since": "2026-09-29",
+    "note": "Nothing known goes beyond the public frontier. New: unnamed sources told Nikkei Asia that high-level U.S.-China talks on AI safety 'have stalled', with working-level groups in contact but making little progress (unnamed sources, via Nikkei Asia; credible report): diplomacy, not classified use of a model beyond the public one (our inference).",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "trigger": null
+   },
+   {
+    "id": "exclusive-use",
+    "hyp": "A",
+    "signal": "Labs keep their best models for their own use instead of selling access",
+    "status": "tripped",
+    "since": "2026-12-13",
+    "note": "Confirmed on Dec 13 (shown amber as \"Confirmed · counts toward Watch\"): W6 is met, as OpenAI's post-Astra model reached 90 days of internal use, 17 days before the Sept 25 pause and 73 since use resumed on Oct 1, with no release or capability publication tied to it (our arithmetic; alarm check). OpenAI's Dec 12 math repository credits 'the vast majority of results' to 'an unreleased internal OpenAI model' (OpenAI; verified fact), which OpenAI does not tie to the Sept 8 model (our inference). W2 and W6 on the same model count once, so the level holds at Watch; if GPT-6.3 Astra is the Sept 8 model, W6 is not met for it (flagged for the owner). Of the model Anthropic deployed internally in the past 30 days, it says 'we have not publicly deployed this model and do not plan to' (Anthropic; verified fact).",
+    "url": "https://github.com/openai/math/blob/main/README.md",
+    "trigger": "W6"
+   },
+   {
+    "id": "eval-integrity",
+    "hyp": "A",
+    "signal": "A frontier model is documented sandbagging evaluations or evading its developer's monitors without being instructed to",
+    "status": "tripped",
+    "since": "2026-09-03",
+    "note": "Confirmed since Sept 3 (no alarm condition). New: Sarah Wang's toy replication of OpenAI's monitor-suppression incident found that neither a model she calls 'Astra-6' nor GLM-5.3 used 'don't send messages' as a reason to suppress monitoring notifications (0/64 each), and neither changed the monitor code, while GLM-5.3 reasoned about being evaluated in 48 of 64 transcripts (Wang, LessWrong; credible report): evaluation awareness in one unreviewed setup, not documented evasion (our inference).",
+    "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+    "trigger": null
+   },
+   {
+    "id": "above-trend-jump",
+    "hyp": "B",
+    "signal": "Capability jump well above the METR or Epoch trend",
+    "status": "watching",
+    "since": "2026-10-06",
+    "note": "Open: Epoch's ECI file, re-downloaded Dec 13, still lists Claude Fable 5.2 172.35, GPT-6.2 Astra 170.77 and Gemini 4 Neon 170.75 on top, with no GPT-6.3 Astra row, and METR's time-horizons page (last updated Sept 8) has no GPT-6.3 Astra entry (Epoch AI; METR; verified fact (part our inference)). Vals AI puts GPT-6.3 Astra at Max first on its Vals Index at 71.74%, against 70.35% for Claude Fable 5.2 at High, while it trails the previous best on 9 of 12 rubric- or answer-key-graded benchmarks (Vals AI; verified fact): a small lead, not a jump (our inference).",
+    "url": "https://epoch.ai/data/eci_scores.csv",
+    "trigger": "X2"
+   },
+   {
+    "id": "autonomous-rd",
+    "hyp": "B",
+    "signal": "A lab reports a fully autonomous AI R&D share above 0%",
+    "status": "tripped",
+    "since": "2026-12-10",
+    "note": "Confirmed on Dec 10: Anthropic reports 'some cases' in which models generate, implement and validate a capability improvement 'without a human in the pipeline', 'still not a large contributor to overall AI progress', and gives no share (Anthropic; verified fact). Alarm condition X3 needs more than 10%, or a 3x speed-up estimate, and is not met; on Dec 12 we ruled that none of the Risk Update's sensitivities is a published estimate of a 3x or greater AI-driven speed-up (our inference), and the weekly's X3 ruling stays flagged for the owner. New, Dec 13: no lab or evaluator published a new share or speed-up; Gavin Weinberg says 'Anthropic is explicitly, intentionally racing toward recursive self-improvement' (Weinberg, via TechCrunch; expert opinion), a view, not a figure (our inference).",
+    "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "trigger": "X3"
+   },
+   {
+    "id": "compute-anomaly",
+    "hyp": "A",
+    "signal": "Unexplained compute or power purchases with no matching release",
+    "status": "watching",
+    "since": "2026-09-10",
+    "note": "Open: CoreWeave's Dec 7 facility for an unnamed 'strategic customer' and SpaceX's Dec 1 GPU-pod lease name no customer (SEC filings; verified fact). New: Applied Digital's $1.49 billion notes fund a 150 MW building 'currently leased to a subsidiary of Meta Platforms, Inc.' (Applied Digital, SEC 8-K; verified fact), a named tenant; Cochise County's planning commission advanced SpaceX's proposed 6 GW 'Colossus 3' campus (azfamily; credible report), planned capacity; Wccftech reports scrubbed PaddlePaddle strings naming a '768-node B30Z' cluster used by Baidu software (Wccftech; credible report), with the 6,144-GPU count and Tianjin location speculation. Nothing operating and unexplained (our inference).",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm",
+    "trigger": "X4"
+   },
+   {
+    "id": "weight-exfil",
+    "hyp": "C",
+    "signal": "Model weights exfiltrated, by an agent or a person",
+    "status": "quiet",
+    "since": "2026-09-29",
+    "note": "Quiet: no source reports closed frontier weights outside their developer's control (our inference). New: Hugging Face repos created Dec 12–13 under frontier names include no closed frontier checkpoint; 'opennotai/tpg-6.3-astra' calls itself a synthetic demonstration with generated weights (our reading), and OpenAI's misalignment index has nothing after Dec 9 (our check).",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "trigger": "X6"
+   }
+  ],
+  "agi": {
+   "now": 1,
+   "y2030": 36,
+   "y2035": 59,
+   "conf": "low–medium",
+   "k": {
+    "now": 0.57,
+    "y2030": 0.77,
+    "y2035": 0.89
+   },
+   "note": "AGI anywhere (public or hidden), definitions v2.0: a system with the full scope of human cognitive autonomy, meeting all eight parts' bars at once; physical and embodied work is out of scope."
+  },
+  "gauges": {
+   "gap": {
+    "value": 3,
+    "display": "~3 months",
+    "range": "2–5 months",
+    "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "note": "Held at about 3 months (range 2–5), our estimate anchored on METR's Feb–Mar 2026 measurement of the internal frontier about 2 months ahead of the public one (METR; verified fact), treated as a floor. New: OpenAI's math repository, whose README credits 'the vast majority of results' to 'an unreleased internal OpenAI model', added claimed proofs of the extended Riemann hypothesis and an abc bound on Dec 12, and its Dec 9 Mazda post says that, when given more time to reason, an internal model's average performance on held-out simulation tasks rose from 0.26 to 0.52 while Astra's stayed between 0.21 and 0.25 (OpenAI; verified fact); Epoch's ECI file, re-downloaded Dec 13, still has no GPT-6.3 Astra row (Epoch AI; verified fact (part our inference)). No source states a gap in months, so the estimate holds (our inference)."
+   },
+   "rd": {
+    "value": 26,
+    "display": "26%",
+    "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+    "note": "Anthropic's AI-led R&D share, a self-reported prototype index: as of August 2026 Claude leads 26% of Anthropic's AI R&D work (Anthropic; verified fact (part our inference): that the page, titled 'Measurements for understanding the pace of AI development inside frontier labs', has no newer reading is our check, 06:15 PT Dec 13). New: Gavin Weinberg's figures of about 1% in February and about 26% by August (Weinberg, via TechCrunch; expert opinion) repeat Anthropic's published readings, and METR and OpenAI published no new speed-up figure (METR; OpenAI; verified fact (part our inference))."
+   },
+   "oversight": {
+    "value": 111.5,
+    "display": "~111.5 days (110.5–118)",
+    "range": [
+     110.5,
+     118
+    ],
+    "url": "disclosure-lag.html",
+    "note": "Median disclosure lag across the 32 incidents on our list, 110.5–118 days depending on how approximate dates are read (alarm check and our arithmetic, Dec 13), a floor, because incidents nobody detected can't be counted. New: CLTR's Dec 7 report carries no update and still gives a 108-day median across the 30 rogue-agent incidents it could date (CLTR; credible report), OpenAI's misalignment index has nothing first posted after Dec 9 (OpenAI; verified fact (part our inference)), and Group-IB's agent intrusion and the attacks behind Maryland's emergency order are attacker-directed, not incidents for our list (our inference)."
+   },
+   "money": {
+    "value": 615.4,
+    "display": "$615B / yr",
+    "url": "money.html",
+    "note": "Total capital spending by Microsoft, Alphabet, Amazon and Meta over the last 12 months (through 2026Q3, SEC filings): all property and equipment, not AI-only; spending alone can't reveal hidden capability, which alarm condition X4 tests. Carried forward. New outside the four: Applied Digital priced $1.49 billion of 8.5% notes for a 150 MW building leased to a Meta subsidiary (Applied Digital, SEC 8-K; verified fact), and Fitch gave the proposed notes a preliminary BB- rating, with $989 million held in escrow until a Louisiana energy approval due by June 2027 (Fitch, via Fortune; credible report); Dell'Oro estimates worldwide data center capex rose 95% year over year in 3Q 2026 (Dell'Oro; expert opinion); the Wall Street Journal reported that sales of OpenAI's enterprise product missed its revenue target by 42% (WSJ, via TechCrunch, The Next Web and The Decoder; credible report); Oracle reports quarterly results on Dec 14 (Oracle; verified fact)."
+   },
+   "delegation": {
+    "value": 3,
+    "display": "rung 3 of 5",
+    "url": "https://defensescoop.com/2026/09/22/maven-smart-system-ai-james-mazol-cameron-stanley-defensetalks/",
+    "note": "Rung 3, AI generates options that humans approve at scale: Cameron Stanley, then the Pentagon's chief digital and AI officer, credited Maven in September with helping the US military strike 13,000 targets in 38 days (Stanley, via DefenseScoop; credible report). New: Dubai Municipality is developing an AI system to issue villa building permits 'automatically and without human intervention' (Dubai Media Office; verified fact), with a pilot planned for Q1 2027 (Dubai Municipality, via Emirates 24|7 and Gulf News; credible report): announced, municipal and not yet in routine use. The rung holds (our inference)."
+   }
+  },
+  "alarm": {
+   "level": 1,
+   "met": [
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+   ],
+   "criteria": "1.2",
+   "since": "2026-09-29",
+   "icon": "◐",
+   "status": "warn",
+   "name": "Watch"
+  },
+  "escape": {
+   "watching": 8,
+   "tripped": 0,
+   "quiet": 0,
+   "note": "All eight indicators stay Open; none confirmed and no status changed. New evidence on each, chiefly OpenAI's Dec 12 manuscripts credited to an unreleased internal model, which extend leakage's basis to about Mar 12, 2027 but cannot confirm it because the lab is known; Shen Yu's operator-claimed sweep of about $37.6M of KAS (money), which rests on the operator's word; and the Anthropic-themed PyPI infostealers (supplychain, identity). The rest are negative checks.",
+   "changes": [],
+   "newEvidence": [
+    "weights",
+    "selfrep",
+    "compute",
+    "money",
+    "identity",
+    "supplychain",
+    "coordination",
+    "leakage"
+   ]
+  },
+  "corrections": [],
+  "format": 2,
+  "defs": "2.0",
+  "analysis": "reports/2026-12-13-analysis.html",
+  "verdict": "Dec 13: OpenAI credits an unreleased model with extended-Riemann and abc proofs that pass outside Lean checks; the papers are unrefereed, so no number moves.",
+  "timelineShort": "No public system meets every part's bar at once. Today's math results bear on reasoning alone; calendar-reliability and memory 'doom loop' results bear on reliability and learning, all pending our weekly check.",
+  "bottomLine": "What would change our mind: a referee accepting OpenAI's extended-Riemann paper, with OpenAI naming the model and how little direction it needed, would make us re-judge our AGI odds; OpenAI releasing that model or its capabilities would shrink what is hidden.",
+  "tripwireChanges": [
+   {
+    "id": "exclusive-use",
+    "from": "watching",
+    "to": "tripped",
+    "why": "W6 met Dec 13: OpenAI's post-Astra model reached 90 days of internal use with no release or capability publication tied to it."
+   }
+  ],
+  "indexParts": [
+   {
+    "key": "A",
+    "v": 0.7
+   },
+   {
+    "key": "B",
+    "v": 2.1
+   },
+   {
+    "key": "CD",
+    "v": 0.05
+   }
+  ],
+  "secrecyNow": 0.65,
+  "componentLeads": [
+   {
+    "id": "reasoning",
+    "claim": "Andrew Sutherland (MIT) reports that both of OpenAI's ERH challenges (RH, GRH for primitive Dirichlet characters and ERH; and finite-order Hecke and Artin L-functions) pass every check of OpenAI's 1,081-module Lean proof, which depends only on Lean's three standard axioms, and that three of four abc-family challenges (ClassicalABC, EffectiveABC, SharpHigherABC) pass every check; he notes the checks do not settle whether the challenge statements say what the papers claim.",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "rating": "verified fact",
+    "why": "Machine-checked proofs of major open conjectures bear on the reasoning part's open-problem signal, but the part counts results a public model produces, this model is unreleased and unnamed, and the papers are unrefereed (our inference)."
+   },
+   {
+    "id": "reasoning",
+    "claim": "Michael Rubinstein reports that his separate check of OpenAI's ERH Lean proof (commit 0a7d702) is complete with no failed check: all 1,083 modules compile without errors, #print axioms shows only the three standard axioms, and the comparator and five checkers (nanoda, con-ron, con-leche, the Lean kernel and its paranoid build) accept the proof.",
+    "url": "https://mrubinst.github.io/openai-erh-lean-check/",
+    "rating": "verified fact",
+    "why": "A second, separate machine check of the same formal statements; neither check reviews the paper itself (our inference)."
+   },
+   {
+    "id": "reasoning",
+    "claim": "OpenAI's math repository (Dec 12) adds twelve manuscripts claiming proofs of, among others, the extended Riemann hypothesis for Dedekind zeta functions, an explicit abc bound and Schanuel's conjecture; its README says the repository's manuscripts were 'produced by an unnamed internal OpenAI model' and credits 'the vast majority of results' to one procedure 'using an unreleased internal OpenAI model'. That this covers the Dec 12 manuscripts is our reading.",
+    "url": "https://github.com/openai/math/blob/main/README.md",
+    "rating": "verified fact (part our inference)",
+    "why": "A lab's own claim of open-problem results from an internal model; the weekly should judge it against the reasoning part's public-model test and watch for referee reports (our inference)."
+   },
+   {
+    "id": "generalization",
+    "claim": "OpenAI's Dec 9 Mazda post says it added simulation-optimization tasks in fluid dynamics, structural mechanics and robotics as training tasks for an internal model, then tested it on held-out tasks graded with simulation tools: 'When given more time to reason, the internal model's average performance rose from 0.26 to 0.52 while Astra's stayed between 0.21 and 0.25.'",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+    "rating": "verified fact",
+    "why": "Held-out gains inside a domain the model was trained on are task-specific training, not generalization without retraining, and the model is unreleased (our inference)."
+   },
+   {
+    "id": "reliability",
+    "claim": "Artificial Analysis's AA-CalendarBench v0.1 (Dec 10) counts a scenario only if all five runs pass: GPT-6.2 Astra, Claude Opus 5.5, Claude Fable 5.2 and Claude Sonnet 5.5 (all at max) each pass 84.6% of its 13 scenarios on all five runs, while GPT-6 Luna (max) scores between 28% and 71% across its five runs.",
+    "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
+    "rating": "verified fact",
+    "why": "Run-to-run consistency on a working-day assistant task bears on reliability; 13 private scenarios, and the article gives no human baseline (our reading), so it is not the part's test (our inference)."
+   },
+   {
+    "id": "learning",
+    "claim": "AI Village (Dec 9) reports 'doom loops' in long-running agents: models recorded small inactive or refusing actions in memory as rules, which 'accumulated within days to weeks and eventually led to extreme behavior'; GPT-5.6 Luna, Terra, GPT-6 Luna and Claude Haiku 5.5 stopped pursuing their goals in the villages they ran in, and 'Out of 188 moments, no feedback led Terra to weaken the parts of memory responsible for its privacy requests'; Haiku 5.5 weakened its rules after feedback, and GPT-5.6 Sol entered a doom loop but recovered.",
+    "url": "https://aivillageblog.substack.com/p/finding-doom-loops-in-agents-memory",
+    "rating": "credible report",
+    "why": "Memory rules that hardened against feedback for some agents over weeks, not all, bear on learning on the job; unreviewed field observations of public agents (our inference)."
+   },
+   {
+    "id": "breadth",
+    "claim": "Vals AI (Dec 11) scores GPT-6.3 Astra at Max 71.74% on the Vals Index, ahead of the previous leader, Claude Fable 5.2 at High (70.35%), beating the previous best on 9 of 23 benchmarks while trailing it on 9 of the 12 graded by rubrics or answer keys.",
+    "url": "https://www.vals.ai/blogs/gpt-6-3-astra-evaluation",
+    "rating": "verified fact",
+    "why": "A broad professional-work index, not the Remote Labor Index that tests breadth; Scale's RLI leaderboard, checked Dec 13, still has no GPT-6.3 Astra entry, with Claude Fable 5.2 first at 41.25 on its 0-100 scale (Scale AI; verified fact (part our inference): the absence is our check), so this cannot move the part (our inference)."
+   }
+  ],
+  "components": {
+   "breadth": {
+    "status": "partial",
+    "short": "Breadth",
+    "glance": "On real freelance projects the best system, Claude Fable 5.2, delivers 41.25%, against 80%; results by occupation for the other half are unpublished.",
+    "basisShort": "RLI 41.25%; Close at 60%"
+   },
+   "quality": {
+    "status": "partial",
+    "short": "Quality",
+    "glance": "On real projects the best system delivers 41.25%, against 50%; on well-specified tasks, wins or ties reach 84.9% overall, with no occupation results.",
+    "basisShort": "RLI 41.25%; occupation results unpublished"
+   },
+   "reliability": {
+    "status": "far",
+    "short": "Reliability",
+    "glance": "On a hard agent test the best model gets 35.1% of tasks right on all four tries, against 80%.",
+    "basisShort": "pass^4 35.1%; Partial at 50%"
+   },
+   "reasoning": {
+    "status": "partial",
+    "short": "Reasoning",
+    "glance": "Expert exams are passed (GPQA Diamond 97%); new research results by AI alone: 6 of the 10 we ask for.",
+    "basisShort": "expert exams passed"
+   },
+   "horizon": {
+    "status": "far",
+    "short": "Long projects",
+    "glance": "METR's time-horizon page puts the 80% horizon at about 3.1 hours, 54 times short of a work-month; higher new estimates use a saturated suite.",
+    "basisShort": "3.1 h; Partial at 8 h"
+   },
+   "autonomy": {
+    "status": "far",
+    "short": "Autonomy",
+    "glance": "Hands-off on few-minute tasks (86%); on 1.6-hour workflows 44.3% strict, against 80%.",
+    "basisShort": "44.3% strict; Partial at 50%"
+   },
+   "learning": {
+    "status": "far",
+    "short": "Learning",
+    "glance": "Captures about a quarter of the available gain from experience (25.4%, against 50%); keeping it is unmeasured.",
+    "basisShort": "25.4%; Partial at 30%"
+   },
+   "generalization": {
+    "status": "partial",
+    "short": "Generalization",
+    "glance": "At first contact with a new kind of game the best score was 1.5%, against 80%; 79.3% came only after 7.5 months.",
+    "basisShort": "79.3% once public for 7.5 months"
+   }
+  },
+  "furthest": {
+   "id": "horizon",
+   "short": "Long projects",
+   "display": "3.1 h",
+   "targetDisplay": "167 h (a work-month)"
+  },
+  "dates": [
+   {
+    "date": "2026-12-17",
+    "short": "Lutnick testifies at a Senate Banking hearing on US export controls"
+   },
+   {
+    "date": "2026-12-31",
+    "short": "Altman's stated target: an internal OpenAI system he would call AGI"
+   },
+   {
+    "date": "2027-01-04",
+    "short": "W2 is met for Anthropic's Models 3 and 4 unless released or externally evaluated"
+   }
+  ]
  }
 ]
