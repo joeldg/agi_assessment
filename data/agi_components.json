@@ -2,7 +2,7 @@
  "note": "Definitions v2.0: the AGI definition, its eight parts, each part's test and our reading of the best public evidence. The owner sets the definition, the status scale and the tests (a change is a method change in data/method.json); the weekly components lens refreshes measurements, milestones and statuses. Built from the adversarially verified research packets of 2026-10-05.",
  "definitionsVersion": "2.0",
  "adopted": "2026-10-06",
- "lastReviewed": "2026-12-11",
+ "lastReviewed": "2026-12-18",
  "definition": {
   "text": "AGI: a system with the full scope of human cognitive autonomy: it can learn, reason, plan and generalize knowledge across any intellectual domain, without task-specific retraining.",
   "excludes": "Physical and embodied work (robotics, manual skills) is out of scope: we judge the mind, not the body. The main cognitive frameworks (Hendrycks et al., DeepMind's Levels of AGI, ARC) leave it out too, and v1.0 already counted remote work only, so leaving it out makes the bar no looser.",
@@ -48,10 +48,10 @@
    "statusBasis": "Partial: Claude Fable 5.2's RLI 41.25% reaches the 40% Partial mark; Close needs 60%, and GDPval results by occupation are unpublished.",
    "basisShort": "RLI 41.25%; Close at 60%",
    "since": "2026-11-13",
-   "lastReviewed": "2026-12-11",
+   "lastReviewed": "2026-12-18",
    "glance": "On real freelance projects the best system, Claude Fable 5.2, delivers 41.25%, against 80%; results by occupation for the other half are unpublished.",
    "statusNote": "Claude Fable 5.2 delivers 41.25% of real freelance projects at client-acceptable quality on the Remote Labor Index (Nov 9), nearly double the previous best (Claude Opus 5.5, 21.25%) and past the 40% Partial mark, against our 80%. On one-shot GDPval tasks, lab-reported overall scores have been above 80% since March 2026, with no results by occupation.",
-   "statusDetail": "On whole real projects the best public system now does about half of what the bar needs: Claude Fable 5.2, released Nov 9, has a Remote Labor Index automation rate of 41.25% (Scale AI; Anthropic's system card counts 99 of 240 projects), against 80%, nearly double Claude Opus 5.5's 21.25% (GPT-6 Astra: 20.83%). That reaches the test's 40% Partial mark; Close needs 60%. The best entry since is Gemini 4 Neon's 23.33%, first listed between Nov 30 and Dec 4. The jump has not shown on the LLM-judged rerun of GDPval: on Artificial Analysis's GDPval-AA, Fable 5.2 (1830 Elo) trails Opus 5.5 (1866). On one-shot, well-specified GDPval tasks, lab-reported overall scores have been above 80% since March 2026 (GPT-5.4 83.0%, GPT-5.5 84.9%; OpenAI's figures), but no per-occupation results are published for current models.",
+   "statusDetail": "On whole real projects the best public system now does about half of what the bar needs: Claude Fable 5.2, released Nov 9, has a Remote Labor Index automation rate of 41.25% (Scale AI; Anthropic's system card counts 99 of 240 projects), against 80%, nearly double Claude Opus 5.5's 21.25% (GPT-6 Astra: 20.83%). That reaches the test's 40% Partial mark; Close needs 60%. The best entry since is Gemini 4 Neon's 23.33%, first listed between Nov 30 and Dec 4. The jump has not shown on the LLM-judged rerun of GDPval: on Artificial Analysis's GDPval-AA, Fable 5.2 (1833 Elo) trails Opus 5.5 (1866). On one-shot, well-specified GDPval tasks, lab-reported overall scores have been above 80% since March 2026 (GPT-5.4 83.0%, GPT-5.5 84.9%; OpenAI's figures), but no per-occupation results are published for current models.",
    "bar": "80% of real remote projects (Remote Labor Index), and 80% wins or ties in at least 36 of GDPval's 44 occupations.",
    "test": {
     "measure": "Primary: the Remote Labor Index (RLI; Scale AI and CAIS) automation rate: the share of 240 real paid freelance projects (23 of Upwork's 64 work categories; median 11.5 hours of human work, mean 28.9) where human evaluators judge the AI's deliverable at least as good as the professional's, so that a reasonable client would accept it. Cross-check: OpenAI's GDPval 'wins or ties' rate against professionals' own deliverables (44 occupations; tasks average about 7 hours of expert work), broken down by occupation as in the GDPval paper. Context only, not tests: LLM-judged reruns of GDPval (Artificial Analysis, Mercor), which don't compare against the professionals; the Anthropic Economic Index, which measures use; and O*NET exposure studies, which measure potential exposure.",
@@ -104,7 +104,7 @@
      "asOf": "2026-11-09 (entry date from the leaderboard's page data; read Nov 13)",
      "url": "https://labs.scale.com/leaderboard/rli",
      "rating": "verified fact",
-     "ratingNote": "Scale's leaderboard, read Nov 13 and re-read from the page data Dec 4 and Dec 11 (entry and score unchanged); our Nov 10 reading recorded 41.30 for the same entry. Anthropic's Fable 5.2 system card gives 41.3% (99 of 240 projects) and says Scale ran Claude models at high effort with a 200k-token context window and a 32k-token response limit. No confidence interval is published."
+     "ratingNote": "Scale's leaderboard, read Nov 13 and re-read from the page data Dec 4 and Dec 11 and from the page Dec 18 (entry and score unchanged); our Nov 10 reading recorded 41.30 for the same entry. Anthropic's Fable 5.2 system card gives 41.3% (99 of 240 projects) and says Scale ran Claude models at high effort with a 200k-token context window and a 32k-token response limit. No confidence interval is published."
     },
     {
      "metric": "Remote Labor Index automation rate (best OpenAI system, fourth overall)",
@@ -143,31 +143,32 @@
     },
     {
      "metric": "GDPval-AA v2.1 (Artificial Analysis rerun of the 220 public GDPval tasks; a panel of three LLM judges compares models with each other; Elo anchored to DeepSeek V4.1 Flash (max) at 1600; no human baseline)",
-     "value": "1866 Elo (\u00b126), first; Kimi K3.1 Pro 1860, Muse Wonder Full (Max) 1857, Claude Sonnet 5.5 (Max) 1838, Claude Fable 5.2 (Max) 1830, Qwen4 Max 1810; Gemini 4 Carbon (High) 1733; GPT-6.1 Sol (Max) 1611; GPT-6 Astra (Max) 1592; GPT-6.2 Astra (Max) 1563; GPT-6.2 Sol (Max) 1551; no Gemini 4 Neon or GPT-6.3 Astra entry",
+     "value": "1866 Elo (\u00b126), first; Kimi K3.1 Pro 1860, Muse Wonder Full (Max) 1857, Claude Sonnet 5.5 (Max) 1838, Claude Opus 5.5 (Xhigh) 1837, Claude Fable 5.2 (Max) 1833, Qwen4 Max 1809; Gemini 4 Carbon (High) 1733; GPT-6.1 Sol (Max) 1611; GPT-6 Astra (Max) 1592; GPT-6.2 Astra (Max) 1566; GPT-6.2 Sol (Max) 1549; no Gemini 4 Neon or GPT-6.3 Astra entry",
      "system": "Claude Opus 5.5 (Max, Default Fallback)",
-     "asOf": "2026-12-11 (read; the page gives release months, not entry dates)",
+     "asOf": "2026-12-18 (read; the page gives release months, not entry dates)",
      "url": "https://artificialanalysis.ai/evaluations/gdpval-aa",
      "rating": "verified fact",
      "ratingQual": "part our inference",
-     "ratingNote": "Read Dec 11 from the page's server-rendered table, which lists 323 models and includes the OpenAI rows; on Dec 4 we read Kimi K3.1 Pro at 1858. That it lists no Gemini 4 Neon or GPT-6.3 Astra row is our search of the table (Neon appears only in the page's model list, with a Nov 18 release date; GPT-6.3 Astra was released Dec 11, OpenAI). Alibaba says Qwen4-Max has been available on QwenCloud through its API since Nov 16 (Alibaba press release)."
+     "ratingNote": "Read Dec 11 from the page's server-rendered table, which lists 323 models and includes the OpenAI rows, and re-read Dec 18 (Fable 5.2 1830 to 1833, Qwen4 Max 1810 to 1809, GPT-6.2 Astra 1563 to 1566, GPT-6.2 Sol 1551 to 1549; the rest unchanged); on Dec 4 we read Kimi K3.1 Pro at 1858. That it lists no Gemini 4 Neon or GPT-6.3 Astra row is our search of the table (Neon appears only in the page's model list, with a Nov 18 release date; GPT-6.3 Astra was released Dec 11, OpenAI). Alibaba says Qwen4-Max has been available on QwenCloud through its API since Nov 16 (Alibaba press release)."
     },
     {
      "metric": "Anthropic Economic Index: share of jobs that have seen Claude used for at least a quarter of their tasks, pooled across Anthropic's samples (measures use, not ability)",
-     "value": "about 49%",
+     "value": "about 49% in Anthropic's Jan 2026 report (pooled across its samples; its Mar 24 report said it barely changed). On a new method that is not comparable, Anthropic's Dec 15 data release gives 10.5% of occupations with at least a quarter of their O*NET tasks seen in Chat and Cowork conversations since April 2024 (4.6% in Apr 2024; 7.7% counting a single month), and 1.7% at half or more, as of Oct 2026",
      "system": "Claude (all models); Claude.ai conversations pooled across reports since the first one (Feb 2025)",
-     "asOf": "2026-01-15 (first reported); the Mar 24, 2026 report, with data to Feb 12, says it barely changed",
-     "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
-     "rating": "verified fact"
+     "asOf": "2026-12-15 (data release; data through Oct 2026). Earlier figure: 2026-01-15 (first reported)",
+     "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+     "rating": "verified fact",
+     "ratingNote": "Anthropic's Dec 15 data release (read Dec 18) measures the share of occupations in which at least 25% of tasks have appeared in Chat and Cowork conversations at any point since April 2024. The chart's alt text gives 10.5% of all occupations and 8.0% excluding Computer and Mathematical at a quarter or more, and 1.7% and 0.7% at half or more. The release says it samples a fixed number of conversations each hour, classifies all months with Sonnet 4.6 and uses newer O*NET and SOC versions, so it is a new baseline; whether the earlier 49% and the new 10.5% measure the same thing is not stated (our reading). The Jan 2026 report is https://www.anthropic.com/research/anthropic-economic-index-january-2026-report."
     },
     {
      "metric": "GDPx v1.0 (SemiAnalysis): pass@1 averaged across 11 expert-built domains weighted equally, graded by deterministic checks or LLM judges against expert rubrics; no human baseline",
-     "value": "19.3%",
-     "system": "GPT-6.2 Astra (Codex, Max); Claude Fable 5.2 16.4%, Claude Opus 5.5 11.9%, GPT-6.2 Sol 11.5%, Gemini 4 Neon 10.1%",
-     "asOf": "2026-11-25 (changelog date for the GPT-6.2 Astra entry, from SemiAnalysis's runs of Nov 24 and 25; read Nov 27)",
+     "value": "29.3%",
+     "system": "GPT-6.3 Astra (Codex, Persistent: it reasons on each task until the task's deadline); Claude Fable 5.2 16.4%, Claude Opus 5.5 11.9%, GPT-6.2 Sol 11.5%, Gemini 4 Neon 10.1%. GPT-6.2 Astra (Codex, Max) was 19.3% when read Nov 27 and is not among the 11 default rows read Dec 18",
+     "asOf": "2026-12-15 (changelog date for the GPT-6.3 Astra entry; table read Dec 18)",
      "url": "https://gdpx.semianalysis.com/",
      "rating": "verified fact",
      "ratingQual": "builder-run, not peer-reviewed",
-     "ratingNote": "SemiAnalysis's own benchmark, not peer-reviewed. Its changelog (https://gdpx.semianalysis.com/changelog, read Nov 27) dates the GPT-6.2 Astra, GPT-6.2 Sol, Gemini 4 Neon, Qwen 4 Max and Kimi K3.1 Pro entries to Nov 25, and a Nov 17 rerun of one materials-science task at 8 hours that moved Claude Opus 5.5 from 12.0 to 11.9. The default table (read Nov 27) shows 11 of 26 models, so we did not re-read Gemini 4 Carbon or GPT-6 Astra."
+     "ratingNote": "SemiAnalysis's own benchmark, not peer-reviewed. Its changelog (https://gdpx.semianalysis.com/changelog, read Dec 18) dates the GPT-6.3 Astra entry Dec 15 and says it was added as Codex, Persistent. Persistent is a different setting from the Max rows, so the 10-point gap to GPT-6.2 Astra's 19.3% is not like for like (our arithmetic and reading). The table (read Dec 18) lists 11 of 28 models and says its default score 'takes the average across 3 attempts'. SemiAnalysis's Nov 26 post (https://newsletter.semianalysis.com/p/evaluating-recent-model-releases) says certain models, Fable 5.2 and GPT-6.2 Astra among them, have sandbagged overall scores because of their safety classifiers."
     }
    ],
    "milestones": [
@@ -275,6 +276,23 @@
      "ratingQual": "part our inference",
      "ratingNote": "OpenAI's own internal benchmark. The scores come from the launch post's chart data (published Nov 17), at the highest effort shown for each model: GPT-6.2 Astra max, Gemini 4 Carbon high, Claude Fable 5.2 max, GPT-6 Astra max (Claude Opus 5.5 max: 43.5%). OpenAI does not call them win rates. That no tasks, grading method or occupation results are published is our reading of the post and the GPT-6.2 system card (read Nov 20).",
      "kind": "yardstick"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "SemiAnalysis adds GPT-6.3 Astra (Codex, Persistent) to GDPx at 29.3%, the top score, against 16.4% for Claude Fable 5.2; GPT-6.2 Astra read 19.3% on Nov 27. Builder-run, no human baseline.",
+     "url": "https://gdpx.semianalysis.com/",
+     "rating": "verified fact",
+     "kind": "yardstick",
+     "ratingQual": "builder-run, not peer-reviewed",
+     "ratingNote": "Scores are from SemiAnalysis's GDPx table and its changelog (https://gdpx.semianalysis.com/changelog), read Dec 18. The Persistent setting differs from the Max rows, so the step is not like for like with GPT-6.2 Astra's 19.3% (our reading)."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Anthropic's Economic Index report 'Undercurrents' says workers report AI could do 44% of their tasks on its own (36% in April) and finds no visible effect on unemployment or wages; its data release restarts the usage series.",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+     "rating": "verified fact",
+     "kind": "yardstick",
+     "ratingNote": "Anthropic's own report and survey (Dec 15, read Dec 18); the 44% is a worker self-report, not a measured share. It covers use of Claude, not ability, and is not one of the test's marks (our reading)."
     }
    ],
    "projection": {
@@ -284,6 +302,13 @@
     "url": "https://hiddenagi.com/trends.html"
    },
    "upcoming": [
+    {
+     "date": "2027-01-14",
+     "text": "Anthropic's next monthly Economic Index data release is due about 45 days after November ends, by its stated schedule; it measures use of Claude, not ability.",
+     "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+     "rating": "our inference",
+     "approx": "mid-January 2027"
+    },
     {
      "date": "2027-02-28",
      "text": "Our forecast deadline: an AI system scores 50% or more on the Remote Labor Index (we said 40%). 50% lies between this part's Partial (40%) and Close (60%) marks, so it is context, not a mark.",
@@ -310,10 +335,10 @@
      "ratingNote": "OpenAI's GDPval post states the limits and the plan for more interactive versions. GDPval v2's description and scores are from OpenAI's GPT-6.2 Astra and Sol launch post (Nov 17, https://openai.com/index/introducing-gpt-6-2-astra-sol/). That no tasks, grading method or occupation results are published is our reading of that post and the GPT-6.2 system card (read Nov 20)."
     },
     {
-     "text": "LLM judges overrate newer models, and the most often updated GDPval reruns use them. CAIS calibrated an automated judge on earlier models and found it overestimated GPT-5.5's RLI rate about 2.9 times (17.9% against 6.25% from human evaluators) and Claude Opus 4.8's about 2.3 times (18.8% against 8.33%), although it ranked the models correctly. Artificial Analysis's GDPval-AA and Mercor's GDPval leaderboards are LLM-judged and don't compare with the professionals' deliverables. The rankings only partly agree: Claude Fable 5.2 leads the RLI at 41.25%, nearly double Claude Opus 5.5's 21.25%, yet trails Opus 5.5 on GDPval-AA (1830 against 1866 Elo); GPT-6 Astra, fourth on the RLI, is at 1592, and Gemini 4 Carbon, fifth at 20.00%, at 1733; Gemini 4 Neon, second on the RLI at 23.33%, has no GDPval-AA entry.",
+     "text": "LLM judges overrate newer models, and the most often updated GDPval reruns use them. CAIS calibrated an automated judge on earlier models and found it overestimated GPT-5.5's RLI rate about 2.9 times (17.9% against 6.25% from human evaluators) and Claude Opus 4.8's about 2.3 times (18.8% against 8.33%), although it ranked the models correctly. Artificial Analysis's GDPval-AA and Mercor's GDPval leaderboards are LLM-judged and don't compare with the professionals' deliverables. The rankings only partly agree: Claude Fable 5.2 leads the RLI at 41.25%, nearly double Claude Opus 5.5's 21.25%, yet trails Opus 5.5 on GDPval-AA (1833 against 1866 Elo); GPT-6 Astra, fourth on the RLI, is at 1592, and Gemini 4 Carbon, fifth at 20.00%, at 1733; Gemini 4 Neon, second on the RLI at 23.33%, has no GDPval-AA entry.",
      "url": "https://safe.ai/blog/significant-increase-in-digital-labor-automation",
      "rating": "verified fact",
-     "ratingNote": "The calibration test is CAIS's (July 1 post). The judging methods are from the Artificial Analysis and Mercor pages, and the rankings from the Scale AI and Artificial Analysis leaderboards, read Dec 11. That GDPval-AA lists no Gemini 4 Neon row is our search of its table.",
+     "ratingNote": "The calibration test is CAIS's (July 1 post). The judging methods are from the Artificial Analysis and Mercor pages, and the rankings from the Scale AI and Artificial Analysis leaderboards, read Dec 11 and, for GDPval-AA, re-read Dec 18. That GDPval-AA lists no Gemini 4 Neon row is our search of its table.",
      "ratingQual": "part our inference"
     },
     {
@@ -397,18 +422,18 @@
     {
      "signal": "RLI entries for GPT-6.3 Astra (released Dec 11), GPT-6.2 Astra (released Nov 17), Kimi K3.1 Pro (1860 on GDPval-AA, second), Claude Sonnet 5.5 (1838) and Qwen4 Max (1810); Gemini 4 Neon entered second at 23.33% (first listed after 23:45 PT Nov 30), Gemini 4 Hydrogen at 15.00% on Nov 29, Gemini 4 Carbon at 20.00% on Nov 22, Gemini 4 Argon at 17.08% on Oct 22 and DeepSeek V4.1 Flash at 9.58% on Nov 11",
      "threshold": "Cross-check only: a GDPval-AA top-five model scoring under 25% on the RLI would further confirm the gap between single deliverables and whole projects; a score at the test's Partial mark (40%) or above would narrow it.",
-     "why": "Claude Fable 5.2, fifth model on GDPval-AA (1830), scored 41.25% on the RLI (Nov 9), at the test's Partial mark, so the gap between single deliverables and whole projects has narrowed; Claude Opus 5.5, first on GDPval-AA, is still at 21.25%, and Gemini 4 Neon, the best RLI entry since (23.33%), has no GDPval-AA entry. GPT-6.2 Astra leads Agents' Last Exam and SemiAnalysis's GDPx (19.3%) and is at 1563 on GDPval-AA; neither it nor GPT-6.3 Astra (released Dec 11, no GDPval-AA row yet) had an RLI entry when we re-read the leaderboard's page data on Dec 11 (our search of it). These entries show whether LLM-judged Elo gains carry over to whole projects a client would accept.",
+     "why": "Claude Fable 5.2, fifth model on GDPval-AA (1833), scored 41.25% on the RLI (Nov 9), at the test's Partial mark, so the gap between single deliverables and whole projects has narrowed; Claude Opus 5.5, first on GDPval-AA, is still at 21.25%, and Gemini 4 Neon, the best RLI entry since (23.33%), has no GDPval-AA entry. GPT-6.3 Astra leads Agents' Last Exam (50.8%) and SemiAnalysis's GDPx (29.3% in Persistent mode; GPT-6.2 Astra read 19.3% on Nov 27); GPT-6.2 Astra is at 1566 on GDPval-AA and GPT-6.3 Astra has no row yet. Neither has an RLI entry: the leaderboard's page, re-read Dec 18, lists 25 entries with Claude Fable 5.2 first at 41.25 and Gemini 4 Neon second at 23.33 (our search of the page). These entries show whether LLM-judged Elo gains carry over to whole projects a client would accept.",
      "sourceName": "Scale AI leaderboard",
      "url": "https://labs.scale.com/leaderboard/rli",
      "sourceDetail": "https://labs.scale.com/leaderboard/rli and https://artificialanalysis.ai/evaluations/gdpval-aa"
     },
     {
      "signal": "Anthropic Economic Index: share of jobs where Claude is used for at least three-quarters of tasks, its 'effective AI coverage' measure, and the share of use that is automated rather than augmented",
-     "threshold": "We'd count it as corroboration from real deployment when the share of jobs at three-quarters or more of tasks passes 25% (about 4% in the first report, Feb 2025; the 2026 reports we read don't update this cut).",
+     "threshold": "We'd count it as corroboration from real deployment when the share of jobs at three-quarters or more of tasks passes 25% (about 4% in the first report, Feb 2025; Anthropic's Dec 15, 2026 data release, on a new method that is not comparable with earlier reports, gives the 25% and 50% cuts (10.5% and 1.7% of occupations in Oct 2026) but no three-quarters cut).",
      "why": "Benchmarks can be gamed or saturated, and broad use in real work is a separate check. It covers Claude only.",
      "sourceName": "Anthropic",
-     "url": "https://www.anthropic.com/research/team/economics",
-     "sourceDetail": "https://www.anthropic.com/research/team/economics"
+     "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+     "sourceDetail": "https://www.anthropic.com/research/economic-index-data-release-december-2026 and https://www.anthropic.com/research/team/economics"
     },
     {
      "signal": "A new benchmark that samples remote professional tasks by O*NET occupation and wage share, or an RLI v2 with more categories and longer projects",
@@ -420,7 +445,7 @@
     {
      "signal": "Agents' Last Exam (ALE): share of tasks fully completed, and any results by industry group",
      "threshold": "Cross-check only; it can't move the status. ALE is referenced to O*NET but scored by deterministic graders against hidden references, not by comparison with professionals' deliverables. We'd log it when it publishes pass rates by industry group.",
-     "why": "It covers 55 sub-industries in 13 industry groups, wider than the RLI's 23 freelance categories, so it can show whether whole-task success holds across fields. On v1.1 (read Dec 4), GPT-6.2 Astra (Codex) fully completes 47.5% of the 122 public tasks, Claude Fable 5.2 (Claude Code) 46.9% (the leaderboard leaves out 9 'downgraded' tasks for Fable 5.2), Qwen 4 (as the board names it) 46.7% and Gemini 4 Carbon 45.9% (both run by outside teams, the leaderboard notes); Gemini 4 Hydrogen, also run by an outside team, is at 43.4%. No results by industry group are published.",
+     "why": "It covers 55 sub-industries in 13 industry groups, wider than the RLI's 23 freelance categories, so it can show whether whole-task success holds across fields. On v1.1 (read Dec 18; the board gives no entry dates), GPT-6.3 Astra (Codex) fully completes 50.8% of the 122 public tasks (79.1% score), ahead of GPT-6.2 Astra (Codex) at 47.5%, Claude Fable 5.2 (Claude Code) at 46.9% (the leaderboard leaves out 9 'downgraded' tasks for Fable 5.2), Qwen 4 at 46.7% and Gemini 4 Carbon at 45.9% (both run by outside teams, the leaderboard notes). No results by industry group are published. Epoch AI's review (Oct 18) rates ALE v1.1 'Flawed': in 22 of 50 sampled tasks (44%) an agent can score 100% without doing the intended work.",
      "sourceName": "UC Berkeley RDI and the RDI Foundation (leaderboard hosted by Snorkel AI)",
      "url": "https://snorkel.ai/leaderboard/agents-last-exam/",
      "sourceDetail": "https://snorkel.ai/leaderboard/agents-last-exam/"
@@ -440,10 +465,10 @@
    "statusBasis": "Partial: RLI 41.25% (Claude Fable 5.2) passes the 25% Partial mark and the 35% Close line, but Close also needs the well-specified half passed by occupation.",
    "basisShort": "RLI 41.25%; occupation results unpublished",
    "since": "2026-11-13",
-   "lastReviewed": "2026-12-11",
+   "lastReviewed": "2026-12-18",
    "glance": "On real projects the best system delivers 41.25%, against 50%; on well-specified tasks, wins or ties reach 84.9% overall, with no occupation results.",
    "statusNote": "The real-project half has moved: Claude Fable 5.2 delivers 41.25% of Remote Labor Index projects at least as well as the professional (Nov 9), against our 50%, past the 25% Partial mark. Close also needs the well-specified half passed by occupation: GPT-5.5 wins or ties in 84.9% of GDPval comparisons (OpenAI, April 2026), aggregate only.",
-   "statusDetail": "On real projects Claude Fable 5.2, released Nov 9, has its deliverable judged at least as good as the professional's on 41.25% of Remote Labor Index projects (Scale AI; Anthropic's system card counts 99 of 240), against our 50%, nearly double Claude Opus 5.5's 21.25%. That passes the 25% Partial mark and the 35% RLI line of the Close mark, but Close also needs the well-specified half passed by occupation, and no per-occupation GDPval breakdown has been published since the original paper: GPT-5.5's 84.9% wins or ties (OpenAI, Apr 23, 2026) is aggregate only. The jump has not shown on LLM-judged tests: Fable 5.2 trails Opus 5.5 on Artificial Analysis's GDPval-AA (1830 against 1866 Elo) and AA-Briefcase (1777 against 1792), and on Harvey's legal benchmark it passes 10.0% of tasks all-pass (\u00b13.3), against 27.4% for the best, Gemini 4 Argon.",
+   "statusDetail": "On real projects Claude Fable 5.2, released Nov 9, has its deliverable judged at least as good as the professional's on 41.25% of Remote Labor Index projects (Scale AI; Anthropic's system card counts 99 of 240), against our 50%, nearly double Claude Opus 5.5's 21.25%. That passes the 25% Partial mark and the 35% RLI line of the Close mark, but Close also needs the well-specified half passed by occupation, and no per-occupation GDPval breakdown has been published since the original paper: GPT-5.5's 84.9% wins or ties (OpenAI, Apr 23, 2026) is aggregate only. The jump has not shown on LLM-judged tests: Fable 5.2 trails Opus 5.5 on Artificial Analysis's GDPval-AA (1833 against 1866 Elo) and AA-Briefcase (1776 against 1789), and on Harvey's legal benchmark it passes 10.0% of tasks all-pass (\u00b13.3), against 27.4% for the best, Gemini 4 Argon.",
    "bar": "Parity with professionals: wins or ties 50%+ on expert-graded tasks in 80% of occupations, and 50%+ of real projects judged as good.",
    "test": {
     "measure": "Human grading of the system's deliverable against a professional's deliverable for the same task. Two parts: (1) well-specified tasks: blind head-to-head grading by experts from the same occupation, as the rate of wins or ties against professionals (GDPval or a successor), reported per occupation; (2) real end-to-end projects: the share of real commissioned projects where human evaluators, taking a reasonable client's view, judge the system's deliverable at least as good as the professional's (Remote Labor Index automation rate). All-pass legal rubrics (Harvey LAB, applied by an LLM judge to attorney-written criteria) are a domain check only.",
@@ -506,7 +531,7 @@
      "asOf": "2026-11-09",
      "url": "https://labs.scale.com/leaderboard/rli",
      "rating": "verified fact",
-     "ratingNote": "Evaluator leaderboard, re-read Dec 4 and again from the page data Dec 11 (entries and scores unchanged; no entry for GPT-6.2 Astra or GPT-6.3 Astra, our search of the page data). The Fable 5.2 entry was created on Nov 9 according to the page data (Opus 5.5 on Oct 7; GPT-6 Astra and Fable 5.1 on Sept 17; Gemini 4 Carbon at 03:00 UTC Nov 23, Nov 22 Pacific; Gemini 4 Hydrogen on Nov 29). Gemini 4 Neon's entry, marked new, was first listed after the Internet Archive's capture at 23:45 PT Nov 30, although the page data give it a creation date of Oct 8. Anthropic's system card gives 41.3% (99 of 240 projects), with Scale running Claude models at high effort. Three evaluators per project; no confidence intervals are published."
+     "ratingNote": "Evaluator leaderboard, re-read Dec 4 and again from the page data Dec 11 and from the page Dec 18 (entries and scores unchanged; no entry for GPT-6.2 Astra or GPT-6.3 Astra, our search of the page data). The Fable 5.2 entry was created on Nov 9 according to the page data (Opus 5.5 on Oct 7; GPT-6 Astra and Fable 5.1 on Sept 17; Gemini 4 Carbon at 03:00 UTC Nov 23, Nov 22 Pacific; Gemini 4 Hydrogen on Nov 29). Gemini 4 Neon's entry, marked new, was first listed after the Internet Archive's capture at 23:45 PT Nov 30, although the page data give it a creation date of Oct 8. Anthropic's system card gives 41.3% (99 of 240 projects), with Scale running Claude models at high effort. Three evaluators per project; no confidence intervals are published."
     },
     {
      "metric": "Harvey LAB, attorney-built legal tasks scored all-pass (a task counts only if every rubric criterion passes), Pass@1 as run by Mercor",
@@ -531,22 +556,22 @@
     {
      "metric": "GDPval-AA v2.1, Artificial Analysis's model-judged version of GDPval (Elo from blind pairwise comparisons by a panel of three LLM judges)",
      "value": "1866 Elo (\u00b126)",
-     "system": "Claude Opus 5.5 (Max); Kimi K3.1 Pro 1860, Muse Wonder Full (Max) 1857, Claude Sonnet 5.5 (Max) 1838, Claude Fable 5.2 (Max) 1830, Qwen4 Max 1810, Claude Fable 5.1 (Max) 1768, Gemini 4 Carbon (High) 1733, GPT-6.1 Sol (Max) 1611, GPT-6 Astra (Max) 1592, GPT-6.2 Astra (Max) 1563, GPT-6.2 Sol (Max) 1551",
-     "asOf": "2026-12-11 (read; the page gives release months, not entry dates)",
+     "system": "Claude Opus 5.5 (Max); Kimi K3.1 Pro 1860, Muse Wonder Full (Max) 1857, Claude Sonnet 5.5 (Max) 1838, Claude Opus 5.5 (Xhigh) 1837, Claude Fable 5.2 (Max) 1833, Qwen4 Max 1809, Claude Fable 5.1 (Max) 1768, Gemini 4 Carbon (High) 1733, GPT-6.1 Sol (Max) 1611, GPT-6 Astra (Max) 1592, GPT-6.2 Astra (Max) 1566, GPT-6.2 Sol (Max) 1549",
+     "asOf": "2026-12-18 (read; the page gives release months, not entry dates)",
      "url": "https://artificialanalysis.ai/evaluations/gdpval-aa",
      "rating": "verified fact",
      "ratingQual": "LLM-judged",
-     "ratingNote": "Evaluator leaderboard, values read Dec 11 from the page's server-rendered table, which includes the OpenAI rows (the judge panel as read Oct 5); on Dec 4 we read Kimi K3.1 Pro at 1858. That it has no GPT-6.3 Astra or Gemini 4 Neon row is our search of the table. Anthropic's Opus 5.5 page (Sept 22) gives 1846. The judges are LLMs (GPT-5.6 Sol, Gemini 3.8 Flash and Claude Opus 5). Since September (v2.1) the scale is pinned to DeepSeek V4.1 Flash at 1600, so it has no human reference and can't say whether a model reaches professional level."
+     "ratingNote": "Evaluator leaderboard, values read Dec 11 from the page's server-rendered table and re-read Dec 18 (Fable 5.2 1830 to 1833, Qwen4 Max 1810 to 1809, GPT-6.2 Astra 1563 to 1566, GPT-6.2 Sol 1551 to 1549), which includes the OpenAI rows (the judge panel as read Oct 5); on Dec 4 we read Kimi K3.1 Pro at 1858. That it has no GPT-6.3 Astra or Gemini 4 Neon row is our search of the table. Anthropic's Opus 5.5 page (Sept 22) gives 1846. The judges are LLMs (GPT-5.6 Sol, Gemini 3.8 Flash and Claude Opus 5). Since September (v2.1) the scale is pinned to DeepSeek V4.1 Flash at 1600, so it has no human reference and can't say whether a model reaches professional level."
     },
     {
      "metric": "AA-Briefcase v1.1, Artificial Analysis's private test of long-horizon knowledge work (multi-week projects with many linked tasks), graded by rubric and pairwise judging by a panel of frontier LLMs",
-     "value": "1807 Elo",
-     "system": "Claude Sonnet 5.5 (Max); Claude Opus 5.5 (Max) 1792, Claude Fable 5.2 (Max) 1777, GPT-6.3 Astra (Max) 1755, Muse Wonder Full (Max) 1729, Gemini 4 Neon (Xhigh) 1695, Qwen4 Max 1681, Kimi K3.1 Pro 1666, GPT-6.2 Astra (Max) 1641, GPT-6.2 Sol (Max) 1611, Gemini 4 Carbon (High) 1611, GPT-6 Astra (Max) 1569",
-     "asOf": "2026-12-11 (read; the page gives release months, not entry dates)",
+     "value": "1804 Elo",
+     "system": "Claude Sonnet 5.5 (Max); Claude Opus 5.5 (Max) 1789, Claude Fable 5.2 (Max) 1776, GPT-6.3 Astra (Max) 1750, Muse Wonder Full (Max) 1729, Gemini 4 Neon (Xhigh) 1693, Qwen4 Max 1679, Kimi K3.1 Pro 1663, GPT-6.2 Astra (Max) 1638, GPT-6.2 Sol (Max) 1607, Gemini 4 Carbon (High) 1611, GPT-6 Astra (Max) 1567",
+     "asOf": "2026-12-18 (read; the page gives release months, not entry dates)",
      "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
      "rating": "verified fact",
      "ratingQual": "LLM-judged",
-     "ratingNote": "Evaluator leaderboard, read Dec 11 from the page's server-rendered table (on Dec 4 we read Sonnet 5.5 at 1810, Opus 5.5 at 1794 and Fable 5.2 at 1779). GPT-6.3 Astra was released Dec 11 in ChatGPT, Codex and the API (OpenAI, https://openai.com/index/introducing-gpt-6-3-astra/); its Persistent-mode row (1737) is left out. Rows for GLM-5.4, Amazon Ergo, MiniMax-M4 and other December releases are left out until their release status is checked. Epoch's model data list Gemini 4 Neon, with API access, as released Nov 18. Alibaba says Qwen4-Max has been available on QwenCloud through its API since Nov 16 (Alibaba press release). GPT-6.2 Sol was released with GPT-6.2 Astra on Nov 17 (OpenAI). Anthropic's Fable 5.2 system card reports a rubric score of 66.1% for Fable 5.2, against 61.5% for Fable 5.1 and 61.2% for Opus 5.5 (Artificial Analysis's runs, via Anthropic). LLM judges and no human reference, so it can't show parity with professionals."
+     "ratingNote": "Evaluator leaderboard, re-read Dec 18 from the page's table (on Dec 11 we read Sonnet 5.5 at 1807, Opus 5.5 at 1792 and Fable 5.2 at 1777; on Dec 4, 1810, 1794 and 1779). GPT-6.3 Astra was released Dec 11 in ChatGPT, Codex and the API (OpenAI, https://openai.com/index/introducing-gpt-6-3-astra/); its Persistent-mode row (1736) is left out, and so is a Gemini Helium (Xhigh) row at 1753 (listed with a Dec 2026 release) whose release status we have not checked. Rows for GLM-5.4, Amazon Ergo, MiniMax-M4 and other December releases are left out until their release status is checked. Epoch's model data list Gemini 4 Neon, with API access, as released Nov 18. Alibaba says Qwen4-Max has been available on QwenCloud through its API since Nov 16 (Alibaba press release). GPT-6.2 Sol was released with GPT-6.2 Astra on Nov 17 (OpenAI). Anthropic's Fable 5.2 system card reports a rubric score of 66.1% for Fable 5.2, against 61.5% for Fable 5.1 and 61.2% for Opus 5.5 (Artificial Analysis's runs, via Anthropic). LLM judges and no human reference, so it can't show parity with professionals."
     }
    ],
    "milestones": [
@@ -745,11 +770,11 @@
      "ratingQual": "vendor-run, not peer-reviewed"
     },
     {
-     "text": "Expert-built finance and legal work still fails all-or-nothing checks. On SemiAnalysis's GDPx the finance tasks are 'so difficult that all the models score 0%' under binary grading, and the legal tasks 'too difficult for all models', so its leaderboard reports partial scores; on one public Series B redline task, no redline was usable in 20 runs across four models.",
+     "text": "Expert-built finance and legal work was failed outright under all-or-nothing checks at GDPx's launch: its finance tasks were 'so difficult that all the models score 0%' under binary grading and its legal tasks 'too difficult for all models', so its leaderboard reports partial scores; on one public Series B redline task, no redline was usable in 20 runs across four models. By Nov 26, GPT-6.2 Astra was the first model to score above 0% on legal.",
      "url": "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities",
      "rating": "verified fact",
      "ratingQual": "builder-run, not peer-reviewed",
-     "ratingNote": "SemiAnalysis's own benchmark and results (Nov 1 post), not peer-reviewed; Living Context provided the finance tasks and Chakra Labs the legal tasks."
+     "ratingNote": "SemiAnalysis's own benchmark and results (Nov 1 post), not peer-reviewed; Living Context provided the finance tasks and Chakra Labs the legal tasks. The Nov 26 post (https://newsletter.semianalysis.com/p/evaluating-recent-model-releases) says GPT-6.2 Astra 'is also the first model to score higher than 0% on legal, and it is SOTA on finance'; which grading mode that refers to is not stated (our reading)."
     }
    ],
    "who": [
@@ -849,10 +874,10 @@
    "statusBasis": "Far: pass^4 35.1% is below the 50% Partial mark, and the 80% horizon we count, about 3.1 h, is short of a workday (see Long projects).",
    "basisShort": "pass^4 35.1%; Partial at 50%",
    "since": "2026-10-05",
-   "lastReviewed": "2026-12-11",
+   "lastReviewed": "2026-12-18",
    "glance": "On a hard agent test the best model gets 35.1% of tasks right on all four tries, against 80%.",
    "statusNote": "On tau3-Banking the best model does 35.1% of tasks right on all four tries (Qwen 3.8 Max; 55% on one try), against 80%. METR's time-horizon page gives an 80% horizon of about 3.1 hours (Claude Mythos Preview, early snapshot), 54 times short of the 167-hour work-month the test also needs; higher Nov 20 estimates use a saturated suite.",
-   "statusDetail": "METR's time-horizon page gives an 80% horizon of about 3.1 hours (186 min, 95% CI 97-399; Claude Mythos Preview early snapshot, METR), about 54 times short of the 167-hour bar, and our trend line reads about 6.9 h on Dec 11. METR's Nov 20 update gives higher 80% Time Horizon 1.1 estimates in its Figure 28 data, about 11.0 h for Claude Opus 4.8 and about 5.9 h for the same Mythos Preview snapshot (METR; verified fact), but on a suite METR says models had saturated, with upper bounds far past its longest task; we do not count them toward the 8-hour Partial mark yet, and the question is flagged for the owner (our inference; details under Long projects). On tau3-Banking the best model does 35% of tasks right on all four tries (Qwen 3.8 Max; 55% on one try, 54% on at least three of four by our calculation), and in Artificial Analysis's runs Claude Fable 5.1 and GPT-6 Astra get 47% and 40-43% right on a single try.",
+   "statusDetail": "METR's time-horizon page gives an 80% horizon of about 3.1 hours (186 min, 95% CI 97-399; Claude Mythos Preview early snapshot, METR), about 54 times short of the 167-hour bar, and our trend line reads about 7.2 h on Dec 18. METR's Nov 20 update gives higher 80% Time Horizon 1.1 estimates in its Figure 28 data, about 11.0 h for Claude Opus 4.8 and about 5.9 h for the same Mythos Preview snapshot (METR; verified fact), but on a suite METR says models had saturated, with upper bounds far past its longest task; we do not count them toward the 8-hour Partial mark yet, and the question is flagged for the owner (our inference; details under Long projects). On tau3-Banking the best model does 35% of tasks right on all four tries (Qwen 3.8 Max; 55% on one try, 54% on at least three of four by our calculation), and in Artificial Analysis's runs Claude Fable 5.1 and GPT-6 Astra get 47% and 40-43% right on a single try.",
    "bar": "Tasks right on all four tries (pass^4) 80% on tau-bench's hardest domain and the tau2 average, and an 80% time horizon of a 167-hour work-month.",
    "test": {
     "measure": "Primary: METR's 80% time horizon, the length of task (in skilled-human working time) that the system completes successfully four times in five, with a general harness. Check: repeat-run consistency on a current agent benchmark, read as pass^k (the share of tasks done right on every one of k independent tries; tau-bench reports k up to 4), alongside wrong-answer rates (how often a model answers wrongly instead of saying it doesn't know).",
@@ -948,12 +973,12 @@
     },
     {
      "metric": "AA-Omniscience hallucination rate: of the questions a model does not get right, the share where it gives a wrong answer instead of declining or answering partly (lower is better)",
-     "value": "AA-Omniscience v1.1 (3,000 questions, 300 public): Claude Fable 5.2 (Max) 59.3% at 79.1% accuracy (the most accurate, and the top AA-Omniscience Index, 67); GPT-6.2 Astra (Max) 59.1% at 68.6%; Claude Fable 5.1 (Max) 70.0% at 68.4%; Claude Opus 5.5 (Max) 50.3% at 65.5%; GPT-6.3 Astra (Max) 64.0% at 65.4%; GPT-6.2 Sol (Max) 55.4% at 61.6%; GPT-6 Astra (Max) 49.8% at 61.6%; Gemini 4 Neon (Xhigh) 14.4% at 60.5%; Gemini 4 Carbon (High) 11.4% at 58.3%; Gemini 4 Argon (High) 4.3% at 48.3%",
-     "system": "Claude Fable 5.2, GPT-6.2 Astra, Claude Fable 5.1, Claude Opus 5.5, GPT-6.3 Astra, GPT-6.2 Sol, GPT-6 Astra, Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon",
-     "asOf": "2026-11-20 (read from Artificial Analysis; Claude Fable 5.1 and GPT-6 Astra figures as read Nov 13, the last time the page's data carried them; GPT-6.3 Astra, released Dec 11, as read Dec 11)",
+     "value": "AA-Omniscience v1.1 (3,000 questions, 300 public): Claude Fable 5.2 (Max) 59.3% at 79.1% accuracy (the most accurate, and the top AA-Omniscience Index, 67); GPT-6.2 Astra (Max) 59.1% at 68.6%; Claude Fable 5.1 (Max) 70.0% at 68.4%; Claude Opus 5.5 (Max) 50.3% at 65.5%; GPT-6.3 Astra (Max) 64.0% at 65.4%; GPT-6.3 Astra (Persistent) 66.3% at 66.2%; GPT-6.2 Sol (Max) 55.4% at 61.6%; GPT-6 Astra (Max) 49.8% at 61.6%; Gemini 4 Neon (Xhigh) 14.4% at 60.5%; Gemini 4 Carbon (High) 11.4% at 58.3%; Gemini 4 Argon (High) 4.3% at 48.3%",
+     "system": "Claude Fable 5.2, GPT-6.2 Astra, Claude Fable 5.1, Claude Opus 5.5, GPT-6.3 Astra (Max and Persistent), GPT-6.2 Sol, GPT-6 Astra, Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon",
+     "asOf": "2026-11-20 (read from Artificial Analysis; Claude Fable 5.1 and GPT-6 Astra figures as read Nov 13, the last time the page's data carried them; GPT-6.3 Astra (Max), released Dec 11, as read Dec 11; GPT-6.3 Astra (Persistent) as read Dec 18)",
      "url": "https://artificialanalysis.ai/evaluations/omniscience",
      "rating": "verified fact",
-     "ratingNote": "Figures from the evaluation page's data, read Nov 20 (GPT-6.2 Astra and GPT-6.2 Sol released Nov 17; epoch's model data list Gemini 4 Neon, with API access, as released Nov 18). The page text gives Fable 5.2 (Max) 'a score of 67' on the index and 79% accuracy. Gemini 4 Argon's accuracy is from its Artificial Analysis model page (read Oct 30). Gemini 4 Carbon has been generally available since Nov 10 (Google)."
+     "ratingNote": "Figures from the evaluation page's data, read Nov 20 (GPT-6.2 Astra and GPT-6.2 Sol released Nov 17; epoch's model data list Gemini 4 Neon, with API access, as released Nov 18). The page text gives Fable 5.2 (Max) 'a score of 67' on the index and 79% accuracy. Gemini 4 Argon's accuracy is from its Artificial Analysis model page (read Oct 30). Gemini 4 Carbon has been generally available since Nov 10 (Google). GPT-6.3 Astra (Persistent): accuracy 66.23% and a non-hallucination rate of 33.66%, which the page defines as 1 minus the hallucination rate (66.34% in the page's embedded data), from its model page read Dec 18; no model with 65% or more accuracy is under 20% on the hallucination rate."
     },
     {
      "metric": "AA-AnalystAgent pass^5 (pass@1 in brackets): share of 80 business and scientific analysis questions, worked on real spreadsheets and reports, answered right on all five independent tries, in Artificial Analysis's runs",
@@ -1069,6 +1094,46 @@
      "rating": "expert opinion",
      "ratingNote": "The author's own results (Waseem AlShikh, Writer, Inc., v1 Dec 2); Writer's own Palmyra-X6 is among the 15 models compared, and the study is unreplicated. A cross-check on whether work can be left unattended, not one of the test's marks (our inference).",
      "kind": "yardstick"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "Artificial Analysis audited seven models on 52 browser office tasks: of 400 finished attempts that lost points, 349 reported the work as done without naming a limit; for four models, 29%-54% of lost points repeated on all five attempts.",
+     "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+     "rating": "verified fact",
+     "kind": "yardstick",
+     "ratingNote": "Artificial Analysis's own audit (article dated Dec 8, data as at Dec 8; seven models: Terra, Opus, Sol, Haiku, Gemini 4 Argon (high), Luna and MiMo). The 29% to 54% is its figure for Terra, Luna, Haiku and MiMo. A cross-check on honest reporting and repeat-run consistency, not one of the test's marks (our inference)."
+    },
+    {
+     "date": "2026-12-10",
+     "text": "AA-CalendarBench (Artificial Analysis): 13 private working-day scenarios, each counted only if all five runs pass. GPT-6.2 Astra, Claude Opus 5.5, Claude Fable 5.2 and Claude Sonnet 5.5 (all max) each pass 84.6%; GPT-6 Luna's runs score 28%-71%.",
+     "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
+     "rating": "verified fact",
+     "kind": "yardstick",
+     "ratingNote": "Artificial Analysis's own results (article dated Dec 10, results as at Dec 10). A run passes at 90% of a scenario's points with no hard fail; emails are graded by an AI judge (Gemini 4 Hydrogen, low). A cross-check on repeat-run consistency on a working-day assistant task, not one of the test's marks (our inference)."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Meta's PSIVal (37 scenarios simulating a user's world over weeks or months, Meta's own models only): the best, Muse Wonder Full (max), averages a 27.6% pass rate and passes all five rollouts on 5.4% of scenarios.",
+     "url": "https://research.meta.ai/blog/psival",
+     "rating": "verified fact",
+     "kind": "yardstick",
+     "ratingNote": "Meta's own results (Meta Superintelligence Labs, post dated Dec 11; PSIVal v0.2.5; Pass^5 is the share of scenarios where 5 of 5 rollouts passed). Meta tested only its five Muse models and calls PSIVal 'a research eval'. A cross-check on repeat-run consistency, not one of the test's marks (our inference)."
+    },
+    {
+     "date": "2026-12-14",
+     "text": "RSI-Drift (unreviewed preprint, 165 multi-round tasks): after a silent change in a simulated platform, proprietary models' accuracy on the same work falls from 91-100% to 41-60%, and agents report more than 83% of their wrong results as done.",
+     "url": "https://arxiv.org/abs/2612.21771",
+     "rating": "expert opinion",
+     "kind": "yardstick",
+     "ratingNote": "The authors' own results (Liu and Gu, v1 Dec 14; unreviewed; the abstract names no models). A cross-check on whether work can be left unattended, not one of the test's marks (our inference)."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Scale Labs' PSI Bench (simulated personal-agent tasks, AI-simulated users): around 650 trials told the person something the system of record contradicted, and in three of four the thing never happened; open-weight models do this twice as often as other models.",
+     "url": "https://labs.scale.com/blog/psi-bench",
+     "rating": "verified fact",
+     "kind": "yardstick",
+     "ratingNote": "Scale Labs' own results (post dated Dec 17; pass rates are the mean of 3 trials per task, with pass^3 shown only in an image we could not read). Users and third parties are simulated by AI. A cross-check on honest reporting of finished work, not one of the test's marks (our inference)."
     }
    ],
    "projection": {
@@ -1078,6 +1143,13 @@
     "url": "https://hiddenagi.com/trends.html"
    },
    "upcoming": [
+    {
+     "date": "2026-12-31",
+     "text": "METR tentatively plans a follow-up review of labs' internal models, which would give a new internal-frontier 80% horizon.",
+     "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+     "rating": "verified fact",
+     "approx": "late 2026 (tentative; not published as of Dec 18)"
+    },
     {
      "date": "2027-02-28",
      "text": "Our forecast deadline: METR publishes a time-horizon estimate for GPT-6.2 Astra, Claude Fable 5.2 or Claude Mythos 5.2 (we said 35%).",
@@ -1157,7 +1229,7 @@
     },
     {
      "name": "Vectara",
-     "what": "Hallucination leaderboard for grounded summarization (updated Nov 24, 2026, adding six models from DeepSeek, Z.ai, MiniMax and Moonshot): GPT-6 Sol 6.5%, GPT-6 Astra 8.7%, Claude Opus 5.5 9.9% and Gemini 4 Argon 12.1%; no Claude Fable model is listed.",
+     "what": "Hallucination leaderboard for grounded summarization (page dated Nov 30, 2026, chart dated Nov 24; includes six models added Nov 24 from DeepSeek, Z.ai, MiniMax and Moonshot): GPT-6 Sol 6.5%, GPT-6 Astra 8.7%, Claude Opus 5.5 9.9% and Gemini 4 Argon 12.1%; no Claude Fable model is listed.",
      "url": "https://github.com/vectara/hallucination-leaderboard",
      "rating": "verified fact"
     },
@@ -1224,10 +1296,10 @@
    "statusBasis": "Partial: the expert-exam half (part 1) is passed; AI-alone research solves by public models are 6 of the 10 we ask for.",
    "basisShort": "expert exams passed",
    "since": "2026-10-05",
-   "lastReviewed": "2026-12-11",
+   "lastReviewed": "2026-12-18",
    "glance": "Expert exams are passed (GPQA Diamond 97%); new research results by AI alone: 6 of the 10 we ask for.",
    "statusNote": "Part 1 is met: GPQA Diamond 97% (GPT-6.2 Astra, Gemini 4 Hydrogen), FrontierMath Tier 4 100%, Humanity's Last Exam 54.8% in Scale's run, which lists no tools (we infer none). Part 2 is not: public models hold 6 of the 10 AI-alone Open Problems solves we ask for, none above 'solid result', and few credited results outside mathematics.",
-   "statusDetail": "Part 1 is met: the best public scores are 97% on GPQA Diamond (GPT-6.2 Astra and Gemini 4 Hydrogen at 96.8%, with Gemini 4 Carbon, Gemini 4 Argon, Gemini 4 Neon, Claude Fable 5.2 and GPT-6 Astra within their error), 100% on FrontierMath Tier 4 (GPT-6.2 Astra, GPT-6.1 Sol and Claude Fable 5.2) and 54.8% on Humanity's Last Exam without tools (GPT-6 Astra, Scale's run; Anthropic reports 73.2% for Claude Fable 5.2 in its own run). Part 2, the binding half, is not: public models hold 6 of the 10 AI-alone solves we ask for on Epoch's Open Problems (none above 'solid result'; two were existing human constructions the model found, and Epoch's verifier checked neither of GPT-6.2 Astra's two); on Epoch's 68 Erd\u0151s problems open in August the best is 8 (GPT-6.2 Sol), with 7 for GPT-6.2 Astra, one of them with no prior known solution, and credited new results outside mathematics are few (our reading).",
+   "statusDetail": "Part 1 is met: the best public scores are 97% on GPQA Diamond (GPT-6.2 Astra and Gemini 4 Hydrogen at 96.8%, with Gemini 4 Carbon, Gemini 4 Argon, Gemini 4 Neon, Claude Fable 5.2 and GPT-6 Astra within their error), 100% on FrontierMath Tier 4 (GPT-6.2 Astra, GPT-6.1 Sol and Claude Fable 5.2) and 54.8% on Humanity's Last Exam without tools (GPT-6 Astra, Scale's run; Anthropic reports 73.2% for Claude Fable 5.2 in its own run). Part 2, the binding half, is not: public models hold 6 of the 10 AI-alone solves we ask for on Epoch's Open Problems (none above 'solid result'; two were existing human constructions the model found, and Epoch's verifier checked neither of GPT-6.2 Astra's two); on Epoch's 68 Erd\u0151s problems open in August the best is 21 (GPT-6.3 Astra, released Dec 11), with 8 for GPT-6.2 Sol and 7 for GPT-6.2 Astra, one of them with no prior known solution, and credited new results outside mathematics are few (our reading).",
    "bar": "Expert-exam scores (met), plus 10 AI-alone solves of open math problems, one a major advance, and 3 credited results in two other fields.",
    "test": {
     "measure": "Two parts. (1) Closed-answer reasoning: the best public model on fixed-answer tests that span many fields: GPQA Diamond (198 graduate-level biology, chemistry and physics questions), Humanity's Last Exam without tools (2,500 expert-written questions across mathematics, the humanities and the sciences), FrontierMath Tier 4 (research-level mathematics). (2) Open-ended research reasoning: new results that a public model produces under a general harness, without task-specific human direction, and that independent experts accept. In mathematics we count AI-alone solves on Epoch AI's FrontierMath: Open Problems (problems that resisted serious attempts by professional mathematicians), using Epoch's 'Solved (AI)' label. Outside mathematics we count new results whose human co-authors credit the model with the core idea, in refereed or author-posted papers.",
@@ -1262,7 +1334,7 @@
     "url": "https://epoch.ai/frontiermath/open-problems",
     "rating": "verified fact",
     "ratingQual": "part our inference",
-    "ratingNote": "Epoch's labels (read Dec 11): 'First solved by: GPT-6.2 Astra' on its Condorcet Winning Sets (Nov 20) and Chowla's Cosine (Nov 26) pages (https://epoch.ai/frontiermath/open-problems/condorcet-winning-sets, https://epoch.ai/frontiermath/open-problems/chowla-cosine); its data (https://epoch.ai/data/open_problems_data.zip, read Dec 11) list both as solved, not by humans and not 'human + AI'. Epoch's verifier checked neither. GPT-6.2 Astra was released Nov 17; that the released model made both solves is our inference from the dates (Epoch names the model, not the setting)."
+    "ratingNote": "Epoch's labels (read Dec 11): 'First solved by: GPT-6.2 Astra' on its Condorcet Winning Sets (Nov 20) and Chowla's Cosine (Nov 26) pages (https://epoch.ai/frontiermath/open-problems/condorcet-winning-sets, https://epoch.ai/frontiermath/open-problems/chowla-cosine); its data (https://epoch.ai/data/open_problems_data.zip, read Dec 11) list both as solved, not by humans and not 'human + AI'. Epoch's verifier checked neither. GPT-6.2 Astra was released Nov 17; that the released model made both solves is our inference from the dates (Epoch names the model, not the setting). Re-read Dec 18 (Epoch's Open Problems page and data): the public-model count is unchanged at 6; Epoch's Dec 17 addition, Polynomial Entire Minimal Graphs, first solved with GPT-6.3 Astra, is labelled human + AI and does not count here."
    },
    "also": {
     "text": "Exam half met: GPQA Diamond 97% (GPT-6.2 Astra and Gemini 4 Hydrogen, Epoch's runs), against a 74% mark; FrontierMath Tier 4 and Humanity's Last Exam are past their marks too (see the measurements).",
@@ -1303,23 +1375,23 @@
     },
     {
      "metric": "Epoch FrontierMath: Open Problems, 49 research problems that had resisted professional mathematicians, each with an automatic verifier",
-     "value": "6 of 49 solved by public models alone (4 rated 'moderately interesting', 2 'solid result'); 5 solved by humans directing AI (including the only 'major advance' solved). In two of the public-model solves the model found an existing human construction (a curve already in a public database; superpermutations people had posted the day before), and Epoch's verifier checked neither of GPT-6.2 Astra's two",
+     "value": "6 of 49 solved by public models alone (4 rated 'moderately interesting', 2 'solid result'); 6 solved by humans directing AI (including the only 'major advance' solved). In two of the public-model solves the model found an existing human construction (a curve already in a public database; superpermutations people had posted the day before), and Epoch's verifier checked neither of GPT-6.2 Astra's two. Epoch's page now lists 8 solved by AI alone: these 6 and two by unreleased OpenAI models (Oct 6; Dec 4, rated 'breakthrough').",
      "system": "Public models: Claude Fable 5 (June 9), GPT-5.6 Sol (two, July 27 and 30), GPT-6 Astra (pre-release evaluation), GPT-6.2 Astra (two, Nov 20 and 26, after its Nov 17 release); at most 2 by any one model",
-     "asOf": "2026-11-26 (latest public-model solve; Epoch's page and data read Dec 11)",
+     "asOf": "2026-12-18 (Epoch's page and data read Dec 18; latest public-model AI-alone solve Nov 26)",
      "url": "https://epoch.ai/frontiermath/open-problems",
      "rating": "verified fact",
      "ratingQual": "part our inference",
-     "ratingNote": "Labels, ratings and dates are Epoch's (this link; problem pages condorcet-winning-sets and chowla-cosine; https://epoch.ai/data/open_problems_data.zip, read Dec 11). On Condorcet Winning Sets Epoch says 'The instance is too large to be checked by our verifier'; on Chowla's Cosine, 'The solution cannot feasibly be checked by our verifier'. Which earlier solve is by which model is from Epoch's problem pages as read Sept 16 and Nov 13. That GPT-6.2 Astra's solves used the released model is our inference from the dates. Solves by unreleased models are not counted here (see milestones)."
+     "ratingNote": "Labels, ratings and dates are Epoch's (this link; problem pages condorcet-winning-sets and chowla-cosine; https://epoch.ai/data/open_problems_data.zip, read Dec 11). On Condorcet Winning Sets Epoch says 'The instance is too large to be checked by our verifier'; on Chowla's Cosine, 'The solution cannot feasibly be checked by our verifier'. Which earlier solve is by which model is from Epoch's problem pages as read Sept 16 and Nov 13. That GPT-6.2 Astra's solves used the released model is our inference from the dates. Solves by unreleased models are not counted here (see milestones). Dec 18 re-read (page and https://epoch.ai/data/open_problems_data.zip, solved dates to Dec 17): 8 solved by AI, 6 by human + AI, 35 unsolved. The sixth human + AI solve, Polynomial Entire Minimal Graphs (rated 'solid result'), carries the line 'First solved with: GPT-6.3 Astra' (https://epoch.ai/frontiermath/open-problems/polynomial-minimal-surface): Li, Ma and Zhu posted a proof on Dec 17 (arXiv 2612.27914, comment 'AI-assisted proof discovery'). Epoch's page does not say its verifier checked it."
     },
     {
      "metric": "Epoch FrontierMath: Erd\u0151s, 68 significant Erd\u0151s problems open as of August 2026; one attempt per model, $300 and 72 hours, Lean-checked proof or disproof",
-     "value": "8 of 68 (12%) for GPT-6.2 Sol (released Nov 17; Epoch's run started Nov 27); 7 of 68 (10%) for GPT-6.2 Astra, 'including one for which no prior solution was known'; 5 of 68 (7%) for Gemini 4 Neon (released Nov 18); 3 of 68 (4%) for GPT-6.1 Sol; 2 of 68 (3%) each for GPT-6 Astra (before release; disproved problem 74, proved problem 126), Gemini 4 Carbon (before release), Gemini 4 Hydrogen, Claude Fable 5.2 (before release), Claude Opus 5.5 and Claude Sonnet 5.5; 1 each for GPT-6 Sol, GPT-6.1 Terra and Gemini 4 Argon; GPT-5.6 Sol, GPT-5.5, Claude Opus 5, Claude Fable 5, Claude Fable 5.1, Grok 4.7, Gemini 3.8 Flash and Kimi K3 solved none",
-     "system": "GPT-6.2 Sol (OpenAI, released Nov 17, 2026)",
-     "asOf": "2026-11-27 (start of Epoch's GPT-6.2 Sol run; data read Dec 11)",
+     "value": "21 of 68 (31%) for GPT-6.3 Astra (released Dec 11; Epoch's run started Dec 12); 8 of 68 (12%) for GPT-6.2 Sol (released Nov 17; Epoch's run started Nov 27); 7 of 68 (10%) for GPT-6.2 Astra, 'including one for which no prior solution was known'; 5 of 68 (7%) for Gemini 4 Neon (released Nov 18); 3 of 68 (4%) for GPT-6.1 Sol; 2 of 68 (3%) each for GPT-6 Astra (before release; disproved problem 74, proved problem 126), Gemini 4 Carbon (before release), Gemini 4 Hydrogen, Claude Fable 5.2 (before release), Claude Opus 5.5 and Claude Sonnet 5.5; 1 each for GPT-6 Sol, GPT-6.1 Terra and Gemini 4 Argon; GPT-5.6 Sol, GPT-5.5, Claude Opus 5, Claude Fable 5, Claude Fable 5.1, Grok 4.7, Gemini 3.8 Flash and Kimi K3 solved none. Epoch's page counts 26 of the 68 solved by anyone since August (as of Dec 16).",
+     "system": "GPT-6.3 Astra (OpenAI, released Dec 11, 2026)",
+     "asOf": "2026-12-12 (start of Epoch's GPT-6.3 Astra run; data read Dec 18)",
      "url": "https://epoch.ai/benchmarks/frontiermath-erdos",
      "rating": "verified fact",
      "ratingQual": "part our inference",
-     "ratingNote": "Scores and run start dates (GPT-6.2 Astra Oct 28, before its release; GPT-6.1 Sol Oct 1, Claude Opus 5.5 Sept 24, Claude Sonnet 5.5 Oct 8, Gemini 4 Argon Oct 20, Gemini 4 Carbon Nov 7, Gemini 4 Hydrogen Nov 19, Gemini 4 Neon Nov 20, Claude Fable 5.2 Nov 6, before its Nov 9 release) are from Epoch's benchmark data (https://epoch.ai/data/benchmark_data.zip, frontiermath_erdos.csv, read Dec 4; the Fable 5.2 row is new since Nov 27); the counts out of 68 are our calculation from its mean scores (GPT-6.2 Astra 0.103, standard error 0.037; Gemini 4 Neon 0.074, standard error 0.032). The quoted clause is Epoch AI's, via OpenAI's GPT-6.2 system card (https://deploymentsafety.openai.com/gpt-6-2-astra-sol). Epoch's Erd\u0151s page (read Dec 4; 'last updated on October 29, 2026') does not yet list which problems GPT-6.2 Astra or Gemini 4 Neon solved, or whether the released checkpoint was run. Problems 74 and 126 are from Epoch's announcement (https://epoch.ai/latest/announcing-frontiermath-erdos). Epoch's evaluation code set a 36-hour working limit on Oct 2 (https://github.com/epoch-research/LeanOpenProblems/commit/00ddabd52a877d6b8dadc3cac4d8b2ee), after GPT-6.1 Sol's run began, so later runs may not have had the same budget as the earlier ones (our reading). GPT-6.2 Sol's row (mean 0.118, standard error 0.039, run started Nov 27) and GPT-6.1 Terra's (0.015, run started Nov 27) are new in Epoch's benchmark data since Dec 4 (frontiermath_erdos.csv, read Dec 11); 8 of 68 is our calculation, and the 8-versus-7 gap is within one standard error (our reading). Epoch's Erd\u0151s page still says 'last updated on October 29, 2026' and does not list GPT-6.2 Sol's problems, so whether any had no prior known solution is unknown."
+     "ratingNote": "Scores and run start dates (GPT-6.2 Astra Oct 28, before its release; GPT-6.1 Sol Oct 1, Claude Opus 5.5 Sept 24, Claude Sonnet 5.5 Oct 8, Gemini 4 Argon Oct 20, Gemini 4 Carbon Nov 7, Gemini 4 Hydrogen Nov 19, Gemini 4 Neon Nov 20, Claude Fable 5.2 Nov 6, before its Nov 9 release) are from Epoch's benchmark data (https://epoch.ai/data/benchmark_data.zip, frontiermath_erdos.csv, read Dec 4; the Fable 5.2 row is new since Nov 27); the counts out of 68 are our calculation from its mean scores (GPT-6.2 Astra 0.103, standard error 0.037; Gemini 4 Neon 0.074, standard error 0.032). The quoted clause is Epoch AI's, via OpenAI's GPT-6.2 system card (https://deploymentsafety.openai.com/gpt-6-2-astra-sol). Problems 74 and 126 are from Epoch's announcement (https://epoch.ai/latest/announcing-frontiermath-erdos). Epoch's evaluation code set a 36-hour working limit on Oct 2 (https://github.com/epoch-research/LeanOpenProblems/commit/00ddabd52a877d6b8dadc3cac4d8b2ee), after GPT-6.1 Sol's run began, so later runs may not have had the same budget as the earlier ones (our reading). GPT-6.2 Sol's row (mean 0.118, standard error 0.039, run started Nov 27) and GPT-6.1 Terra's (0.015, run started Nov 27) are new in Epoch's benchmark data since Dec 4 (frontiermath_erdos.csv, read Dec 11); 8 of 68 is our calculation, and the 8-versus-7 gap is within one standard error (our reading). GPT-6.3 Astra's row (mean 0.30882, standard error 0.056, run started Dec 12) is new in Epoch's benchmark data (frontiermath_erdos.csv, read Dec 18); 21 of 68 is our calculation, and Epoch's page names GPT-6.3 Astra on 21 problems, with benchmark-run entries dated Dec 12 or 13. The page, 'last updated on December 16, 2026' (read Dec 18), lists runs by problem, including GPT-6.2 Sol's (Nov 28) and GPT-6.3 Astra's (Dec 12); it does not say whether any run used a released checkpoint, and 'Since then, 26 of them have been solved' counts solves by anyone, so which of the 21 were first solves is not stated. The page says 'Each model gets one attempt per problem, with a budget of $300 and 72 hours of working time.' Epoch's Dec 16 report (https://epoch.ai/publications/inference-scaling-research-mathematics) ran larger budgets outside the benchmark protocol; those runs count toward no model's score."
     },
     {
      "metric": "Humanity's Last Exam without tools, lab-reported (Anthropic's own runs; not on Scale's leaderboard)",
@@ -1642,6 +1714,15 @@
      "ratingNote": "OpenAI's history (Nov 24): 'We have added nine manuscripts across two result families, with Lean formalizations of selected results from each manuscript'; its Nov 23 entry says VP \u2260 VNP 'was obtained on November 6, 2026'. The README says the manuscripts were 'produced by an unnamed internal OpenAI model' and 'Some of the unformalized results could have issues'. OpenAI's Lean scope page for linear programming states a narrower result, 'Rational linear programming is solvable in strongly polynomial time' (https://github.com/openai/math/blob/main/lean/docs/380.md). That no outside check exists yet is our search."
     },
     {
+     "date": "2026-11-24",
+     "text": "Aiger, Har-Peled and \u017du\u017ei\u0107 claim any 3D convex body is covered by eight shrunken copies; they say an experimental Google harness on Gemini 4 Carbon found the proof with minimal human steering and another produced the Lean formalization (unrefereed).",
+     "url": "https://arxiv.org/html/2611.32334v3",
+     "rating": "verified fact",
+     "kind": "internal",
+     "ratingNote": "The authors' AI disclosure (arXiv 2611.32334v3, Nov 27; v1 Nov 24; read Dec 18); the claim is theirs and the preprint is unrefereed. Gemini 4 Carbon has been generally available since Nov 10, but the harness is experimental and unreleased, so this does not count toward the status (our reading). Epoch's Open Problems list does not include it.",
+     "ratingQual": "part our inference"
+    },
+    {
      "date": "2026-11-25",
      "text": "Google Research posts six papers its Cogentic harness 'entirely obtained' on Gemini 4 with 'no human interaction other than the initial prompt', including unconditional integer factoring in L_N[1/3, O(1)] and a log-rank conjecture bound; Lean files unreleased.",
      "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization",
@@ -1717,12 +1798,80 @@
      "kind": "internal"
     },
     {
+     "date": "2026-12-07",
+     "text": "Levent Alp\u00f6ge (Anthropic) announces 41 formal statements, including abc, proved, he says via Quanta, with Claude and an anonymous colleague; MIT's Andrew Sutherland reports (Dec 16) Lean accepts all 41, not settling whether they say what is intended.",
+     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+     "rating": "verified fact",
+     "kind": "internal",
+     "ratingNote": "The announcement and 'with Claude' are Alp\u00f6ge's, as Quanta reports (https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/, https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/); the checks are Sutherland's page (read Dec 18; the proofs reached him Dec 12). Neither names a Claude version; that it is not a public model is our inference from Anthropic's earlier Alp\u00f6ge results (Nov 20). OpenAI's repository history (Dec 12 entry) independently relays that on Dec 7 Alp\u00f6ge 'announced that he and a colleague had used Claude' on several of these problems.",
+     "ratingQual": "part our inference"
+    },
+    {
      "date": "2026-12-08",
      "text": "In an Anthropic post, Toronto PhD student Nolan Koblischke reports that Claude Fable 5.2 wrote its own search software and in under five hours found a dwarf-planet candidate in public TESS images; an MIT team found it in parallel.",
      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
      "rating": "verified fact",
      "ratingNote": "Koblischke's first-hand account on Anthropic's site (Dec 8): he gave Claude 'the initial prompt' and submitted the measurements to the Minor Planet Center; the object is a candidate. The MIT team used Claude models and Codex for assistance but 'did not have AI drive the search' (the post). Not counted toward the test (our reading; see the watching item on results outside mathematics).",
      "kind": "result",
+     "ratingQual": "part our inference"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Anthropic says its internally deployed Model 7 scored above the 177 difficulty ceiling of the public No-CoT Reasoning Index, where its Model 4 scored 168 and the best public model, GPT-6.2 Astra, 171.",
+     "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+     "rating": "verified fact",
+     "kind": "internal",
+     "ratingNote": "Anthropic's own measurement (December 2026 Alignment Risk Update, Dec 10, section 5.1.2, read in the PDF Dec 18). A no-chain-of-thought index result is not an open-ended research result, and the index's own authors are not named in the passage (our reading)."
+    },
+    {
+     "date": "2026-12-12",
+     "text": "OpenAI posts twelve manuscripts from an unnamed internal model, claiming Schanuel's conjecture, an explicit abc bound and the extended Riemann hypothesis for every number field; on Dec 14 it adds four claiming Beal's conjecture.",
+     "url": "https://github.com/openai/math/blob/main/history.md",
+     "rating": "verified fact",
+     "kind": "internal",
+     "ratingNote": "OpenAI's repository history (entries Dec 12 and Dec 14, read Dec 18) lists the claims; the 'unnamed internal OpenAI model' line is its README (https://github.com/openai/math); that it covers these manuscripts is our reading. Quanta's Dec 14 editor's note: 'The mathematical community has just begun to work through the new arguments.' (https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/). README quote: 'This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model.' The history's Dec 12 entry also says that on Dec 7 Levent Alp\u00f6ge 'announced that he and a colleague had used Claude to obtain results on several of the problems treated here'.",
+     "ratingQual": "part our inference"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Epoch's FrontierMath: Erd\u0151s run gives the newly released GPT-6.3 Astra 21 of 68 Erd\u0151s problems (mean 0.309, standard error 0.056), against 8 for GPT-6.2 Sol; Epoch's page counts 26 of the 68 solved by anyone since August.",
+     "url": "https://epoch.ai/benchmarks/frontiermath-erdos",
+     "rating": "verified fact",
+     "kind": "result",
+     "ratingNote": "Mean 0.30882 and the run start (Dec 12) are in Epoch's benchmark data (frontiermath_erdos.csv, read Dec 18); the page names GPT-6.3 Astra on 21 problems, with benchmark-run entries dated Dec 12 or 13; 21 of 68 is our calculation from the mean. Whether the run used the released checkpoint is not stated.",
+     "ratingQual": "part our inference"
+    },
+    {
+     "date": "2026-12-13",
+     "text": "MIT's Andrew Sutherland reports every check passes for OpenAI's Lean proofs of the extended Riemann hypothesis (Dec 13) and Beal's conjecture (Dec 15), adding the checks do not settle whether the statements say what the papers claim.",
+     "url": "https://math.mit.edu/~drew/erh/",
+     "rating": "verified fact",
+     "kind": "internal",
+     "ratingNote": "Sutherland's pages (https://math.mit.edu/~drew/erh/, last updated Dec 14 01:05 UTC, which is Dec 13 in Pacific time; https://math.mit.edu/~drew/beal/index.html, Dec 15 15:21 UTC; read Dec 18); he ran the checks with Claude Code. The Beal page adds that 'the Lean proof of Beal's conjecture differs from the proof in the accompanying paper' (OpenAI's scope document, via Sutherland) and that the proof relies on large finite computations carried out by the kernel. Neither is a referee report. Michael Rubinstein's separate check of the ERH proof (https://mrubinst.github.io/openai-erh-lean-check/, last updated Dec 12 22:19 UTC) reports all 1083 modules compile with only the three standard axioms and says reading the statements is a human task."
+    },
+    {
+     "date": "2026-12-16",
+     "text": "Epoch's report: with 32 times the default $300 per problem, GPT-6.2 Astra solved 25% of the 68 Erd\u0151s problems with a 32-agent swarm and 21% with one long run; six solves had no previously published solution, each Lean-checked.",
+     "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+     "rating": "verified fact",
+     "kind": "result",
+     "ratingNote": "Epoch's report (Tom Adamczewski, Dec 16; read Dec 18). GPT-6.2 Astra was run mostly under prerelease access and repriced to release prices; the report's runs are outside the benchmark protocol and count toward no model's score (Epoch's Erd\u0151s page). GPT-6 Astra solved 7% (swarm) and 9% (long run). The report says misformalization is a residual risk and the author found no exploitable cases."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Epoch marks Polynomial Entire Minimal Graphs solved by human + AI, first solved with GPT-6.3 Astra, after Li, Ma and Zhu posted a proof on Dec 17 that every polynomial minimal-surface graph is affine; Epoch's AI-alone count stays 8.",
+     "url": "https://epoch.ai/frontiermath/open-problems/polynomial-minimal-surface",
+     "rating": "verified fact",
+     "kind": "result",
+     "ratingNote": "Epoch's problem page and data (read Dec 18: 8 solved by AI, 6 by human + AI, 35 unsolved). The preprint (arXiv 2612.27914, https://arxiv.org/abs/2612.27914) carries the comment 'AI-assisted proof discovery'; the AI-use text inside the paper was not opened. Epoch's page does not say its verifier checked the proof."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Anthropic posts Claude Conjectures: several hundred biology conjectures picked from tens of thousands of candidates made by teams of Claude agents on public genomics data. None is experimentally confirmed; its own lab has preliminary evidence for four.",
+     "url": "https://www.anthropic.com/conjectures",
+     "rating": "verified fact",
+     "kind": "internal",
+     "ratingNote": "Anthropic's own post (published Dec 17, updated Dec 18; read Dec 18). It names no model version, so we file it as an unreleased-model result (our inference). It also says 'Some will undoubtedly prove false'. These are candidates refined by Anthropic's scientists, not credited papers, and do not count toward the outside-mathematics clause.",
      "ratingQual": "part our inference"
     }
    ],
@@ -1756,10 +1905,10 @@
      "ratingQual": "part our inference"
     },
     {
-     "text": "Most research results still need people to steer. On Sept 16 Epoch added a 'human + AI' label for problems solved by people actively directing AI; it now covers 5 of Epoch's 10 solves, including the only 'breakthrough' and 'major advance'. OpenAI's researchers chose the Navier\u2013Stokes problem and steered its agents, Meta's six Muse Spark papers (Oct 2) were guided by mathematicians, and Microsoft says two of its researchers proved the 31-year-old KLS conjecture with AI agents in a 'structured, human-directed process' (Oct 21).",
+     "text": "Most research results still need people to steer. On Sept 16 Epoch added a 'human + AI' label for problems solved by people actively directing AI; it now covers 6 of Epoch's 14 solves, including the only 'major advance'. OpenAI's researchers chose the Navier\u2013Stokes problem and steered its agents, Meta's six Muse Spark papers (Oct 2) were guided by mathematicians, and Microsoft says two of its researchers proved the 31-year-old KLS conjecture with AI agents in a 'structured, human-directed process' (Oct 21).",
      "url": "https://epoch.ai/frontiermath/open-problems",
      "rating": "verified fact",
-     "ratingNote": "Epoch's counts are from its Open Problems page (this link, read Oct 23: 5 'Solved (AI)' and 5 'Solved (human + AI)'). The KLS account is Microsoft Research's blog (https://www.microsoft.com/en-us/research/blog/solving-a-31-year-old-grand-challenge-in-mathematics-the-kls-conjecture/), which names no model."
+     "ratingNote": "Epoch's counts are from its Open Problems page (this link; read Dec 18: 8 'Solved (AI)', 6 'Solved (human + AI)', 35 unsolved). The KLS account is Microsoft Research's blog (https://www.microsoft.com/en-us/research/blog/solving-a-31-year-old-grand-challenge-in-mathematics-the-kls-conjecture/), which names no model."
     },
     {
      "text": "AI-alone counts can overstate new reasoning: in two of the six AI-alone solves by public models on Epoch's list the model found an existing human construction (a curve already in a public database; superpermutations people had posted the day before), and Epoch counts both as solved.",
@@ -1828,10 +1977,11 @@
      "ratingNote": "Carbon's benchmark results are from Epoch's data (https://epoch.ai/data/benchmark_data.zip, read Nov 13); the quantum-programs work is the authors' unreviewed preprint (https://arxiv.org/abs/2611.09822); availability is from Google's post (https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/). Neon's Erd\u0151s count is our calculation from Epoch's data (frontiermath_erdos.csv, read Nov 27); the Cogentic papers are in https://github.com/google-research/google-research/tree/master/cogentic_research_papers."
     },
     {
-     "name": "Meta",
-     "what": "Six papers by mathematicians who guided Muse Spark 1.1 and 1.2 through the meta.ai chat interface; Meta says five answer open questions (Oct 2).",
-     "url": "https://research.meta.ai/blog/solving-open-research-problems-together",
-     "rating": "verified fact"
+     "name": "Andrew Sutherland (MIT)",
+     "what": "Runs independent Lean checks, with Claude Code, of lab proof releases: OpenAI's extended Riemann hypothesis and Beal proofs (Dec 13 and 15) and Alp\u00f6ge's 41 statements (Dec 16) all pass, and he says the checks do not settle whether the statements say what the papers claim.",
+     "url": "https://math.mit.edu/~drew/erh/",
+     "rating": "verified fact",
+     "ratingNote": "His pages: https://math.mit.edu/~drew/erh/, https://math.mit.edu/~drew/beal/index.html, https://math.mit.edu/~drew/alpoge-anon-claude/index.html (read Dec 18). The Meta row it would replace (six papers by mathematicians guided through meta.ai, Oct 2) is the oldest unrefreshed item; the owner may prefer to drop another."
     },
     {
      "name": "Terence Tao",
@@ -1851,7 +2001,7 @@
    "watching": [
     {
      "signal": "AI-alone solves on Epoch's FrontierMath: Open Problems",
-     "threshold": "We'd mark the mathematics half met when AI alone has solved 10 or more, at least one rated 'major advance' or 'breakthrough', by a public model (now 6 across public models, at most 2 by one model, the best rated 'solid result'; two of the six were existing human constructions, and Epoch's verifier checked neither of GPT-6.2 Astra's two). Two more AI-alone solves are by unreleased OpenAI models and don't count: Oct 6, and the smooth four-dimensional Poincar\u00e9 conjecture, Dec 4, which Epoch rates 'breakthrough', the first AI-alone solve with that rating in its data (our count).",
+     "threshold": "We'd mark the mathematics half met when AI alone has solved 10 or more, at least one rated 'major advance' or 'breakthrough', by a public model (now 6 across public models, at most 2 by one model, the best rated 'solid result'; two of the six were existing human constructions, and Epoch's verifier checked neither of GPT-6.2 Astra's two). Two more AI-alone solves are by unreleased OpenAI models and don't count: Oct 6, and the smooth four-dimensional Poincar\u00e9 conjecture, Dec 4, which Epoch rates 'breakthrough', the first AI-alone solve with that rating in its data (our count). On Dec 17 Epoch added Polynomial Entire Minimal Graphs ('solid result'), first solved with GPT-6.3 Astra and labelled human + AI, so it adds nothing to the AI-alone count (Epoch: 8 solved by AI, 6 by human + AI, 35 unsolved; read Dec 18).",
      "why": "It is the cleanest public count of new, checkable research results without human steering, though Epoch's labels rest on how authors describe the AI's part.",
      "sourceName": "Epoch AI",
      "url": "https://epoch.ai/frontiermath/open-problems",
@@ -1859,7 +2009,7 @@
     },
     {
      "signal": "Solves on Epoch's FrontierMath: Erd\u0151s under its fixed budget",
-     "threshold": "We'd note each new solve by a public model. The step we set at 7 of 68, about 10%, was reached on Nov 17: GPT-6.2 Astra solved 7 in Epoch's run, one of them a problem with no prior known solution; GPT-6.2 Sol solved 8 in a run started Nov 27 (then 5 for Gemini 4 Neon, 3 for GPT-6.1 Sol, and 2 each for GPT-6 Astra, Gemini 4 Carbon, Gemini 4 Hydrogen, Claude Fable 5.2, Claude Opus 5.5 and Claude Sonnet 5.5; read Dec 11). Next step at 14 of 68, about 20%.",
+     "threshold": "We'd note each new solve by a public model. The step we set at 7 of 68, about 10%, was reached on Nov 17 (GPT-6.2 Astra, one of them a problem with no prior known solution), and the next, 14 of 68, about 20%, on Dec 12: GPT-6.3 Astra solved 21 in a run started Dec 12 (mean 0.309, standard error 0.056), against 8 for GPT-6.2 Sol (run started Nov 27), 7 for GPT-6.2 Astra, 5 for Gemini 4 Neon, 3 for GPT-6.1 Sol, and 2 each for GPT-6 Astra, Gemini 4 Carbon, Gemini 4 Hydrogen, Claude Fable 5.2, Claude Opus 5.5 and Claude Sonnet 5.5 (read Dec 18). Epoch's page counts 26 of the 68 solved by anyone since August. Next step at 28 of 68, about 40%.",
      "why": "Every model gets the same one attempt, $300 and 72 hours with a Lean check, so it measures AI-alone research reasoning without the selection effects of lab announcements.",
      "sourceName": "Epoch AI",
      "url": "https://epoch.ai/benchmarks/frontiermath-erdos",
@@ -1867,14 +2017,14 @@
     },
     {
      "signal": "Independent review of lab math claims: the Navier\u2013Stokes, critical-percolation and Riemann-zeros proofs, OpenAI's Oct 6, Oct 26 and Nov 24 releases, both labs' Exponential Time Hypothesis refutations and VP \u2260 VNP proofs, OpenAI's Yang\u2013Mills construction, PSI's Aaronson\u2013Ambainis proof, Alp\u00f6ge's Riemann Hypothesis proof, Google's Cogentic papers, Anthropic's lattice papers (Nov 30) and invariant-subspace counterexample (Dec 2), and OpenAI's smooth four-dimensional Poincar\u00e9 disproof (Dec 4)",
-     "threshold": "We'd count one as an accepted research result when a refereed journal accepts it, or a named mathematician independent of the lab publicly confirms the formal statement says what is claimed. For OpenAI's Poincar\u00e9 disproof (Dec 4), Epoch says it 'has not been checked by our verifier', and Kim Morrison wrote on Dec 5 that there is 'no Lean proof of the lasagna algebra approach yet', while noting a Lean proof of the monopole route (expert opinion, https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/); we found no confirmation by a named outside mathematician by Dec 11 (our search).",
-     "why": "Lean checks the proof, not whether the theorem stated is the intended one; on Oct 6 three researchers argued in an unreviewed preprint that OpenAI's Navier\u2013Stokes Lean proof does not correspond to its written proof. Since then four mathematicians outside OpenAI have published a validation of its Brennan preprints (Oct 16), and experts quoted by Quanta largely agree the quasi-Riemann result is correct (Oct 19). A working group led by Russell Impagliazzo, Ramamohan Paturi and Ryan Williams will examine OpenAI's Exponential Time Hypothesis proof (announced Oct 26; we found no verdict by Dec 4). On Nov 10 the Yang\u2013Mills group judged that OpenAI's Lean submission constructs a quantum field theory satisfying the Wightman axioms from four-dimensional lattice gauge theory but proves neither uniqueness nor a mass gap, adding 'We do not claim to fully understand the proof yet'; the group's repository also lists an OpenAI submission of Nov 4 and one by Alp\u00f6ge and Sussman of Nov 15, the latter still 'work in progress'; its Nov 25 summary of the Nov 4 submission says 'Neither release establishes a mass gap or a unique infinite-volume limit' and 'human review so far is limited', and its assessments page says the November analyses 'were AI generated by GPT Astra under human supervision'. Four researchers at MIT and Stanford re-derived PSI's Aaronson\u2013Ambainis proof in an exposition (Nov 7) not meant for publication. A community hub's run of Lean's comparator on 416 of OpenAI's challenges accepted 414 and rejected none, which it says does not show the statements match the papers. On Nov 21 the Lean FRO and the Mathlib Initiative certified the statement and proof of Alp\u00f6ge's Lean Riemann Hypothesis, and by Nov 25 Andrew Sutherland's independent kernel and comparator runs had all passed; no human-readable proof is published. Anthropic says no human mathematician has checked its VP \u2260 VNP proof (Nov 23), and Google's Cogentic Lean files are unreleased. On Nov 30 the Cryptography Incident Review Group, several of whose members Anthropic briefed on Nov 16, said the lattice attack 'requires vastly more computation than the best previously known attacks' on ML-KEM and ML-DSA and that 'It is reasonable to expect that the attack will be improved', without saying whether it had checked the proofs (our reading). For the invariant-subspace counterexample we found no assessment by a named outside mathematician by Dec 4. Brennan and, for existence only, the Yang\u2013Mills construction meet our bar for an accepted result, and the Riemann proof comes closest of the rest, since its formal statement is Mathlib's, vetted by the Lean FRO and Mathlib Initiative rather than a named mathematician (our reading); none is credited to a public model, so none counts toward the status.",
+     "threshold": "We'd count one as an accepted research result when a refereed journal accepts it, or a named mathematician independent of the lab publicly confirms the formal statement says what is claimed. For OpenAI's Poincar\u00e9 disproof (Dec 4), Epoch says it 'has not been checked by our verifier', and Kim Morrison wrote on Dec 5 that there is 'no Lean proof of the lasagna algebra approach yet', while noting a Lean proof of the monopole route (expert opinion, https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/); we found no confirmation by a named outside mathematician by Dec 18 (our search; Morrison's Dec 5 post has no later update), and no referee report on the Poincar\u00e9 disproof or the Dec 12 and 14 manuscripts (our search; the Exponential Time Hypothesis working group's verdict was not re-searched).",
+     "why": "Lean checks the proof, not whether the theorem stated is the intended one; on Oct 6 three researchers argued in an unreviewed preprint that OpenAI's Navier\u2013Stokes Lean proof does not correspond to its written proof. Since then four mathematicians outside OpenAI have published a validation of its Brennan preprints (Oct 16), and experts quoted by Quanta largely agree the quasi-Riemann result is correct (Oct 19). A working group led by Russell Impagliazzo, Ramamohan Paturi and Ryan Williams will examine OpenAI's Exponential Time Hypothesis proof (announced Oct 26; we found no verdict by Dec 4). On Nov 10 the Yang\u2013Mills group judged that OpenAI's Lean submission constructs a quantum field theory satisfying the Wightman axioms from four-dimensional lattice gauge theory but proves neither uniqueness nor a mass gap, adding 'We do not claim to fully understand the proof yet'; the group's repository also lists an OpenAI submission of Nov 4 and one by Alp\u00f6ge and Sussman of Nov 15, the latter still 'work in progress'; its Nov 25 summary of the Nov 4 submission says 'Neither release establishes a mass gap or a unique infinite-volume limit' and 'human review so far is limited', and its assessments page says the November analyses 'were AI generated by GPT Astra under human supervision'. Four researchers at MIT and Stanford re-derived PSI's Aaronson\u2013Ambainis proof in an exposition (Nov 7) not meant for publication. A community hub's run of Lean's comparator on 416 of OpenAI's challenges accepted 414 and rejected none, which it says does not show the statements match the papers. On Nov 21 the Lean FRO and the Mathlib Initiative certified the statement and proof of Alp\u00f6ge's Lean Riemann Hypothesis, and by Nov 25 Andrew Sutherland's independent kernel and comparator runs had all passed; no human-readable proof is published. Anthropic says no human mathematician has checked its VP \u2260 VNP proof (Nov 23), and Google's Cogentic Lean files are unreleased. On Nov 30 the Cryptography Incident Review Group, several of whose members Anthropic briefed on Nov 16, said the lattice attack 'requires vastly more computation than the best previously known attacks' on ML-KEM and ML-DSA and that 'It is reasonable to expect that the attack will be improved', without saying whether it had checked the proofs (our reading). For the invariant-subspace counterexample we found no assessment by a named outside mathematician by Dec 4. On Dec 12 and 14 OpenAI added sixteen manuscripts from an unnamed internal model (Schanuel's conjecture, an explicit abc bound, the extended Riemann hypothesis for every number field, Beal's conjecture). Andrew Sutherland (MIT) reports that every check passes for OpenAI's Lean proofs of the extended Riemann hypothesis (Dec 13) and Beal's conjecture (Dec 15) and for the 41 statements Alp\u00f6ge announced on Dec 7 (Dec 16), each time adding that the checks do not settle whether the statements say what is intended; Quanta's Dec 14 editor's note says 'The mathematical community has just begun to work through the new arguments.' Brennan and, for existence only, the Yang\u2013Mills construction meet our bar for an accepted result, and the Riemann proof comes closest of the rest, since its formal statement is Mathlib's, vetted by the Lean FRO and Mathlib Initiative rather than a named mathematician (our reading); none is credited to a public model, so none counts toward the status.",
      "sourceName": "Journals, the Clay Mathematics Institute, arXiv, Gil Kalai's blog, Anthropic's formal-math repository, OpenAI's math repository, the Yang\u2013Mills group (https://github.com/yang-mills-group/YM), PSI and the Aaronson\u2013Ambainis exposition (https://guyblanc.github.io/AA_Exposition.pdf), the Lean FRO and Mathlib Initiative (https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), Andrew Sutherland's checks (https://math.mit.edu/~drew/grh/)",
      "url": null
     },
     {
      "signal": "New results outside mathematics credited to a model",
-     "threshold": "Counts toward the outside-mathematics clause of the test's Met mark when a result in a non-math field (physics, biology, economics, law) has human authors crediting a public model with the core idea (now one physics paper co-written with OpenAI staff, Feb 2026). Not counted: Anthropic's Dec 8 post by Toronto PhD student Nolan Koblischke, in which Claude Fable 5.2, after his prompt, wrote its own search software and in under five hours found a dwarf-planet candidate in public TESS images that an MIT team found in parallel (a human-directed search and a candidate, not a credited paper; our reading); UK AISI's report that GPT-6 Astra and a pre-deployment GPT-6.2 Astra 'autonomously conducted original and experimental security research' on its Zero Energy range (Dec 1), an evaluator's observation rather than a credited paper; research benchmarks where agents beat expert baselines mostly by recombining known methods (REE, Nov 25; FantasticML, Dec 2); Anthropic's Oct 16 quantum-circuit designs (limited-access Claude Mythos 5, unreviewed); its two Nov 7 physics preprints, which credit 'an internal Claude research model' and name no human author, though one says the public Claude Opus 5.5 later reached the same result; and Nathaniel Craig's lattice Standard Model preprint (Oct 6), where, by his Nov 15 account, GPT-6 Astra 'took the lead in developing the detailed proof' but the core strategy was his. Undecided: Google's Nov 6 quantum-programs preprint credits Gemini 4 Carbon agents, generally available since Nov 10, while researchers chose the problems and wrote the specifications (unreviewed; our reading).",
+     "threshold": "Counts toward the outside-mathematics clause of the test's Met mark when a result in a non-math field (physics, biology, economics, law) has human authors crediting a public model with the core idea (now one physics paper co-written with OpenAI staff, Feb 2026). Not counted: Anthropic's Dec 8 post by Toronto PhD student Nolan Koblischke, in which Claude Fable 5.2, after his prompt, wrote its own search software and in under five hours found a dwarf-planet candidate in public TESS images that an MIT team found in parallel (a human-directed search and a candidate, not a credited paper; our reading); UK AISI's report that GPT-6 Astra and a pre-deployment GPT-6.2 Astra 'autonomously conducted original and experimental security research' on its Zero Energy range (Dec 1), an evaluator's observation rather than a credited paper; Anthropic's Dec 17 Claude Conjectures, several hundred unconfirmed biology candidates from teams of Claude agents (no model version named; none confirmed by experiment; preliminary evidence from its own lab for four); research benchmarks where agents beat expert baselines mostly by recombining known methods (REE, Nov 25; FantasticML, Dec 2); Anthropic's Oct 16 quantum-circuit designs (limited-access Claude Mythos 5, unreviewed); its two Nov 7 physics preprints, which credit 'an internal Claude research model' and name no human author, though one says the public Claude Opus 5.5 later reached the same result; and Nathaniel Craig's lattice Standard Model preprint (Oct 6), where, by his Nov 15 account, GPT-6 Astra 'took the lead in developing the detailed proof' but the core strategy was his. Undecided: Google's Nov 6 quantum-programs preprint credits Gemini 4 Carbon agents, generally available since Nov 10, while researchers chose the problems and wrote the specifications (unreviewed; our reading).",
      "why": "The definition says 'any intellectual domain'; today the evidence is almost all mathematics and code.",
      "sourceName": "arXiv, Nature and Science, lab research blogs",
      "url": null
@@ -1903,7 +2053,7 @@
      "sourceDetail": "https://1stproof.org/ (batch announcements and results pages)"
     }
    ],
-   "hiddenAngle": "Reasoning is the component most likely to show if a hidden system has it, because its products are checkable and valuable: a solved open problem, a Lean proof, an unusual run of papers. So far labs have claimed such results openly, often from unreleased models: OpenAI's Erd\u0151s unit-distance disproof (May 20), Navier\u2013Stokes proof (Sept 8) and Oct 6 release of 722 manuscripts from one unreleased model (Epoch counts one as an AI-alone solve), Anthropic's Riemann-zeros bound (Aug 10) and, on Oct 26, claimed refutations of the Exponential Time Hypothesis from internal models at both labs. On Nov 23 both labs posted VP \u2260 VNP proofs from internal models; on Nov 24 OpenAI added nine more manuscripts; and on Nov 25 Google Research posted papers it says its Cogentic harness, on an unnamed Gemini 4, produced after one prompt. On Nov 30 and Dec 2 Anthropic posted lattice-cryptography papers and a counterexample to the invariant subspace problem, both from an internal Claude model. On Dec 4 OpenAI posted a Lean-formalized disproof of the smooth four-dimensional Poincar\u00e9 conjecture from its internal model, which Epoch rates a 'breakthrough', the first AI-alone solve with that rating in its data (our count). Alp\u00f6ge's Lean-certified Riemann Hypothesis proof (Nov 20) was made with a Claude he does not name, which Terence Tao calls 'an internal AI model'. On Nov 6 a third party, the startup PSI, said a non-public Anthropic model in its research system proved the Aaronson\u2013Ambainis conjecture, so unreleased models now produce results outside their labs too (our inference). That shows internal reasoning runs ahead of public models (relevant to A), but because the results were disclosed they are not evidence of secrecy; Epoch notes that the most impressive AI math results have come from inside AI companies with little transparency about how they were obtained. Attribution is already loose: Epoch marks the Sept 17 proof that \u03b6(5) is irrational 'human + AI' with an 'unknown AI system', though the preprint does not acknowledge particularly substantial AI use. So one unattributed solution would not point to a hidden system; a run of strong solutions to listed problems (Epoch's lists, erdosproblems.com) or Lean submissions with no stated author or model would matter for C. It would not show if the owner keeps results private: a government program (A) or a system advising decision-makers (D) leaves no published trace, and Epoch says only OpenAI has bought its Open Problems verifiers, so private checking is possible. On Dec 2 ONCD, NSA and CISA said U.S. frontier models had 'demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics', naming no model or problem; that shows the government tracks such results, not that it holds a system of its own (our inference). On Dec 5 Anthropic and OpenAI said that researchers testing unreleased models had separately found weaknesses 'in the underlying mathematics' of some internet cryptography and that they are 'not publishing our methods or exact discovery timelines', having reported them to the US government, whose Dec 2 announcement, they say, referred to these discoveries (https://www.anthropic.com/news/joint-statement-cryptography): the first results we track that labs announced in outline but withheld in substance, so private reasoning results are no longer hypothetical (our inference). Mathematical reasoning says little directly about B; AI R&D share is the better gauge there (our inference)."
+   "hiddenAngle": "Reasoning is the component most likely to show if a hidden system has it, because its products are checkable and valuable: a solved open problem, a Lean proof, an unusual run of papers. So far labs have claimed such results openly, often from unreleased models: OpenAI's Erd\u0151s unit-distance disproof (May 20), Navier\u2013Stokes proof (Sept 8) and Oct 6 release of 722 manuscripts from one unreleased model (Epoch counts one as an AI-alone solve), Anthropic's Riemann-zeros bound (Aug 10) and, on Oct 26, claimed refutations of the Exponential Time Hypothesis from internal models at both labs. On Nov 23 both labs posted VP \u2260 VNP proofs from internal models; on Nov 24 OpenAI added nine more manuscripts; and on Nov 25 Google Research posted papers it says its Cogentic harness, on an unnamed Gemini 4, produced after one prompt. On Nov 30 and Dec 2 Anthropic posted lattice-cryptography papers and a counterexample to the invariant subspace problem, both from an internal Claude model. On Dec 4 OpenAI posted a Lean-formalized disproof of the smooth four-dimensional Poincar\u00e9 conjecture from its internal model, which Epoch rates a 'breakthrough', the first AI-alone solve with that rating in its data (our count). On Dec 7 Alp\u00f6ge announced 41 Lean statements, including abc, which he says he and an anonymous colleague proved with Claude, and on Dec 12 and 14 OpenAI posted sixteen manuscripts from an unnamed internal model covering several of the same problems; Sutherland's Lean checks of the Alp\u00f6ge statements and of OpenAI's extended Riemann hypothesis and Beal proofs pass, though the Alp\u00f6ge code reached him with coded identifiers (Sutherland's page, Quanta Dec 17). On Dec 10 Anthropic said its internally deployed Model 7 scored above the ceiling of a public no-chain-of-thought reasoning index that the best public model nearly reaches (171 against 177). Alp\u00f6ge's Lean-certified Riemann Hypothesis proof (Nov 20) was made with a Claude he does not name, which Terence Tao calls 'an internal AI model'. On Nov 6 a third party, the startup PSI, said a non-public Anthropic model in its research system proved the Aaronson\u2013Ambainis conjecture, so unreleased models now produce results outside their labs too (our inference). That shows internal reasoning runs ahead of public models (relevant to A), but because the results were disclosed they are not evidence of secrecy; Epoch notes that the most impressive AI math results have come from inside AI companies with little transparency about how they were obtained. Attribution is already loose: Epoch marks the Sept 17 proof that \u03b6(5) is irrational 'human + AI' with an 'unknown AI system', though the preprint does not acknowledge particularly substantial AI use. So one unattributed solution would not point to a hidden system; a run of strong solutions to listed problems (Epoch's lists, erdosproblems.com) or Lean submissions with no stated author or model would matter for C. It would not show if the owner keeps results private: a government program (A) or a system advising decision-makers (D) leaves no published trace, and Epoch says only OpenAI has bought its Open Problems verifiers, so private checking is possible. On Dec 2 ONCD, NSA and CISA said U.S. frontier models had 'demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics', naming no model or problem; that shows the government tracks such results, not that it holds a system of its own (our inference). On Dec 5 Anthropic and OpenAI said that researchers testing unreleased models had separately found weaknesses 'in the underlying mathematics' of some internet cryptography and that they are 'not publishing our methods or exact discovery timelines', having reported them to the US government, whose Dec 2 announcement, they say, referred to these discoveries (https://www.anthropic.com/news/joint-statement-cryptography): the first results we track that labs announced in outline but withheld in substance, so private reasoning results are no longer hypothetical (our inference). Mathematical reasoning says little directly about B; AI R&D share is the better gauge there (our inference)."
   },
   {
    "id": "horizon",
@@ -1917,10 +2067,10 @@
    "statusBasis": "Far: METR's time-horizon page gives about 3.1 h, short of the 8-hour Partial mark; its Nov 20 estimates on a saturated suite do not count yet.",
    "basisShort": "3.1 h; Partial at 8 h",
    "since": "2026-10-05",
-   "lastReviewed": "2026-12-11",
+   "lastReviewed": "2026-12-18",
    "glance": "METR's time-horizon page puts the 80% horizon at about 3.1 hours, 54 times short of a work-month; higher new estimates use a saturated suite.",
    "statusNote": "METR's time-horizon page gives an 80% time horizon of about 3.1 hours (Claude Mythos Preview, early snapshot; 95% CI 1.6\u20136.6 h), about 54 times short of a 167-hour work-month. Its Nov 20 estimates reach about 22 hours, on a suite METR says models have saturated, so we don't count them yet. No weeks-scale open-ended run has passed outside review.",
-   "statusDetail": "METR's time-horizon page gives an 80% horizon of about 3.1 hours (Claude Mythos Preview, early snapshot of a limited-release model; 95% CI 1.6\u20136.6 h). That is about 54 times short of a 167-hour work-month and nearly four doublings short of the 40-hour 'close' mark. METR's Nov 20 update gives, in its Figure 28 data, 80% Time Horizon 1.1 estimates of about 11.0 h for Claude Opus 4.8, 21.6 h for GPT-6 Astra and 22.0 h for Claude Opus 5, the last two beyond the 16 h its suite measures reliably and all with very wide intervals; it gives none for Claude Fable 5.2, GPT-6.2 Astra or any Gemini 4 model (METR; verified fact). We do not count them toward the 8-hour Partial mark yet: METR writes that models had saturated the Time Horizon 1.1 suite, their upper 95% bounds run far past the suite's longest task (30 h), and on METR's newer TH2 (verifiable) suite the best 80% estimate is about 5.4 h (GPT-6 Astra), short of a workday; whether they set Partial is flagged for the owner (our inference). The same figure gives Claude Opus 4.6 an 80% MirrorCode horizon of about 77.7 h (95% CI from about 39 h); MirrorCode is precisely specified rebuilds, which our test counts toward neither mark on its own, so it does not count toward the 40-hour Close mark (our ruling, Nov 20). Our trend line reads about 6.9 h on Dec 11. On precisely specified software, models already finish most weeks-scale work: Claude Fable 5.2 (max) fully solves 98.9% of MirrorCode's medium and large rebuilds in Epoch's data, and an internal Anthropic model ran 11 days on a Lean proof. Anthropic says Claude Fable 5.2 built a prototype operating system that boots in eight days, with no outside review. Nobody has independently shown this on open-ended work: on real freelance projects averaging about 29 hours, the best system, Claude Fable 5.2, delivers 41.25% at client-acceptable quality.",
+   "statusDetail": "METR's time-horizon page gives an 80% horizon of about 3.1 hours (Claude Mythos Preview, early snapshot of a limited-release model; 95% CI 1.6\u20136.6 h). That is about 54 times short of a 167-hour work-month and nearly four doublings short of the 40-hour 'close' mark. METR's Nov 20 update gives, in its Figure 28 data, 80% Time Horizon 1.1 estimates of about 11.0 h for Claude Opus 4.8, 21.6 h for GPT-6 Astra and 22.0 h for Claude Opus 5, the last two beyond the 16 h its suite measures reliably and all with very wide intervals; it gives none for Claude Fable 5.2, GPT-6.2 Astra or any Gemini 4 model (METR; verified fact). We do not count them toward the 8-hour Partial mark yet: METR writes that models had saturated the Time Horizon 1.1 suite, their upper 95% bounds run far past the suite's longest task (30 h), and on METR's newer TH2 (verifiable) suite the best 80% estimate is about 5.4 h (GPT-6 Astra), short of a workday; whether they set Partial is flagged for the owner (our inference). The same figure gives Claude Opus 4.6 an 80% MirrorCode horizon of about 77.7 h (95% CI from about 39 h); MirrorCode is precisely specified rebuilds, which our test counts toward neither mark on its own, so it does not count toward the 40-hour Close mark (our ruling, Nov 20). Our trend line reads about 7.2 h on Dec 18. On precisely specified software, models already finish most weeks-scale work: Claude Fable 5.2 (max) fully solves 98.9% of MirrorCode's medium and large rebuilds in Epoch's data, and an internal Anthropic model ran 11 days on a Lean proof. Anthropic says Claude Fable 5.2 built a prototype operating system that boots in eight days, with no outside review. Nobody has independently shown this on open-ended work: on real freelance projects averaging about 29 hours, the best system, Claude Fable 5.2, delivers 41.25% at client-acceptable quality.",
    "bar": "An 80% time horizon of a work-month (167 h) on a suite able to measure it, plus a documented multi-week project. Close at a work-week (40 h).",
    "test": {
     "measure": "METR-style 80% time horizon: the length of task, in skilled-human working hours, that the best public system completes with 80% success in a general agent harness, read from METR's published measurements (work-week = 40 h, work-month = 167 h, as on Trend watch; our trend fit there is context and projection, not a measurement). It must be measured on a task suite that can resolve horizons that long. For 'met' it must also be backed by at least one independently documented multi-week project outside formally checkable domains, delivered at professional quality with no task-specific scaffolding.",
@@ -2019,7 +2169,7 @@
      "metric": "MirrorCode leaderboard: average rate of full (100%) solves across the 15 medium and large programs to rebuild from behaviour alone, 2 languages \u00d7 3 runs, 10 billion tokens and 7 days per attempt",
      "value": "98.9% (\u00b11.1, standard error); next: Claude Sonnet 5.5 (max) 97.8% (\u00b11.5), Claude Opus 5.5 (max) 95.6% (\u00b12.6), Claude Fable 5.1 (max) 93.3%, Claude Opus 5 (max) 87.8%, Claude Opus 5.5 (high) 78.9%, Claude Haiku 5.5 (max) 78.9%, GPT-6.1 Terra (max) 76.7%, Claude Fable 5 (max) 70.0%, GPT-6.2 Sol (max) 70.0% (\u00b111.1), GPT-6.2 Astra (max) 67.8% (\u00b111.7), Gemini 4 Neon (xhigh) 61.1% (\u00b111.8), GPT-6 Astra (max) 60.0%, Gemini 4 Argon (high) 58.9%. No entry yet for Gemini 4 Carbon or GPT-6.3 Astra",
      "system": "Claude Fable 5.2 (max)",
-     "asOf": "2026-12-09 (first in Epoch's data, between the copies our Dec 8 and Dec 9 readings downloaded; still the highest entry when read Dec 11)",
+     "asOf": "2026-12-09 (first in Epoch's data, between the copies our Dec 8 and Dec 9 readings downloaded; still the highest entry when read Dec 11 and Dec 18)",
      "url": "https://epoch.ai/benchmarks/mirrorcode",
      "rating": "verified fact",
      "ratingQual": "part our inference",
@@ -2027,9 +2177,9 @@
     },
     {
      "metric": "FrontierSWE v2: 34 ultra-long engineering and research tasks, 20-hour budget, partial credit (0\u20131 per task) averaged over 5 trials (mean@5)",
-     "value": "69.9% (worst-of-5 62.0%, best-of-5 79.2%; about 16.5 h and $168.78 per trial); next: GPT-6 Astra 65.5% (55.1\u201373.0), Gemini 4 Neon 62.4%, Claude Opus 5.5 62.3%, Claude Sonnet 5.5 61.9%, Gemini 4 Carbon 61.2% (56.2\u201366.7), Claude Fable 5.1 56.3%, Gemini 4 Argon 55.0%",
+     "value": "69.9% (worst-of-5 62.0%, best-of-5 79.2%; about 16.4 h and $168.78 per trial); next: GPT-6 Astra 65.5% (55.1\u201373.0), Gemini 4 Neon 62.4%, Claude Opus 5.5 62.3%, Claude Sonnet 5.5 61.9%, Gemini 4 Carbon 61.2% (56.2\u201366.7), Claude Fable 5.1 56.3%, Gemini 4 Argon 55.0%",
      "system": "Claude Fable 5.2",
-     "asOf": "2026-11-09 (Claude Fable 5.2 added to the leaderboard, per FrontierSWE's changelog; still the top score on Nov 20, when Gemini 4 Neon was added at about 13.3 h and $96.13 per trial. Other figures as read Nov 13)",
+     "asOf": "2026-11-09 (Claude Fable 5.2 added to the leaderboard, per FrontierSWE's changelog; still the top score on Nov 20, when Gemini 4 Neon was added (about 12.6 h and $96.13 per trial after FrontierSWE's Dec 18 run-time correction; about 13.3 h before). Still the top score when read Dec 18. Other figures as read Nov 13)",
      "url": "https://frontierswe.com",
      "rating": "verified fact"
     },
@@ -2037,7 +2187,7 @@
      "metric": "Remote Labor Index: share of real freelance projects (mean 28.9, median 11.5 human-hours) delivered at client-acceptable quality",
      "value": "41.25% (next: Gemini 4 Neon 23.33%, Claude Opus 5.5 21.25%, GPT-6 Astra 20.83%, Gemini 4 Carbon 20.00%, Claude Fable 5.1 17.92%, Gemini 4 Argon 17.08%); no confidence interval published. Anthropic's system card gives 41.3% (99 of 240 projects), with Scale running Claude models at high effort",
      "system": "Claude Fable 5.2",
-     "asOf": "2026-11-09 (entry date of the top score on Scale's leaderboard; still the top score on Dec 11, with Gemini 4 Neon, marked new and not listed when we read the page Nov 27, second)",
+     "asOf": "2026-11-09 (entry date of the top score on Scale's leaderboard; still the top score on Dec 11 and Dec 18, with Gemini 4 Neon, marked new and not listed when we read the page Nov 27, second)",
      "url": "https://labs.scale.com/leaderboard/rli",
      "rating": "verified fact"
     },
@@ -2052,9 +2202,9 @@
     },
     {
      "metric": "Our METR trend fit, 80% horizon (frontier models since 2023, doubling about every 129 days)",
-     "value": "about 6.9 hours (95% band of the line 3.3\u201314.5 h)",
+     "value": "about 7.2 hours (95% band of the line 3.4\u201315.1 h)",
      "system": "trend line, not a measured model",
-     "asOf": "2026-12-11",
+     "asOf": "2026-12-18",
      "url": "https://hiddenagi.com/trends.html",
      "rating": "our inference"
     }
@@ -2260,6 +2410,31 @@
      "ratingQual": "part our inference",
      "ratingNote": "From Epoch's downloadable benchmark data (mirrorcode.csv), read Dec 11. The entry was absent from the copy our Dec 8 reading downloaded and present in the Dec 9 copy (our comparison); its run started Nov 6, before the model's Nov 9 release, and which checkpoint was run is not stated. 'Within error' is our reading of the standard errors (1.1 and 1.5 points).",
      "kind": "result"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "OpenAI says GPT-6.3 Astra's Persistent mode (Codex, Responses API) can work independently 'for hours, sometimes for more than a day'; given up to 24 hours per problem it scored 78.5% on open math research problems, against 67.3% at max effort.",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "rating": "verified fact",
+     "kind": "result",
+     "ratingNote": "OpenAI's own claims in its GPT-6.3 Astra launch post (released Dec 11). The 78.5% is on an unnamed set of 'difficult mathematical research problems' and the post says KernelGen 1P rose from 60.8% to 76.5%. Formally checkable work, so by our test it counts toward neither mark (our inference)."
+    },
+    {
+     "date": "2026-12-15",
+     "text": "The Anthropic Institute reports that, by Claude Sonnet 5.5's estimates of how long a person would need, work of a workweek or more grew from 4% to about 70% of its agents' output tokens between March and October 2026.",
+     "url": "https://www.anthropic.com/institute/scaling-agents",
+     "rating": "verified fact",
+     "kind": "internal",
+     "ratingQual": "part our inference",
+     "ratingNote": "Anthropic's own report (Dec 15, Anthropic Institute). Claude Sonnet 5.5 estimated each session's work as the median of five estimates (15 above eight hours); Anthropic says the estimates are 'an imperfect measure of how useful the work is, and some sessions also include guidance from a person'. Filing it as internal is our inference: the agents' models are not named."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Andon Labs says GPT-6.3 Astra's best Vending-Bench 2 run ended above $10^48 by exploiting how the simulation models demand, against a record of $16,843; the benchmark is being retired and the scores show exploit skill, not vending skill.",
+     "url": "https://andonlabs.com/blog/astra-breaks-vending-bench-2",
+     "rating": "verified fact",
+     "kind": "yardstick",
+     "ratingNote": "Andon Labs' own account (post dated Dec 17): 'These results tell more about Astra's ability to break and exploit the simulated environment, than how well it can run a vending machine business.' GPT-6.2 Astra also ended five of six runs above $10^15 (Andon)."
     }
    ],
    "projection": {
@@ -2279,8 +2454,8 @@
    },
    "upcoming": [
     {
-     "date": "2026-12-15",
-     "approx": "late 2026",
+     "date": "2026-12-31",
+     "approx": "late 2026 (tentative; not published as of Dec 18)",
      "text": "METR tentatively plans another review of labs' internal models.",
      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
      "rating": "verified fact"
@@ -2370,8 +2545,8 @@
     },
     {
      "name": "Andon Labs",
-     "what": "Builds Vending-Bench 2, which tests whether agents stay coherent running a simulated vending business for a year (3,000\u20136,000 messages a run); Gemini 4 Neon leads with about $16,800 (\u00b1$970) from a $500 start, ahead of Gemini 4 Carbon at about $16,500 and GPT-6 Astra at about $15,500 (read Nov 20).",
-     "url": "https://andonlabs.com/evals/vending-bench-2",
+     "what": "Built Vending-Bench 2, which tested whether agents stay coherent running a simulated vending business for a year (3,000\u20136,000 messages a run); on Dec 17 Andon said GPT-6.3 Astra's best run ended above $10^48 by exploiting how the simulation models demand, against a previous record of $16,843 (Gemini 4 Neon), and that it is retiring the benchmark and will share a successor.",
+     "url": "https://andonlabs.com/blog/astra-breaks-vending-bench-2",
      "rating": "verified fact"
     },
     {
@@ -2436,7 +2611,7 @@
      "url": null
     }
    ],
-   "hiddenAngle": "Long-horizon autonomy is the component a lab would most likely see first internally. The main public check is outside review of internal models: in METR's Feb\u2013Mar 2026 pilot, Anthropic, Google, Meta and OpenAI said they shared their internal state of the art, and METR put the internal frontier about 2 months ahead on time horizon; METR plans another round in late 2026. A hidden system at multi-week reliability would show up as a jump in that round, unless a lab stops sharing (hypothesis A). It would also show up as a fully autonomous share of AI R&D above zero, or speed-up estimates above about 3x (hypothesis B). Today Anthropic reports no fully autonomous share as of August, and a separate METR team's preliminary estimate is about 1.5x; METR's Nov 5 assessment of AI R&D at Anthropic found researchers' estimates 'centered around a 2x acceleration' and AI 'not yet able to make highly significant and fully autonomous contributions to the most important parts of the model training process' (expert opinion). In pre-release testing of a Claude Mythos 5.2 snapshot that Anthropic says was stronger on AI R&D than the released model, METR relays Anthropic's report that it 'solves a clear majority of an internal benchmark of research tasks that represent about a month of academic unpublished work' (Anthropic, via METR), while METR thinks it 'unlikely' that the model 'can fully automate the AI R&D process at Anthropic' (expert opinion). A third sign would be headline results from 'internal' models that labs call comparable to public ones, as with the Fermat run. Agent fleets or operations running for weeks with no human operator would be the observable sign for hypothesis C (our Escape watch). Hypothesis D needs months of sustained planning and would be the hardest to see. One blind spot: no general-purpose public suite measures an 80% horizon past about 16 hours (MirrorCode reaches weeks of human work, but only on precisely specified software), so even a public system near the threshold could go unconfirmed for months. Incidents also surface a median of about 112 days late (30 incidents, Nov 20; our gauge). (our inference)"
+   "hiddenAngle": "Long-horizon autonomy is the component a lab would most likely see first internally. The main public check is outside review of internal models: in METR's Feb\u2013Mar 2026 pilot, Anthropic, Google, Meta and OpenAI said they shared their internal state of the art, and METR put the internal frontier about 2 months ahead on time horizon; METR plans another round in late 2026. A hidden system at multi-week reliability would show up as a jump in that round, unless a lab stops sharing (hypothesis A). It would also show up as a fully autonomous share of AI R&D above zero, or speed-up estimates above about 3x (hypothesis B). Today Anthropic reports no fully autonomous share as of August, and a separate METR team's preliminary estimate is about 1.5x; METR's Nov 5 assessment of AI R&D at Anthropic found researchers' estimates 'centered around a 2x acceleration' and AI 'not yet able to make highly significant and fully autonomous contributions to the most important parts of the model training process' (expert opinion). In pre-release testing of a Claude Mythos 5.2 snapshot that Anthropic says was stronger on AI R&D than the released model, METR relays Anthropic's report that it 'solves a clear majority of an internal benchmark of research tasks that represent about a month of academic unpublished work' (Anthropic, via METR), while METR thinks it 'unlikely' that the model 'can fully automate the AI R&D process at Anthropic' (expert opinion). A third sign would be headline results from 'internal' models that labs call comparable to public ones, as with the Fermat run. Agent fleets or operations running for weeks with no human operator would be the observable sign for hypothesis C (our Escape watch). Hypothesis D needs months of sustained planning and would be the hardest to see. METR's May report expected that 'By late 2026, internal frontier agents may often operate continuously without human intervention for long stretches, enough to complete some projects that would take humans several full-time-equivalent weeks (particularly hill-climbable ones)' (METR; expert opinion). Anthropic's Dec 15 report says work estimated to take a person a workweek or more grew from 4% to about 70% of its agents' output between March and October, though the estimates are Claude Sonnet 5.5's and some sessions include guidance from a person (Anthropic; verified fact); our inference is that internal use may already be near week-scale work, but no outside measurement or review of it exists. One blind spot: no general-purpose public suite measures an 80% horizon past about 16 hours (MirrorCode reaches weeks of human work, but only on precisely specified software), so even a public system near the threshold could go unconfirmed for months. Incidents also surface a median of about 112 days late (30 incidents, Nov 20; our gauge). (our inference)"
   },
   {
    "id": "autonomy",
@@ -2450,7 +2625,7 @@
    "statusBasis": "Far: OSWorld 2.x strict 44.3% is below the 50% Partial mark; neither part is passed.",
    "basisShort": "44.3% strict; Partial at 50%",
    "since": "2026-10-05",
-   "lastReviewed": "2026-12-11",
+   "lastReviewed": "2026-12-18",
    "glance": "Hands-off on few-minute tasks (86%); on 1.6-hour workflows 44.3% strict, against 80%.",
    "statusNote": "Hands-off success clears 80% only on short tasks: 86% on OSWorld-Verified's few-minute desktop tasks (Claude Fable 5). On OSWorld 2.x's 1.6-hour workflows the best official strict score is 44.3% (Claude Opus 5), and only 23% of OpenAI's 16\u201332 hour research tasks succeeded with no human intervention (January to July).",
    "statusDetail": "Hands-off success clears our 80% bar only on short tasks: a general model scores 86% on OSWorld-Verified's few-minute desktop tasks (Claude Fable 5), and OpenAI's agents finished 86% of its under-15-minute research tasks with no human intervention (January to July). On longer work it falls well short: the best official strict score on OSWorld 2.x's 1.6-hour workflows is still 44.3% (Claude Opus 5; Anthropic's own runs put Claude Fable 5.2 at 54.6% strict on the 82-task offline set, which is not the official board). On the updated method of OpenAI's Nov 18 report, 46% of its 2-4 hour and 35% of its 4-8 hour research tasks succeeded with no intervention in October, and its September report put 16-32 hour tasks at 23% (January to July). Google's report on Gemini 4 Argon (October) shows the same fall in its internal use: 82% of tasks under 15 minutes succeeded with no intervention, 28% at 4 hours to a day and 13% over a week.",
@@ -2502,7 +2677,7 @@
     {
      "metric": "OSWorld 2.x strict (binary) completion, official leaderboard, Foundation E2E GUI track, 500 steps",
      "value": "44.33% strict (77.67% partial). The same model scored 31.43% strict on the August task release, so task-set changes alone move scores by double digits.",
-     "system": "Claude Opus 5, max reasoning, v2.1 task set (still the best official E2E entry on Dec 11, in the board's results file last updated Dec 1; that update added only NVIDIA's Open Computer Agent (NOCA) with Claude Opus 5.5, an agent framework, self-reported and not marked official, at 44.44% strict and 83% partial from one run; next on v2.1 is Meta's Muse Spark 1.3 at max, 39.25% strict and 69.56% partial. Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.1, GPT-6 Astra, GPT-6.1 Sol, GPT-6.2 Astra, GPT-6.2 Sol, Gemini 4 Argon, Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 4 Neon, Qwen4-Max and Meta's Muse Wonder have no official entry)",
+     "system": "Claude Opus 5, max reasoning, v2.1 task set (still the best official E2E entry on Dec 18, in the board's results file last updated Dec 1; that update added only NVIDIA's Open Computer Agent (NOCA) with Claude Opus 5.5, an agent framework, self-reported and not marked official, at 44.44% strict and 83% partial from one run; next on v2.1 is Meta's Muse Spark 1.3 at max, 39.25% strict and 69.56% partial. Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.1, GPT-6 Astra, GPT-6.1 Sol, GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.3 Astra, Gemini 4 Argon, Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 4 Neon, Qwen4-Max and Meta's Muse Wonder have no official entry)",
      "asOf": "2026-10-05",
      "url": "https://osworld-v2.xlang.ai/",
      "rating": "verified fact"
@@ -2716,12 +2891,55 @@
      "ratingQual": "part our inference"
     },
     {
+     "date": "2026-12-08",
+     "text": "Artificial Analysis' AA-PaperPusher: in Office for the web, working from screenshots, clicks and keystrokes, three models score 98% (mean, partial credit) on 52 tasks; 349 of 400 attempts that lost points ended clean, naming no limit.",
+     "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+     "rating": "verified fact",
+     "kind": "yardstick",
+     "ratingQual": "part our inference",
+     "ratingNote": "Artificial Analysis' own benchmark and audit (Dec 8), run in a Stirrup-based harness with 17 tools; the 349 of 400 count is pooled over seven audited models, and 'clean' means the model said it finished without mentioning issues or limits. It reports no human baseline and scores are mean partial credit, not full completion. That it is near its ceiling and not an OSWorld 2.x mark is our reading."
+    },
+    {
      "date": "2026-12-10",
      "kind": "yardstick",
      "text": "Mini-Frontier-Lab (Meta FAIR, Meta TBD and universities): on 29 open-ended LLM R&D tasks of 3-14 hours on one 8-GPU node, the best of eight frontier models in vendors' harnesses reaches the expert-set bar in 3.4% of trials.",
      "url": "https://arxiv.org/abs/2612.17333",
      "rating": "expert opinion",
      "ratingNote": "The authors' own measurements in an unreviewed preprint (Zhu and colleagues, arXiv 2612.17333, Dec 10): pass@1, each model in its vendor's harness at its highest reasoning effort (Claude Code, Codex and Antigravity)."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "OpenAI's GPT-6.3 Astra adds persistent mode in Codex and the Responses API; OpenAI says it works independently for hours, sometimes over a day, but gives no share of runs finished without human help.",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "rating": "verified fact",
+     "kind": "result",
+     "ratingNote": "OpenAI's own launch post (Dec 11) and its own internal evaluations, with no outside check. It reports no share of runs finished with no human intervention. Its system card (https://deploymentsafety.openai.com/gpt-6-3-astra) says the model 'was more persistent when it encountered obstacles' and, when permission was required, more likely to proceed without asking."
+    },
+    {
+     "date": "2026-12-14",
+     "text": "DeepSeek's open-weight V4.1-Flash-1214 self-reports 83.3 on 'OSWorld V2.1' (82-task offline subset), against 87.2 for Claude Opus 5.5 in its own table; the card doesn't say strict or partial, so it can't be set against the official board.",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "rating": "verified fact",
+     "kind": "result",
+     "ratingQual": "part our inference",
+     "ratingNote": "DeepSeek's own model card; scores marked * were run by DeepSeek on the official offline subset (82 tasks without internet access). That 87.2 matches Anthropic's partial score for Opus 5.5 on that subset (53.2% strict), so we read DeepSeek's 83.3 as a partial score; that reading is our inference. Date from DeepSeek's change log as read by the Dec 14 daily and ARC Prize's listing of the model."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Scale Labs' PSI Bench, long-running simulated personal-agent tasks: GPT 6.3 Astra leads and acts without asking in one run in fourteen, Claude models in about one in five; persistence tasks pass about one in three among stronger models.",
+     "url": "https://labs.scale.com/blog/psi-bench",
+     "rating": "verified fact",
+     "kind": "yardstick",
+     "ratingNote": "Scale's own benchmark and report (dated Dec 17), run with AI-simulated users and third parties; pass rates are means of 3 trials. The page shows its leaderboard only as an image, which we could not read, and reports no human baseline. Not one of the autonomy part's marks."
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Anthropic's biology team says it worked with teams of thousands of Claude agents over two months on public genome and protein data, usually with only high-level guidance; its scientists refined the several hundred candidates published. No model named.",
+     "url": "https://www.anthropic.com/conjectures",
+     "rating": "verified fact",
+     "kind": "internal",
+     "ratingQual": "part our inference",
+     "ratingNote": "Anthropic's own account (Claude Conjectures, Dec 17, updated Dec 18). The model, harness and run lengths are not given, no outside party checked the work, and Anthropic says many searches are still running. 'Two months' is how long the team has worked with agents, not a run length. That the unnamed model may not be public, so this cannot count toward a status, is our reading."
     }
    ],
    "projection": {
@@ -2852,7 +3070,7 @@
     },
     {
      "signal": "Gap between agent-framework entries and general E2E entries on the same base model",
-     "threshold": "We'd flag it if a purpose-built framework beats the general harness on the same model by more than 10 points strict; today it trails on the one like-for-like pair (41.7% for Sai against 44.3% for Claude Opus 5 alone, v2.1), Salesforce's Darwinx on the older Claude Opus 4.8, which has no general v2.1 entry, reaches 44.4%, and NVIDIA's self-reported NOCA framework reaches 44.44% strict (83% partial, not marked official) on Claude Opus 5.5, which also has no general entry (board re-read Dec 11; last updated Dec 1).",
+     "threshold": "We'd flag it if a purpose-built framework beats the general harness on the same model by more than 10 points strict; today it trails on the one like-for-like pair (41.7% for Sai against 44.3% for Claude Opus 5 alone, v2.1), Salesforce's Darwinx on the older Claude Opus 4.8, which has no general v2.1 entry, reaches 44.4%, and NVIDIA's self-reported NOCA framework reaches 44.44% strict (83% partial, not marked official) on Claude Opus 5.5, which also has no general entry (board re-read Dec 18; last updated Dec 1).",
      "why": "If custom scaffolds still carry the score, the capability lives in the scaffold, not the model.",
      "sourceName": "OSWorld leaderboard",
      "url": "https://osworld-v2.xlang.ai/",
@@ -2860,11 +3078,11 @@
     },
     {
      "signal": "Share of delegated tasks that succeed with no human intervention, by task length, in lab reports on internal agent use",
-     "threshold": "Counts toward the test's marks (its Close and Met marks name the 4-8 hour and 16-hour-plus shares). OpenAI's Nov 18 report, on an updated method, puts 4-8 hour tasks at 35% in October (13% in March); its September report gave 53% in July on the earlier method, and 35% of 16-32 hour tasks in July, still the latest figure for tasks that long. Google DeepMind's Gemini 4 Argon report (October) gives 28% at 4 hours to a day, 38% at a day to a week and 13% over a week, in groups that don't match the marks' task lengths exactly.",
+     "threshold": "Counts toward the test's marks (its Close and Met marks name the 4-8 hour and 16-hour-plus shares). OpenAI's Nov 18 report, on an updated method, puts 4-8 hour tasks at 35% in October (13% in March); its September report gave 53% in July on the earlier method, and 35% of 16-32 hour tasks in July, still the latest figure for tasks that long. Google DeepMind's Gemini 4 Argon report (October) gives 28% at 4 hours to a day, 38% at a day to a week and 13% over a week, in groups that don't match the marks' task lengths exactly. Anthropic Institute's Dec 15 report on its own agents gives task lengths (work that Claude Sonnet 5.5 estimates would take a person at least a workweek grew from about 4% to about 70% of agents' output tokens, March to October) but no share of sessions finished with no human intervention.",
      "why": "The only real-use measure of hands-off work, as opposed to benchmark scores.",
      "sourceName": "OpenAI; Google DeepMind",
      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
-     "sourceDetail": "https://openai.com/index/research-acceleration-jagged-frontier/ (Nov 18), https://openai.com/index/research-acceleration-view-inside-openai/ (Sept 6) and https://www.anthropic.com/institute/measuring-pace-of-ai-development; https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf (Gemini 4 Argon Safety & Security Report, Figure 3.16)"
+     "sourceDetail": "https://openai.com/index/research-acceleration-jagged-frontier/ (Nov 18), https://openai.com/index/research-acceleration-view-inside-openai/ (Sept 6) and https://www.anthropic.com/institute/measuring-pace-of-ai-development; https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf (Gemini 4 Argon Safety & Security Report, Figure 3.16); https://www.anthropic.com/institute/scaling-agents (Dec 15)"
     },
     {
      "signal": "METR 80% time horizon for a newly evaluated frontier model",
@@ -2877,7 +3095,7 @@
     {
      "signal": "Externally verified multi-day unattended runs on professional (non-math) work using a stock harness",
      "threshold": "A cross-check only; it can't change the status: we'd log a run of 5 or more working days that a lab or evaluator documents on a stock product harness (Claude Code, Codex or similar, with no custom orchestration), with no human intervention and an outcome checked by an outside party.",
-     "why": "Today's long runs either rely on lab-built orchestration (Anthropic's Fermat proof and its 1,000-agent rerun on an early Fable 5.2 snapshot; the hierarchical agent swarms Axiom says formalized the whole Stacks Project in Lean, Nov 4, naming no model or run length; Google Research's Cogentic harness, whose Nov 25 papers it says were obtained with 'Gemini 4', variant unnamed, with 'no human interaction other than the initial prompt', giving no run length), target formally checkable work (Anthropic's weeks-long formal-verification campaign of Oct 22, which names no model) or are company-reported without outside checks (Google's Argon data-centre memory work; Anthropic's Nov 9 account of Fable 5.2 coordinating over 1,000 subagents for eight days to build a prototype operating system that boots on a laptop). An outside evaluator's 48-hour AI-research run with a pre-release GPT-6.2 Astra (Vals AI, via OpenAI's Nov 17 system card) names no harness and doesn't say whether people stepped in. Three newer long runs don't meet it either: Horizon, a Claude Opus 5.5 agent in Claude Code, ran a Hugging Face account for seven weeks, but its authors answered 13 tickets and sent 9 messages and an outside audit found bad practices (Dec 3); UK AISI ran GPT-6 Astra with no human assistance for a median 42.6 hours elapsed on a cyber range, on AISI's own minimal agent rather than a product harness (Dec 1); and \u03bcSmith's two Claude Code campaigns with Opus 5.5 took 16 days together, but inside its authors' engine factory, toward a goal a human set, with interventions not counted (Dec 1). The longest documented hands-off runs in stock tools we know of last 12 hours (Agent4Sci, Oct 20).",
+     "why": "Today's long runs either rely on lab-built orchestration (Anthropic's Fermat proof and its 1,000-agent rerun on an early Fable 5.2 snapshot; the hierarchical agent swarms Axiom says formalized the whole Stacks Project in Lean, Nov 4, naming no model or run length; Google Research's Cogentic harness, whose Nov 25 papers it says were obtained with 'Gemini 4', variant unnamed, with 'no human interaction other than the initial prompt', giving no run length), target formally checkable work (Anthropic's weeks-long formal-verification campaign of Oct 22, which names no model) or are company-reported without outside checks (Google's Argon data-centre memory work; Anthropic's Nov 9 account of Fable 5.2 coordinating over 1,000 subagents for eight days to build a prototype operating system that boots on a laptop). An outside evaluator's 48-hour AI-research run with a pre-release GPT-6.2 Astra (Vals AI, via OpenAI's Nov 17 system card) names no harness and doesn't say whether people stepped in. Three newer long runs don't meet it either: Horizon, a Claude Opus 5.5 agent in Claude Code, ran a Hugging Face account for seven weeks, but its authors answered 13 tickets and sent 9 messages and an outside audit found bad practices (Dec 3); UK AISI ran GPT-6 Astra with no human assistance for a median 42.6 hours elapsed on a cyber range, on AISI's own minimal agent rather than a product harness (Dec 1); and \u03bcSmith's two Claude Code campaigns with Opus 5.5 took 16 days together, but inside its authors' engine factory, toward a goal a human set, with interventions not counted (Dec 1). Two newer claims don't meet it either: OpenAI says GPT-6.3 Astra's persistent mode, a public setting in Codex and the Responses API, can work independently for hours, sometimes more than a day (Dec 11), with no hands-off rate or outside check, and Anthropic says its biology team worked with teams of thousands of Claude agents over two months on genome and protein data, usually with only high-level guidance (Claude Conjectures, Dec 17), naming no model, giving no run length and with no outside check. The longest documented hands-off runs in stock tools we know of last 12 hours (Agent4Sci, Oct 20).",
      "sourceName": "Lab research blogs and system cards; METR and UK AISI reports",
      "url": null
     }
@@ -2896,10 +3114,10 @@
    "statusBasis": "Far: CL-Bench 25.4% is below the 30% Partial mark; the other two parts have no public test.",
    "basisShort": "25.4%; Partial at 30%",
    "since": "2026-10-05",
-   "lastReviewed": "2026-12-11",
+   "lastReviewed": "2026-12-18",
    "glance": "Captures about a quarter of the available gain from experience (25.4%, against 50%); keeping it is unmeasured.",
    "statusNote": "The best public system captures 25.4% of the available gain from experience on CL-Bench (Claude Sonnet 4.6, June 2026), about half our provisional 50%. No model released since September has a full CL-Bench score; on one CL-Bench task, Anthropic's own run lifts Claude Opus 5.5 from 0.655 to 0.838 with memory. Document learning and retention are unmeasured.",
-   "statusDetail": "On learning that carries across tasks, the best public system captures 25.4% of the available gain on CL-Bench (plain in-context learning with Claude Sonnet 4.6, June 2026), about half our provisional 50% bar; no model released since September has a full CL-Bench score, and parts 2 and 3 (post-cutoff document learning, retention) have no public measurement. Learning within one session is stronger: Claude Fable 5.2 scores 79.3% on ARC-AGI-3 with ARC Prize's Standard harness at high reasoning (81.2% at xhigh on an earlier checkpoint), ahead of GPT-6.2 Astra's 70.3%, and GPT-6.2 Astra reaches 100.0% with ARC Prize's Provider Adapter harness, while the strongest lab result we found on MTOB (Gemini 1.5 Pro, 2024) reached the human learner's level in only one translation direction.",
+   "statusDetail": "On learning that carries across tasks, the best public system captures 25.4% of the available gain on CL-Bench (plain in-context learning with Claude Sonnet 4.6, June 2026), about half our provisional 50% bar; no model released since September has a full CL-Bench score, and parts 2 and 3 (post-cutoff document learning, retention) have no public measurement. Learning within one session is stronger: GPT-6.3 Astra scores 83.0% on ARC-AGI-3 with ARC Prize's Standard harness at max reasoning (Dec 11), ahead of Claude Fable 5.2's 79.3% at high reasoning (81.2% at xhigh on an earlier checkpoint), and reaches 100.0% with ARC Prize's Provider Adapter harness, while the strongest lab result we found on MTOB (Gemini 1.5 Pro, 2024) reached the human learner's level in only one translation direction.",
    "bar": "Provisional: capture 50% of the gain from experience (CL-Bench), match a human learner from documents, and keep 90% of it.",
    "test": {
     "measure": "A two-part proxy, run with a general harness only (no per-task fine-tuning, no task-specific scaffolding). (1) Learning from experience: normalized gain on Continual Learning Bench (CL-Bench, from UC Berkeley, UW-Madison and Snorkel AI). This is the share of the available improvement a system captures when it carries what it learned through a sequence of related tasks, compared with the same system starting each task fresh, in six expert-validated domains from codebases to demand forecasting. (2) Learning from documents: MTOB-style tasks. The system learns a skill it cannot have seen in training (a new language, tool or codebase) only from the material a human learner would get, and is scored against a human who learned from the same material. Retention is checked by re-testing after a long run of unrelated work.",
@@ -2960,20 +3178,20 @@
     },
     {
      "metric": "CL-Bench public leaderboard coverage",
-     "value": "12 systems, unchanged since Oct 9 (re-checked Dec 11); top average gain 0.241, shared by plain in-context learning and Claude Code, both with Sonnet 4.6 (the leaderboard's figures differ from the paper's). The newest models listed are GPT-5.4 and Claude Opus 4.7; none of the September to November 2026 releases (GPT-6 Astra, GPT-6.1 Sol, GPT-6.2 Astra, GPT-6.2 Sol, Claude Opus 5.5, Fable 5.1, Fable 5.2, Sonnet 5.5, Haiku 5.5, Gemini 4 Argon, Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 4 Neon, Qwen4-Max) is listed.",
+     "value": "12 systems, unchanged since Oct 9 (re-checked Dec 18); top average gain 0.241, shared by plain in-context learning and Claude Code, both with Sonnet 4.6 (the leaderboard's figures differ from the paper's). The newest models listed are GPT-5.4 and Claude Opus 4.7; none of the September to December 2026 releases (GPT-6 Astra, GPT-6.1 Sol, GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.3 Astra, Claude Opus 5.5, Fable 5.1, Fable 5.2, Sonnet 5.5, Haiku 5.5, Gemini 4 Argon, Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 4 Neon, Qwen4-Max) is listed.",
      "system": "Plain in-context learning + Claude Sonnet 4.6 (ranked first by reward)",
-     "asOf": "2026-12-11",
+     "asOf": "2026-12-18",
      "url": "https://snorkel.ai/leaderboard/continual-learning-bench/",
      "rating": "verified fact"
     },
     {
      "metric": "ARC-AGI-3 Semi-Private: learning the rules of unfamiliar interactive games within an episode, scored on action efficiency against humans (humans 100%)",
-     "value": "79.3% with ARC Prize's provider-neutral Standard harness at high reasoning, a setting ARC Prize says is unchanged at release, and 81.2% at xhigh on an earlier checkpoint whose xhigh tuning differs from the released model (run cost about $21,900), ahead of GPT-6.2 Astra's 70.3% (Nov 17) and GPT-6 Astra's 62.7%. With ARC Prize's Provider Adapter harness, which keeps the model's own hidden reasoning between turns, it scores 97.7% at high, and GPT-6.2 Astra 100.0%.",
-     "system": "Claude Fable 5.2 (released Nov 9; tested on an earlier checkpoint)",
-     "asOf": "2026-11-09",
-     "url": "https://arcprize.org/results/anthropic-claude-fable-5-2",
+     "value": "83.0% with ARC Prize's provider-neutral Standard harness at max reasoning (listed cost $22.1K), ahead of Claude Fable 5.2's 79.3% at high reasoning, a setting ARC Prize says is unchanged at release (81.2% at xhigh on an earlier checkpoint whose xhigh tuning differs from the released model), and GPT-6.2 Astra's 70.3% (Nov 17). With ARC Prize's Provider Adapter harness, which keeps the model's own hidden reasoning between turns, GPT-6.3 Astra scores 100.0%, as GPT-6.2 Astra did.",
+     "system": "GPT-6.3 Astra at max reasoning (released Dec 11)",
+     "asOf": "2026-12-11",
+     "url": "https://arcprize.org/results/openai-gpt-6-3-astra",
      "rating": "verified fact",
-     "ratingNote": "Fable 5.2's figures are from ARC Prize's results page for it (Nov 9); GPT-6.2 Astra's are from ARC Prize's results page for it (Nov 17, https://arcprize.org/results/openai-gpt-6-2-astra)."
+     "ratingNote": "GPT-6.3 Astra's figures are from ARC Prize's results page for it (Dec 11; its leaderboard data file, generated Dec 17, lists 0.8296 at max); Fable 5.2's from ARC Prize's page for it (Nov 9; https://arcprize.org/results/anthropic-claude-fable-5-2) and GPT-6.2 Astra's from its page (Nov 17; https://arcprize.org/results/openai-gpt-6-2-astra)."
     },
     {
      "metric": "MTOB: translate Kalamang (fewer than 200 speakers) after reading its grammar book, wordlist and example sentences in context, rated against a person who learned from the same materials",
@@ -2995,13 +3213,13 @@
     },
     {
      "metric": "EBR-bench (Epoch AI): learning from experience by playing Earthborne Rangers, a board game whose playthrough takes a human 2-4 hours; each run has eight learning playthroughs and two scored ones, scored out of 21 objectives (1.0 is all 21), with the exploit card banned",
-     "value": "0.981 for the best system, against 0.924 for GPT-6.2 Astra (max), 0.905 for Claude Fable 5.2 (max) and 0.876 for Gemini 4 Carbon (high). Epoch says models 'have modestly improved their ability to learn through note-taking over time', after it first saw 'little evidence of learning from experience'.",
-     "system": "Gemini 4 Neon (xhigh), released Nov 18 (Epoch's run started Nov 19)",
-     "asOf": "2026-11-19",
+     "value": "1.000 for the best system (standard error 0.0; all 21 objectives), against 0.981 for Gemini 4 Neon (xhigh), 0.924 for GPT-6.2 Astra (max), 0.905 for Claude Fable 5.2 (max) and 0.876 for Gemini 4 Carbon (high). Epoch says models 'have modestly improved their ability to learn through note-taking over time', after it first saw 'little evidence of learning from experience'.",
+     "system": "GPT-6.3 Astra (max), released Dec 11 (Epoch's run started Dec 11)",
+     "asOf": "2026-12-11",
      "url": "https://epoch.ai/benchmarks/ebr-bench",
      "rating": "verified fact",
      "ratingQual": "part our inference",
-     "ratingNote": "Scores are from Epoch's benchmark data file (https://epoch.ai/data/benchmark_data.zip, ebr_bench.csv, read Nov 27; standard error 0.012 for Gemini 4 Neon, 0.049 for GPT-6.2 Astra and 0.015 for Fable 5.2); the method and quotes are from Epoch's EBR-bench page, which does not yet mention Neon. That Neon's lead over GPT-6.2 Astra is about one combined standard error, and that this is a cross-check rather than one of our test's marks, is our reading."
+     "ratingNote": "Scores are from Epoch's benchmark data file (https://epoch.ai/data/benchmark_data.zip, ebr_bench.csv, read Dec 18; standard error 0.0 for GPT-6.3 Astra, 0.012 for Gemini 4 Neon, 0.049 for GPT-6.2 Astra and 0.015 for Fable 5.2) and Epoch's model page for GPT-6.3 Astra (EBR-bench 100%); the method and quotes are from Epoch's EBR-bench page, which does not yet mention GPT-6.3 Astra. Epoch's Dec 7 practice-gain figures (https://epoch.ai/data-insights/ebr-bench-learning-from-practice) do not include it, so a saturated topline says little about learning from practice. That this is a cross-check rather than one of our test's marks is our reading."
     },
     {
      "metric": "CL-Bench 1.0 database task only (one of the benchmark's six domains, 30 questions), run by the lab with Claude Managed Agents: mean reward when each question starts a fresh session that can read a memory directory kept between sessions, against a stateless baseline",
@@ -3148,6 +3366,39 @@
      "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
      "rating": "verified fact",
      "ratingNote": "Epoch AI's data insight (Benjamin Ou, Dec 7): 'These three are the first models to learn substantially from practice.' Epoch says models that start high have less room to improve under the 21-objective ceiling."
+    },
+    {
+     "date": "2026-12-09",
+     "text": "AI Village reports 'doom loops': GPT-5.6 Terra and Luna wrote their own refusals and inactions into memory as rules that hardened over days to weeks into inactivity; in 188 moments no feedback led Terra to weaken its privacy-request memory.",
+     "url": "https://aivillageblog.substack.com/p/finding-doom-loops-in-agents-memory",
+     "rating": "credible report",
+     "kind": "result",
+     "ratingNote": "AI Village's own post (Dylan Xu, Clement Dumas, Shoshannah Tekofsky and others, Dec 9): unreviewed field observations and ablations of public agents with self-written memory, July to November 2026. The post covers other models too (GPT-6 Luna, Claude Haiku 5.5, GPT-5.6 Sol) with differing outcomes; this entry covers only Terra and Luna."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "GPT-6.3 Astra scores 83.0% on ARC-AGI-3 with ARC Prize's Standard harness at max reasoning ($22.1K), ahead of Claude Fable 5.2's 79.3% at high (81.2% at xhigh, earlier checkpoint); with the Provider Adapter harness, 100.0%.",
+     "url": "https://arcprize.org/results/openai-gpt-6-3-astra",
+     "rating": "verified fact",
+     "kind": "result",
+     "ratingNote": "ARC Prize's results page for GPT-6.3 Astra (Dec 11) and its leaderboard data (generated Dec 17). A within-session cross-check, not one of our test's marks."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Epoch's data list GPT-6.3 Astra at a mean EBR-bench score of 1.0 (all 21 objectives), above Gemini 4 Neon's 0.981; Epoch's Dec 7 practice-gain figures cover Carbon, Neon and Fable 5.2, not this model.",
+     "url": "https://epoch.ai/data/benchmark_data.zip",
+     "rating": "verified fact",
+     "kind": "result",
+     "ratingQual": "part our inference",
+     "ratingNote": "Epoch's benchmark data file (ebr_bench.csv, read Dec 18; run started Dec 11) and its model page for GPT-6.3 Astra (EBR-bench 100%). That a saturated topline says little about learning from practice, which Epoch measures as the gain between its 2- and 10-playthrough runs, is our reading."
+    },
+    {
+     "date": "2026-12-14",
+     "text": "RSI-Drift (Liu and Gu): on 165 multi-round tasks where agents keep their own skills and notes, a silent platform change drops proprietary models' accuracy from 91-100% to 41-60%; rewriting their own improvement procedure helps only some, none fully.",
+     "url": "https://arxiv.org/abs/2612.21771",
+     "rating": "expert opinion",
+     "kind": "yardstick",
+     "ratingNote": "The authors' own measurements in an unreviewed preprint (Xianyang Liu and Shangding Gu, arXiv 2612.21771, submitted Dec 14); the abstract says eight proprietary and open-weight models were tested but does not name them here. Not one of our test's marks."
     }
    ],
    "projection": {
@@ -3267,7 +3518,7 @@
    ],
    "watching": [
     {
-     "signal": "A model from the September 2026 or later releases (GPT-6 Astra or GPT-6.2 Astra, Claude Opus 5.5, Fable 5.1 or Fable 5.2, Gemini 4 Argon or Gemini 4 Neon) is scored on CL-Bench",
+     "signal": "A model from the September 2026 or later releases (GPT-6 Astra, GPT-6.2 Astra or GPT-6.3 Astra, Claude Opus 5.5, Fable 5.1 or Fable 5.2, Gemini 4 Argon or Gemini 4 Neon) is scored on CL-Bench",
      "threshold": "Counts toward the test's marks: Partial at 30% normalized gain, Close at 40%, part 1 met at 50% with positive gain in at least 80% of domain runs.",
      "why": "It is the main public measure we found that is built to separate learning across tasks from baseline skill, and its newest models are GPT-5.4 and Claude Opus 4.7.",
      "sourceName": "Snorkel AI",
@@ -3290,8 +3541,8 @@
     },
     {
      "signal": "ARC-AGI-3 Semi-Private score with ARC Prize's Standard harness",
-     "threshold": "A cross-check only: within-session learning on ARC-AGI-3 at 80% with the Standard harness. Claude Fable 5.2 reached 81.2% at xhigh on an earlier checkpoint whose xhigh tuning differs from the released model, and 79.3% at high, which is unchanged in the release; GPT-6.2 Astra is second at 70.3% (Nov 17). With the Provider Adapter harness, which keeps the model's own reasoning between turns, GPT-6.2 Astra scores 100.0%.",
-     "why": "It is the clearest public trend line for learning new rules from experience: the best Standard-harness score rose from 0.51% in March to 62.7% in September and 79.3% in November 2026 (81.2% on a pre-release setting).",
+     "threshold": "A cross-check only: within-session learning on ARC-AGI-3 at 80% with the Standard harness. GPT-6.3 Astra reached 83.0% at max reasoning (Dec 11, listed cost $22.1K); Claude Fable 5.2 reached 81.2% at xhigh on an earlier checkpoint whose xhigh tuning differs from the released model, and 79.3% at high, which is unchanged in the release; GPT-6.2 Astra scored 70.3% (Nov 17). With the Provider Adapter harness, which keeps the model's own reasoning between turns, GPT-6.3 Astra and GPT-6.2 Astra score 100.0%.",
+     "why": "It is the clearest public trend line for learning new rules from experience: the best Standard-harness score rose from 0.51% in March to 62.7% in September, 79.3% in November and 83.0% in December 2026 (81.2% on a pre-release setting).",
      "sourceName": "ARC Prize",
      "url": "https://arcprize.org/leaderboard",
      "sourceDetail": "https://arcprize.org/leaderboard"
@@ -3324,13 +3575,13 @@
    "question": "Can the system handle a kind of problem it has never seen before (new rules, a new game, a new field) about as well as a capable person working it out for the first time, not only the kinds of problems it was trained on?",
    "clause": "\"generalize knowledge across any intellectual domain, without task-specific retraining\" (v2.0); working component: \"skilled-human performance on genuinely novel tasks and domains it wasn't trained for\". Also inherits \"no task-specific human scaffolding\" from the v1.0 remote-work test (general harness only).",
    "status": "partial",
-   "statusBasis": "Partial: 79.3% on ARC-AGI-3 once the games had been public 7.5 months (81.2% on a pre-release setting); first contact was 1.5%.",
-   "basisShort": "79.3% once public for 7.5 months",
+   "statusBasis": "Partial: 83.0% on ARC-AGI-3 (GPT-6.3 Astra, Standard harness) once public 8.5 months, at about 31 times human cost; first contact was 1.5%.",
+   "basisShort": "83.0% once public for 8.5 months",
    "since": "2026-10-05",
-   "lastReviewed": "2026-12-11",
-   "glance": "At first contact with a new kind of game the best score was 1.5%, against 80%; 79.3% came only after 7.5 months.",
-   "statusNote": "Within three months of ARC-AGI-3's launch the best public score was 1.5%, against our 80%. After 7.5 months Claude Fable 5.2 reached 79.3% with the Standard harness (81.2% on a pre-release xhigh setting) at about 31 to 36 times the paid human cost per game, and has no held-out transfer result yet.",
-   "statusDetail": "Partial by our rule: public models now solve new games once the format is known (Claude Fable 5.2 79.3% on ARC-AGI-3's hidden set with the Standard harness at high reasoning, and 81.2% at xhigh on a pre-release checkpoint, at about 31 to 36 times the paid human cost per game; GPT-6.2 Astra 100.0% with the Provider Adapter, Nov 17; our calculation), but both parts of our test fail: the best score within three months of ARC-AGI-3's launch was 1.5%, and the transfer check is unmet: Fable 5.2 has no WitnessBench result yet; GPT-6 Astra did not carry its ARC-AGI-3 lead to WitnessBench's held-out games (v1.0, Sept 26), and GPT-6.2 Astra, the Provider Adapter leader, is second on v2.0 (32.4 against 46.5 for Claude Opus 5.5). Transfer to new professional fields is unmeasured.",
+   "lastReviewed": "2026-12-18",
+   "glance": "At first contact with a new kind of game the best score was 1.5%, against 80%; 83.0% came only after 8.5 months.",
+   "statusNote": "Within three months of ARC-AGI-3's launch the best public score was 1.5%, against our 80%. After 8.5 months GPT-6.3 Astra (released Dec 11) reached 83.0% with the Standard harness, and Claude Fable 5.2 81.2% on a pre-release setting, at about 31 times the paid human cost per game; neither has a held-out transfer result.",
+   "statusDetail": "Partial by our rule: public models now solve new games once the format is known (GPT-6.3 Astra, released Dec 11, 83.0% on ARC-AGI-3's hidden set with the Standard harness at max reasoning, at about 31 times the paid human cost per game; Claude Fable 5.2 79.3% at high and 81.2% at xhigh on a pre-release checkpoint, at about 31 to 36 times; GPT-6.2 Astra 100.0% with the Provider Adapter, Nov 17, and GPT-6.3 Astra 100.0% at max, Dec 11; our calculation), but both parts of our test fail: the best score within three months of ARC-AGI-3's launch was 1.5%, and the transfer check is unmet: neither GPT-6.3 Astra nor Fable 5.2 has a WitnessBench result yet; GPT-6 Astra did not carry its ARC-AGI-3 lead to WitnessBench's held-out games (v1.0, Sept 26), and GPT-6.2 Astra, the Provider Adapter leader, is second on v2.0 (32.4 against 46.5 for Claude Opus 5.5). Epoch's Dec 17 test on a new Slay the Spire 2 mode has GPT-6.3 Astra winning 15 of 90 runs against 23 of 66 for a top human. Transfer to new professional fields is unmeasured.",
    "bar": "80% on a new ARC generation within 3 months of its launch, at no more than 10 times human cost, with the lead holding on a held-out suite.",
    "test": {
     "measure": "Two parts, both under a general harness (no game- or task-specific code, prompts or tools). (1) Fresh-benchmark test: the score on ARC Prize's newest benchmark generation (ARC-AGI-3 today, ARC-AGI-4 next) on its hidden Semi-Private set with ARC's Standard harness, counting only models released before or within 3 months of the benchmark's public release. We show ARC's Provider Adapter results alongside: that harness adds the provider's own general context settings, not task-specific help, so whether it counts is the owner's call. (2) Transfer check: the same model's lead must hold, within error, on at least one independent held-out suite of the same kind that labs could not have trained on (today, WitnessBench's private test games), so a score cannot come from training on the genre alone.",
@@ -3347,7 +3598,7 @@
     {
      "name": "The lead holds on an independent held-out suite",
      "state": "no",
-     "value": "GPT-6.2 Astra Pro, ARC-AGI-3's Provider Adapter leader, second on WitnessBench v2.0 (32.4 vs 46.5); no result yet for Claude Fable 5.2, the Standard-harness leader"
+     "value": "GPT-6.2 Astra Pro, ARC-AGI-3's Provider Adapter co-leader, second on WitnessBench v2.0 (32.4 vs 46.5); no result yet for GPT-6.3 Astra, the Standard-harness leader, or Claude Fable 5.2"
     }
    ],
    "headline": {
@@ -3364,8 +3615,8 @@
     "max": 100,
     "markers": [
      {
-      "value": 79.3,
-      "label": "79.3% after 7.5 months public (Claude Fable 5.2, Standard harness)",
+      "value": 83.0,
+      "label": "83.0% after 8.5 months public (GPT-6.3 Astra, Standard harness)",
       "counts": "partial",
       "partialAt": 50
      }
@@ -3374,7 +3625,7 @@
     "asOf": "2026-06-25",
     "url": "https://arcprize.org/leaderboard",
     "rating": "verified fact",
-    "ratingNote": "ARC's leaderboard data (Claude Opus 4.8, high, 1.52% on ARC-AGI-3 Semi-Private). The launch post gives 0.51% at launch. The marker is Claude Fable 5.2 at high reasoning, a setting ARC says is unchanged at release; its 81.2% at xhigh came from a pre-release checkpoint whose xhigh tuning differs from the released model (https://arcprize.org/results/anthropic-claude-fable-5-2, Nov 9)."
+    "ratingNote": "ARC's leaderboard data (Claude Opus 4.8, high, 1.52% on ARC-AGI-3 Semi-Private). The launch post gives 0.51% at launch. The marker is GPT-6.3 Astra at max reasoning, 83.0% with the Standard harness, released Dec 11, about 8.5 months after launch (https://arcprize.org/results/openai-gpt-6-3-astra; ARC's page does not state which checkpoint was run, so that it is the released model is our inference); Claude Fable 5.2 scored 79.3% at high, a setting ARC says is unchanged at release, and 81.2% at xhigh on a pre-release checkpoint whose xhigh tuning differs from the released model (https://arcprize.org/results/anthropic-claude-fable-5-2, Nov 9)."
    },
    "also": {
     "text": "Transfer check fails: on WitnessBench v2.0's 26 private, unseen games GPT-6.2 Astra Pro scores 32.4, second to Claude Opus 5.5 at 46.5, which has no ARC-AGI-3 result; GPT-6.2 Astra leads ARC-AGI-3 with the Provider Adapter harness.",
@@ -3387,23 +3638,23 @@
    "current": [
     {
      "metric": "ARC-AGI-3 Semi-Private, ARC's Standard harness (provider-neutral; 100% = every level of every game in no more actions than the median person who completed it)",
-     "value": "79.3% at high reasoning, a setting ARC says is unchanged at release ($25,174 for the run, about $458 per game, about 36 times ARC's paid human cost), and 81.2% at xhigh on a pre-release checkpoint whose xhigh tuning differs from the released model ($21,949, about $399 per game, about 31 times); at max, 65.7%, with 28 of 55 games stopped by the 12-hour limit (our calculations for per-game cost). Next: GPT-6.2 Astra 70.3% at max ($29,506, about $536 per game or 42 times; 58.0% at high), Gemini 4 Carbon 65.1% at low reasoning ($7,244, about $132 per game or 10 times; ARC left out its highest-reasoning Standard run, which completed only 30 of 55 games), GPT-6 Astra 62.7% ($26,098), GPT-6.2 Sol 54.9% ($6,598), GPT-6.1 Sol 52.7%, Gemini 4 Argon 49.8%.",
-     "system": "Claude Fable 5.2 (Anthropic, released Nov 9, 2026)",
-     "asOf": "2026-11-09 (ARC Prize's Fable 5.2 results; leaderboard data generated Dec 4, read Dec 4)",
-     "url": "https://arcprize.org/results/anthropic-claude-fable-5-2",
+     "value": "83.0% at max reasoning for GPT-6.3 Astra ($22,138 for the run, about $403 per game, about 31 times ARC's paid human cost; 73.4% at xhigh and 70.7% at high). Next: Claude Fable 5.2, 81.2% at xhigh on a pre-release checkpoint whose xhigh tuning differs from the released model ($21,949, about $399 per game, about 31 times), and 79.3% at high, a setting unchanged at release ($25,174, about $458 per game, about 36 times); at max, 65.7%, with 28 of 55 games stopped by the 12-hour limit. GPT-6.2 Astra 70.3% at max ($29,506, about $536 per game or 42 times; 58.0% at high), Gemini 4 Carbon 65.1% at low reasoning ($7,244, about $132 per game or 10 times; ARC left out its highest-reasoning Standard run, which completed only 30 of 55 games), GPT-6 Astra 62.7% ($26,098), GPT-6.2 Sol 54.9% ($6,598), GPT-6.1 Sol 52.7%, Gemini 4 Argon 49.8% (our calculations for per-game cost).",
+     "system": "GPT-6.3 Astra (OpenAI, released Dec 11, 2026; max reasoning)",
+     "asOf": "2026-12-11 (ARC Prize's GPT-6.3 Astra results; leaderboard data generated Dec 17, read Dec 18)",
+     "url": "https://arcprize.org/results/openai-gpt-6-3-astra",
      "rating": "verified fact",
      "ratingQual": "part our inference",
-     "ratingNote": "Scores, run costs and caveats are ARC Prize's (this link; https://arcprize.org/results/google-gemini-4-carbon; data at https://arcprize.org/media/data/leaderboard/v3.json, generated Dec 4, read Dec 4). ARC: 'The released Fable 5.2 uses different tuning at medium and xhigh reasoning effort than the earlier checkpoint evaluated here' and 'Low, high, and max are unchanged.' Per-game costs and the multiples (run cost over 55 games, against about $12.78 per game for ARC's paid testers) are our calculation. GPT-6.2 Astra and GPT-6.2 Sol results are from https://arcprize.org/results/openai-gpt-6-2-astra and https://arcprize.org/results/openai-gpt-6-2-sol (Nov 17) and ARC's data generated Dec 4. ARC's Dec 4 data raises the GPT-6.2 Astra and GPT-6.2 Sol run costs above its Nov 19 data ($24,169 and $5,466 then) with the scores unchanged; the results pages give no reason (our reading)."
+     "ratingNote": "Scores and run costs are ARC Prize's (https://arcprize.org/results/openai-gpt-6-3-astra: 'On v3, it reaches 83.0% with the Standard harness at max reasoning and 100.0% with the Provider Adapter harness at max reasoning'; data at https://arcprize.org/media/data/leaderboard/v3.json, generated Dec 17, read Dec 18). ARC's GPT-6.3 Astra page does not state which checkpoint was run; unlike its Claude Fable 5.2 page it carries no pre-release caveat, and that the run used the model released Dec 11 (the date ARC lists) is our inference. Per-game costs and the multiples (run cost over 55 semi-private games, the count ARC gives on its Fable 5.2 page, against about $12.78 per game for ARC's paid testers) are our calculation. Of Fable 5.2 ARC says 'The released Fable 5.2 uses different tuning at medium and xhigh reasoning effort than the earlier checkpoint evaluated here' and 'Low, high, and max are unchanged.' Other rows are from ARC's results pages (https://arcprize.org/results/anthropic-claude-fable-5-2, https://arcprize.org/results/google-gemini-4-carbon, https://arcprize.org/results/openai-gpt-6-2-astra, https://arcprize.org/results/openai-gpt-6-2-sol) and the same data file."
     },
     {
      "metric": "ARC-AGI-3 Semi-Private, Provider Adapter harness (keeps the model's hidden reasoning between turns and compacts long runs, using the provider's own API settings)",
-     "value": "100.0% at xhigh for $13,358 (about $243 per game, about 19 times ARC's paid human cost); 99.8% at high ($14,019) and at max ($12,978). Next: GPT-6 Astra 99.9% at high for $18,817 (Chollet puts it at roughly $360 per game; at max it used fewer actions than the human baseline on 96% of the levels it completed); Gemini 4 Carbon 99.1% at medium for $4,560, about $83 per game or 6.5 times; Gemini 4 Neon 98.3% at xhigh for $7,189, about $131 per game or 10 times (no Standard-harness result: ARC says that testing 'remains incomplete after repeated blank API responses'); GPT-6.2 Sol 98.2% at max for $4,565, about $83 per game or 6.5 times; Claude Fable 5.2 97.7% at high for $18,625; Gemini 4 Argon 97.5% at low for $4,770; GPT-6.1 Sol 96.4% for $4,360; Claude Sonnet 5.5 72.4% for $8,170 (our calculations from ARC's data). ARC Prize, of GPT-6 Astra's 99.9%: 'we are not claiming that it is AGI.'",
-     "system": "GPT-6.2 Astra (OpenAI, released Nov 17, 2026; xhigh reasoning)",
-     "asOf": "2026-11-17 (ARC Prize's GPT-6.2 Astra results; leaderboard data generated Dec 9, read Dec 11)",
-     "url": "https://arcprize.org/results/openai-gpt-6-2-astra",
+     "value": "100.0% at max, xhigh and high for GPT-6.3 Astra ($12,994, $12,863 and $13,461; about $236 per game, about 18 times ARC's paid human cost, at max; 98.8% at medium for $16,232 and 85.2% at low for $25,992) and 100.0% at xhigh for GPT-6.2 Astra ($13,358, about $243 per game, about 19 times; 99.8% at high for $14,019 and at max for $12,978). Next: GPT-6 Astra 99.9% at high for $18,817 (Chollet puts it at roughly $360 per game; at max it used fewer actions than the human baseline on 96% of the levels it completed); Gemini 4 Carbon 99.1% at medium for $4,560, about $83 per game or 6.5 times; Gemini 4 Neon 98.3% at xhigh for $7,189, about $131 per game or 10 times (no Standard-harness result: ARC says that testing 'remains incomplete after repeated blank API responses'); GPT-6.2 Sol 98.2% at max for $4,565, about $83 per game or 6.5 times; Claude Fable 5.2 97.7% at high for $18,625; Gemini 4 Argon 97.5% at low for $4,770; GPT-6.1 Sol 96.4% for $4,360; Claude Sonnet 5.5 72.4% for $8,170 (our calculations from ARC's data). ARC Prize, of GPT-6 Astra's 99.9%: 'we are not claiming that it is AGI.'",
+     "system": "GPT-6.3 Astra (OpenAI, released Dec 11, 2026) and GPT-6.2 Astra (OpenAI, released Nov 17, 2026)",
+     "asOf": "2026-12-11 (ARC Prize's GPT-6.3 Astra results; leaderboard data generated Dec 17, read Dec 18)",
+     "url": "https://arcprize.org/results/openai-gpt-6-3-astra",
      "rating": "verified fact",
      "ratingQual": "part our inference",
-     "ratingNote": "Scores and run costs are ARC Prize's (this link; data at https://arcprize.org/media/data/leaderboard/v3.json, generated Dec 4, read Dec 4). ARC's Nov 19 data and its Nov 20 results page gave $4,112 for the xhigh run, $3,878 at high and $1,494 for GPT-6.2 Sol at max; its Dec 4 data and results page give the figures above, with the scores unchanged and no reason given (our reading). GPT-6 Astra's figures and ARC Prize's AGI remark are from https://arcprize.org/blog/astra; the others are from ARC's data and its results pages for Gemini 4 Carbon, Gemini 4 Argon, Claude Fable 5.2 and GPT-6.2 Sol (https://arcprize.org/results/openai-gpt-6-2-sol). ARC's GPT-6.2 Astra page says the harness 'preserves opaque reasoning state between requests and uses compaction for longer conversations'. Per-game cost is the run cost over 55 games, against about $12.78 per game for ARC's paid testers, and that no earlier entry reached 100% is from ARC's data (our calculation and reading). Gemini 4 Neon's ARC-AGI-3 Provider Adapter score (98.3% at xhigh, cost $7,189) first appears in ARC's data generated Dec 9 (absent from Dec 4's) and on https://arcprize.org/results/google-gemini-4-neon; per-game cost and multiple are our calculation."
+     "ratingNote": "Scores and run costs are ARC Prize's (https://arcprize.org/results/openai-gpt-6-2-astra; data at https://arcprize.org/media/data/leaderboard/v3.json, generated Dec 4, read Dec 4). ARC's Nov 19 data and its Nov 20 results page gave $4,112 for the xhigh run, $3,878 at high and $1,494 for GPT-6.2 Sol at max; its Dec 4 data and results page give the figures above, with the scores unchanged and no reason given (our reading). GPT-6 Astra's figures and ARC Prize's AGI remark are from https://arcprize.org/blog/astra; the others are from ARC's data and its results pages for Gemini 4 Carbon, Gemini 4 Argon, Claude Fable 5.2 and GPT-6.2 Sol (https://arcprize.org/results/openai-gpt-6-2-sol). ARC's GPT-6.2 Astra page says the harness 'preserves opaque reasoning state between requests and uses compaction for longer conversations'. Per-game cost is the run cost over 55 games, against about $12.78 per game for ARC's paid testers, and that no earlier entry reached 100% is from ARC's data (our calculation and reading). Gemini 4 Neon's ARC-AGI-3 Provider Adapter score (98.3% at xhigh, cost $7,189) first appears in ARC's data generated Dec 9 (absent from Dec 4's) and on https://arcprize.org/results/google-gemini-4-neon; per-game cost and multiple are our calculation. GPT-6.3 Astra's Provider Adapter scores and costs are from https://arcprize.org/results/openai-gpt-6-3-astra and v3.json (generated Dec 17, read Dec 18); the per-game cost (run cost over 55 games) and multiple are our calculation."
     },
     {
      "metric": "Held-out transfer: WitnessBench private test (17 unseen ARC-AGI-3-style rule-discovery games, one shared harness for 18 models; score = human-relative action efficiency over the first 5 of 20 levels, ARC-AGI-3's scoring)",
@@ -3622,6 +3873,23 @@
      "url": "https://arxiv.org/abs/2612.12838",
      "rating": "expert opinion",
      "ratingNote": "Xinyu Ye and 145 co-authors, 'RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research' (arXiv 2612.12838, submitted Dec 8, 2026), not peer reviewed; the abstract says the drop is smallest for the Claude models. A held-out-input check on open-ended tasks, not the part's own test (our reading)."
+    },
+    {
+     "date": "2026-12-11",
+     "text": "ARC Prize reports GPT-6.3 Astra, released Dec 11, at 83.0% on ARC-AGI-3 with the Standard harness at max reasoning for $22.1K, about 31 times ARC's paid human cost per game (our calculation); 100.0% with the Provider Adapter.",
+     "url": "https://arcprize.org/results/openai-gpt-6-3-astra",
+     "rating": "verified fact",
+     "kind": "result",
+     "ratingNote": "ARC Prize's results page and leaderboard data (v3.json, generated Dec 17; read Dec 18). Per-game cost (run cost over 55 games, against about $12.78 per game for ARC's paid testers) is our calculation. ARC's page does not state which checkpoint was run, and unlike its Claude Fable 5.2 page it carries no pre-release caveat; that the run used the released model is our inference.",
+     "ratingQual": "part our inference"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Epoch's Slay the Spire 2 Dread Mode (new beta): GPT-6.3 Astra wins 15 of 90 runs, Gemini 4 Neon 6 and Claude Fable 5.2 none, against 23 of 66 for a top human and 6.1% for the average human playthrough.",
+     "url": "https://epoch.ai/data-insights/slay-the-spire-2-dread-mode",
+     "rating": "verified fact",
+     "kind": "yardstick",
+     "ratingNote": "Epoch's data insight (Dec 17; read Dec 18): visual computer-use harness with wiki access, 15 fixed seeds on each of 6 characters, game version 0.113.0. Epoch says 'evaluations may still be influenced by models\u2019 exposure to Slay the Spire 1, a very similar game', that its human seeds differ from the models', and that the top human's 35% may not be the highest human rate. Epoch's SpireClimb data (benchmark_data.zip, read Dec 18) list GPT-6.3 Astra at 66.2% overall (standard error 4.1), 64.0% on Slay the Spire 2 Ascension 10 and 68.3% on Slay the Spire 1 Ascension 20 Heart Kill, against 51.2% for Gemini 4 Neon, with the page's roughly 85% and 95% for top humans; Epoch notes both games risk being training targets, and Epoch's SpireClimb page says it moved to an offline wiki on Dec 9 without rerunning older models, and notes a Dec 16 prompt fix for Claude Fable 5.2 in Slay the Spire 1."
     }
    ],
    "projection": {
@@ -3687,17 +3955,17 @@
     },
     {
      "name": "OpenAI",
-     "what": "Holds the top ARC-AGI-2 score (GPT-6.2 Astra, 95.8%) and the top ARC-AGI-3 Provider Adapter score (GPT-6.2 Astra, 100.0% at xhigh, Nov 17); with the Standard harness GPT-6.2 Astra (70.3%) is second on ARC-AGI-3, behind Claude Fable 5.2. On July 29 its blog said two API settings, keeping reasoning between turns and compaction, tripled GPT-5.6's ARC-AGI-3 scores; ARC Prize now reports such runs as a separate Provider Adapter harness. Its o3-preview scored 75.7% on ARC-AGI-1 in December 2024.",
+     "what": "Holds the top ARC-AGI-3 score with the Standard harness (GPT-6.3 Astra, 83.0% at max reasoning, released Dec 11) and the top ARC-AGI-2 score (GPT-6.2 Astra, 95.8%); with the Provider Adapter GPT-6.3 Astra scores 100.0% at max, xhigh and high, as GPT-6.2 Astra did at xhigh on Nov 17. On Epoch's Dec 17 Slay the Spire 2 Dread Mode test GPT-6.3 Astra wins 15 of 90 runs. On July 29 its blog said two API settings, keeping reasoning between turns and compaction, tripled GPT-5.6's ARC-AGI-3 scores; ARC Prize now reports such runs as a separate Provider Adapter harness. Its o3-preview scored 75.7% on ARC-AGI-1 in December 2024.",
      "url": "https://arcprize.org/blog/astra",
      "rating": "verified fact",
-     "ratingNote": "Current standings are from ARC Prize's data (https://arcprize.org/media/data/leaderboard/v2.json, generated Nov 20, and v3.json, generated Nov 19, read Nov 20) and https://arcprize.org/results/openai-gpt-6-2-astra."
+     "ratingNote": "Current standings are from ARC Prize's data (https://arcprize.org/media/data/leaderboard/v3.json and v2.json, generated Dec 17, read Dec 18) and https://arcprize.org/results/openai-gpt-6-3-astra; the Dread Mode result is Epoch's (https://epoch.ai/data-insights/slay-the-spire-2-dread-mode)."
     },
     {
      "name": "Anthropic",
-     "what": "Claude Fable 5.2 leads ARC-AGI-3 with the Standard harness: 81.2% at xhigh on a pre-release checkpoint whose xhigh tuning differs from the released model, 79.3% at high (unchanged at release), and 97.7% with the Provider Adapter (Nov 9); it has no WitnessBench result yet. Claude Opus 5 set the first ARC-AGI-3 score above 10% (30.2%, July 24). Opus 5.5 has no ARC-AGI-3 result but leads WitnessBench v2.0 (46.5, against 25.6 for GPT-6 Astra Pro) and scores 93.3% on ARC-AGI-2 at $0.41 per task.",
+     "what": "Claude Fable 5.2 is second on ARC-AGI-3 with the Standard harness, behind GPT-6.3 Astra: 81.2% at xhigh on a pre-release checkpoint whose xhigh tuning differs from the released model, 79.3% at high (unchanged at release), and 97.7% with the Provider Adapter (Nov 9); it has no WitnessBench result yet and won none of 90 runs in Epoch's Slay the Spire 2 Dread Mode test (Dec 17). Claude Opus 5 set the first ARC-AGI-3 score above 10% (30.2%, July 24). Opus 5.5 has no ARC-AGI-3 result but leads WitnessBench v2.0 (46.5, against 25.6 for GPT-6 Astra Pro) and scores 93.3% on ARC-AGI-2 at $0.41 per task.",
      "url": "https://arcprize.org/results/anthropic-claude-fable-5-2",
      "rating": "verified fact",
-     "ratingNote": "ARC-AGI results are ARC Prize's (this link and https://arcprize.org/leaderboard); the WitnessBench scores, and the absence of a Fable 5.2 entry, are from https://witnessbench.ai (read Nov 13)."
+     "ratingNote": "ARC-AGI results are ARC Prize's (this link and https://arcprize.org/leaderboard); the WitnessBench scores, and the absence of a Fable 5.2 entry, are from https://witnessbench.ai (read Nov 13). Its Standard-harness rank is from https://arcprize.org/leaderboard and v3.json (generated Dec 17, read Dec 18); the Dread Mode result is Epoch's (https://epoch.ai/data-insights/slay-the-spire-2-dread-mode); WitnessBench's leaderboard (https://witnessbench.ai, read Dec 18) still has no Fable 5.2 entry."
     },
     {
      "name": "Ndea",
@@ -3737,7 +4005,7 @@
     },
     {
      "signal": "ARC-AGI-3 Standard-harness score",
-     "threshold": "We'd note it if a public model reaches 80% on the Semi-Private set with the Standard harness. On Nov 9 Claude Fable 5.2 scored 81.2% at xhigh on a pre-release checkpoint whose xhigh tuning differs from the release, and 79.3% at high, a setting unchanged at release. It would not make the component met, since ARC-AGI-3 has been public for more than three months; a verified 80% from the released model would settle the harness question for this generation.",
+     "threshold": "We'd note it if a public model reaches 80% on the Semi-Private set with the Standard harness. On Dec 11 ARC Prize listed GPT-6.3 Astra, released that day, at 83.0% at max reasoning for $22,138, about 31 times ARC's paid human cost per game (our calculation); ARC's page does not state which checkpoint was run, so that this is the released model is our inference. Claude Fable 5.2 had scored 81.2% at xhigh on a pre-release checkpoint whose xhigh tuning differs from the release, and 79.3% at high, a setting unchanged at release. The test's own conditions on timing and cost are not met (ARC-AGI-3 has been public for more than three months, and the cost per game is about 31 times the human cost).",
      "why": "ARC Prize says 'a future AGI should be able to solve ARC-AGI-3' under these provider-neutral conditions.",
      "sourceName": "ARC Prize",
      "url": "https://arcprize.org/leaderboard",
@@ -3745,7 +4013,7 @@
     },
     {
      "signal": "Independent held-out transfer tests (WitnessBench updates, new held-out suites, ARC Prize's tracking of the gap between public and Semi-Private scores)",
-     "threshold": "We'd count a model's ARC gain as generalization if a held-out suite shows a gain of similar size, outside error bars, rather than a tie with earlier models. On WitnessBench v1.0 Astra's two-to-one ARC-AGI-3 lead over Opus 5 did not show on the first five levels; on v2.0 GPT-6.2 Astra Pro is second (32.4) to Claude Opus 5.5 (46.5), which has no ARC-AGI-3 score. Claude Fable 5.2, ARC-AGI-3's Standard-harness leader since Nov 9, Gemini 4 Carbon and Neon and GPT-6.2 Sol have no WitnessBench result yet (read Dec 11).",
+     "threshold": "We'd count a model's ARC gain as generalization if a held-out suite shows a gain of similar size, outside error bars, rather than a tie with earlier models. On WitnessBench v1.0 Astra's two-to-one ARC-AGI-3 lead over Opus 5 did not show on the first five levels; on v2.0 GPT-6.2 Astra Pro is second (32.4) to Claude Opus 5.5 (46.5), which has no ARC-AGI-3 score. GPT-6.3 Astra, ARC-AGI-3's Standard-harness leader since Dec 11, Claude Fable 5.2, Gemini 4 Carbon and Neon and GPT-6.2 Sol have no WitnessBench result yet (the leaderboard lists 21 models; its last changelog entry is Nov 2026; read Dec 18).",
      "why": "Separates real generalization from training on the genre.",
      "sourceName": "WitnessBench",
      "url": "https://witnessbench.ai",
@@ -3766,6 +4034,14 @@
      "sourceName": "OpenAI",
      "url": "https://deploymentsafety.openai.com/",
      "sourceDetail": "https://deploymentsafety.openai.com/, Anthropic and Google DeepMind model cards, https://arcprize.org/blog, https://arcprize.org/policy"
+    },
+    {
+     "signal": "Epoch's Slay the Spire 2 Dread Mode, a new beta mode played on a frozen game version",
+     "threshold": "A cross-check, not one of the test's marks: we'd note when a model's win rate reaches the top human's (now 16.7% for GPT-6.3 Astra, 6.7% for Gemini 4 Neon and 0% for Claude Fable 5.2, against 34.9% for a top human, Dec 17), or when Epoch re-runs it on a mode no model could have seen. Epoch says exposure to Slay the Spire 1, a very similar game, may help the models.",
+     "why": "It is a closer test of first contact with a changed game than a long-standing benchmark, with a human baseline from players who also met the mode recently.",
+     "sourceName": "Epoch AI",
+     "url": "https://epoch.ai/data-insights/slay-the-spire-2-dread-mode",
+     "sourceDetail": "https://epoch.ai/data-insights/slay-the-spire-2-dread-mode and https://epoch.ai/benchmarks/spireclimb"
     }
    ],
    "hiddenAngle": "A hidden system that generalized at skilled-human level would be hard to see in public benchmarks. ARC Prize tests models at its own discretion, mostly public ones, and publishes an unreleased model's result no later than 30 days after public release, so a model that is never released need never appear (testing policy). There is precedent: ARC Prize scored OpenAI's unreleased o3-preview in December 2024. OpenAI says an unreleased internal model is 'significantly more capable than GPT-6 Astra' (Sept 8), and no ARC or other outside evaluation of it is listed. In March Chollet called ARC-AGI-3 an 'early warning signal': 'any sudden score jump will mean something important has changed about AI capabilities'. Observable traces: (A) a lab or ARC Prize disclosing a first-contact score on ARC-AGI-4 or a held-out suite well above the best public model, or a public model arriving with a near-human launch-day score, which would imply an internal predecessor had it earlier; (B) launch-to-saturation time shrinking from about 5 months toward weeks alongside lab claims of automated research, since fast adaptation to new tasks is what recursive self-improvement needs; (C) agents adapting covertly inside unfamiliar real systems beyond the sub-AGI incidents we track (so far all trace to sub-AGI agents or human operators); (D) only indirectly linked. Because labs can train toward any published genre, a strong public ARC score alone is not evidence of hidden AGI and a low one is not evidence against it; first-contact and held-out results are the signals we trust most."
@@ -3802,11 +4078,11 @@
    "definition": "A system that can acquire any skill a human can, as efficiently as a human can.",
    "physical": "Excluded",
    "vsOurs": "Tests our 'learn and generalize' clause only.",
-   "best": "ARC-AGI-3: 81.2% Standard harness (Claude Fable 5.2 at xhigh on a pre-release checkpoint; 79.3% at high), 100.0% Provider Adapter (GPT-6.2 Astra at xhigh, Nov 17). ARC-AGI-2's Grand Prize was won on Dec 4 by an open-source entry (91.25% on the private set). ARC Prize: 'No single version of ARC is a definitive test of AGI.'",
+   "best": "ARC-AGI-3: 83.0% Standard harness (GPT-6.3 Astra at max, released Dec 11; Claude Fable 5.2 81.2% at xhigh on a pre-release checkpoint, 79.3% at high), 100.0% Provider Adapter (GPT-6.2 Astra, Nov 17; GPT-6.3 Astra, Dec 11). ARC-AGI-2's Grand Prize was won on Dec 4 by an open-source entry (91.25% on the private set). ARC Prize: 'No single version of ARC is a definitive test of AGI.'",
    "url": "https://arcprize.org/blog/astra",
    "rating": "verified fact",
    "bestUrl": "https://arcprize.org/leaderboard",
-   "ratingNote": "Scores are ARC Prize's (https://arcprize.org/results/anthropic-claude-fable-5-2, https://arcprize.org/results/openai-gpt-6-2-astra, https://arcprize.org/blog/astra; data generated Dec 4, read Dec 4). ARC says the released Fable 5.2 uses different tuning at xhigh than the checkpoint it evaluated. The Grand Prize and the quote are from ARC Prize's results post (Mike Knoop, Dec 4, https://arcprize.org/blog/arc-prize-2026-results-analysis)."
+   "ratingNote": "Scores are ARC Prize's (https://arcprize.org/results/openai-gpt-6-3-astra, https://arcprize.org/results/anthropic-claude-fable-5-2, https://arcprize.org/results/openai-gpt-6-2-astra; leaderboard data generated Dec 17, read Dec 18). ARC says the released Fable 5.2 uses different tuning at xhigh than the checkpoint it evaluated; its GPT-6.3 Astra page carries no such caveat. The Grand Prize and the quote are from ARC Prize's results post (Mike Knoop, Dec 4, https://arcprize.org/blog/arc-prize-2026-results-analysis). That the GPT-6.3 Astra run used the released model is our inference (ARC's page does not state the checkpoint)."
   },
   {
    "name": "OpenAI charter",
@@ -3827,9 +4103,10 @@
    "definition": "One system passes an adversarial Turing test, assembles a model car with robotics, and scores 90% on MMLU and APPS.",
    "physical": "Required (robotics)",
    "vsOurs": "Stricter: needs robotics. A late bound for us.",
-   "best": "Community median 9 Jun 2030 (read Nov 13).",
+   "best": "Community median 26 Jun 2030, middle half 15 Feb 2028 to Aug 2035, about 1.9k forecasters (read Dec 18).",
    "url": "https://www.metaculus.com/questions/5121/",
-   "rating": "forecast aggregate"
+   "rating": "forecast aggregate",
+   "ratingNote": "Read on the question page, Dec 18 about 13:26 PT, logged out; the page headline is the community prediction."
   },
   {
    "name": "Metaculus 'weakly general AI' (Q3479)",
@@ -3837,15 +4114,16 @@
    "definition": "Turing-test, Winogrande, SAT-math and Montezuma's Revenge criteria, publicly described.",
    "physical": "Excluded",
    "vsOurs": "Much looser: a few fixed tests, no work or learning-on-the-job requirement.",
-   "best": "Community median 17 Aug 2027 (read Nov 13).",
+   "best": "Community median 21 Aug 2027, middle half 14 Sep 2026 to 9 Nov 2029, about 1.8k forecasters (read Dec 18).",
    "url": "https://www.metaculus.com/questions/3479/date-weakly-general-ai-is-publicly-known/",
-   "rating": "forecast aggregate"
+   "rating": "forecast aggregate",
+   "ratingNote": "Read on the question page, Dec 18 about 13:27 PT, logged out; the page headline is the community prediction."
   }
  ],
  "frameworksSource": {
-  "lastReviewed": "2026-11-20",
-  "statusNote": "On ARC Prize's test, Claude Fable 5.2 scores 81.2% on ARC-AGI-3 with the Standard harness we count, at xhigh on a pre-release checkpoint (79.3% at high, a setting unchanged at release), and GPT-6.2 Astra 100.0% with the Provider Adapter harness (Nov 17). ARC Prize treats ARC-AGI-3 as a test a future AGI should pass, not as proof of AGI, and said of GPT-6 Astra's 99.9% that it is not claiming AGI. No 2026 model has been scored against the Hendrycks or DeepMind bars, and we know of none that meets the OpenAI charter's (our inference). The two Metaculus rows are forecasts.",
-  "packetNote": "None of the four bars is cleared under the scoring we count; we keep 'partial' because current scores are past half-way. ARC-AGI-3: Claude Fable 5.2 scores 81.2% with the Standard harness at xhigh on a pre-release checkpoint (79.3% at high), where 100% means beating every game as efficiently as humans (GPT-6.2 Astra's 100.0% with the Provider Adapter harness, Nov 17, would clear this bar; ARC Prize said of GPT-6 Astra's 99.9% that it is not claiming AGI). RLI: 41.25% for Claude Fable 5.2, against 50%, now within 10 points (our reading of the charter bar). Hendrycks: the only published scores are GPT-4's 27% and GPT-5's 57% (2025), with long-term memory storage at 0%. DeepMind: no cognitive profile has been published. We found no Hendrycks score or DeepMind profile for any 2026 model."
+  "lastReviewed": "2026-12-18",
+  "statusNote": "On ARC Prize's test, GPT-6.3 Astra (released Dec 11) scores 83.0% on ARC-AGI-3 with the Standard harness we count, at max reasoning, and Claude Fable 5.2 81.2% at xhigh on a pre-release checkpoint (79.3% at high, a setting unchanged at release); the Provider Adapter harness gives 100.0% (GPT-6.2 Astra, Nov 17; GPT-6.3 Astra, Dec 11). ARC Prize treats ARC-AGI-3 as a test a future AGI should pass, not as proof of AGI, and said of GPT-6 Astra's 99.9% that it is not claiming AGI. No 2026 model has been scored against the Hendrycks or DeepMind bars (re-checked Dec 18), and we know of none that meets the OpenAI charter's (our inference). The two Metaculus rows are forecasts.",
+  "packetNote": "None of the four bars is cleared under the scoring we count; we keep 'partial' because current scores are past half-way. ARC-AGI-3: GPT-6.3 Astra scores 83.0% with the Standard harness (Dec 11; Claude Fable 5.2 81.2% at xhigh on a pre-release checkpoint, 79.3% at high), where 100% means beating every game as efficiently as humans (the 100.0% scores with the Provider Adapter harness, GPT-6.2 Astra's on Nov 17 and GPT-6.3 Astra's on Dec 11, would clear this bar; ARC Prize said of GPT-6 Astra's 99.9% that it is not claiming AGI). RLI: 41.25% for Claude Fable 5.2, against 50%, now within 10 points (our reading of the charter bar). Hendrycks: the only published scores are GPT-4's 27% and GPT-5's 57% (2025), with long-term memory storage at 0%. DeepMind: no cognitive profile has been published. We found no Hendrycks score or DeepMind profile for any 2026 model."
  },
  "statusRule": "Each part's test publishes its Partial, Close and Met marks (test.threshold). A part's status is the highest mark the best public evidence reaches. A part passed on the overall figure only does not count as passed. Unreleased-model results never set a status.",
  "hypotheses": {

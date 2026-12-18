@@ -569,7 +569,7 @@
    "page": "agi.html",
    "item": "METR's TH2 (verifiable) 80% time horizon for Claude Opus 5.5 (Long projects, latest measurements)",
    "was": "Claude Opus 5.5 about 3.1 h",
-   "now": "METR's Nov 20 update gives 182.5 minutes, about 3.0 h (95% CI about 0.7\u201323 h), for Claude Opus 5.5 on TH2 (verifiable) (METR; verified fact); we had rounded it up. Our 80% time horizon, about 3.1 h measured (METR, Claude Mythos Preview, early snapshot), is unchanged (our inference).",
+   "now": "METR's Nov 20 update gives 182.5 minutes, about 3.0 h (95% CI about 0.7–23 h), for Claude Opus 5.5 on TH2 (verifiable) (METR; verified fact); we had rounded it up. Our 80% time horizon, about 3.1 h measured (METR, Claude Mythos Preview, early snapshot), is unchanged (our inference).",
    "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
    "emailed": "2026-11-30"
   },
@@ -617,6 +617,36 @@
    "now": "The page was last updated 01:05 UTC Dec 14, before that reading, and says 'All checks have finished', with no declaration rejected (Sutherland; verified fact). Nothing the Dec 14 reading decided changes (our inference).",
    "url": "https://math.mit.edu/~drew/schanuel/",
    "emailed": "2026-12-16"
+  },
+  {
+   "date": "2026-12-17",
+   "page": "jobs.html",
+   "item": "Edition of 2026-11-05: the labor-share and productivity items",
+   "was": "The BLS nonfarm business labor share (fred:PRS85006173, 2017=100) fell to 93.729 in the third quarter of 2026 (observation 2026-07-01, preliminary estimate released Nov 5) ... with the annual revision the second quarter of 2026 now reads 94.362 rather than 93.446 ... while output per hour (fred:OPHNFB) rose 2.1% over the year ... (Also: Nonfarm business output per hour (fred:OPHNFB) reached 121.922 in the third quarter of 2026 (observation 2026-07-01), a 3.6% annualized quarterly gain (fred:PRS85006092); we calculate that as 2.1% over the year and 2.7% a year since the fourth quarter of 2022.)",
+   "now": "BLS's revised third-quarter estimates, released December 8, 2026, put the labor share at 93.279 in the third quarter and 94.126 in the second (fred:PRS85006173), still the lowest in BLS's series and below the 2015-2021 range of 98.9-104.2, and output per hour at 122.317 (fred:OPHNFB), a 4.9% annualized quarterly gain (fred:PRS85006092), which we calculate as 2.4% over the year and 2.8% a year since the fourth quarter of 2022, still between the 1.5% a year of 2007Q4-2019Q4 and the 3.1% a year of the 1995Q4-2004Q4 IT-era pickup.",
+   "url": "https://fred.stlouisfed.org/series/PRS85006173",
+   "emailed": null,
+   "section": "jobs"
+  },
+  {
+   "date": "2026-12-17",
+   "page": "jobs.html",
+   "item": "Edition of 2026-11-05: the JOLTS items on September hires and quits in professional and business services and Information",
+   "was": "the Professional and business services hires rate was 4.1% in September 2026 (fred:JTS540099HIR, 2026-09-01) and averaged 4.1% over July-September ... we find it 9.5 points behind the average of Construction, Health care and social assistance and Leisure and hospitality (September 2026 rates of 4.3%, 2.9% and 6.1% ...) ... September came in at a preliminary 3.4% (bls:JTS510000000000000HIR, 2026-09), putting its July-September average at 2.7% and its gap with the same comparison at -0.3 points ... (Also: Information's hires rate rose to a preliminary 3.4% in September 2026 ... its highest since March 2023; the Professional and business services quits rate was 2.1% in September 2026, and Information's 1.4%, with a July-September gap of -13.0 points.)",
+   "now": "With the October data, BLS revised September 2026 hires rates to 4.4% in professional and business services (fred:JTS540099HIR), 4.5% in Construction (fred:JTS2300HIR) and 3.2% in Information (bls:JTS510000000000000HIR), Information's highest since March 2026 rather than March 2023. By our calculation on the revised data, professional and business services' July-September average is 4.2% and 8.1 points behind the comparison industries, still just beyond its 2017-2019 range of -7.2 to +8.3 points, and Information's is 2.6% and 2.9 points behind, inside its range. September quits rates were revised to 2.2% in professional and business services (fred:JTS540099QUR) and 1.3% in Information (bls:JTS510000000000000QUR), whose July-September quits gap is now -16.2 points, still inside its 2017-2019 range.",
+   "url": "https://fred.stlouisfed.org/series/JTS540099HIR",
+   "emailed": null,
+   "section": "jobs"
+  },
+  {
+   "date": "2026-12-17",
+   "page": "jobs.html",
+   "item": "Edition of 2026-11-05: the null case's Census Bureau headcount figures",
+   "was": "found 6.6% of responding businesses saying AI had raised their headcount over the past six months against 2.5% saying it had lowered it (the file does not say whether only businesses using AI answered)",
+   "now": "The Census Bureau's questionnaire asks these questions only of businesses that report using AI, so 6.6% and 2.5% are shares of AI-using businesses, not of all businesses.",
+   "url": "https://www.census.gov/data/experimental-data-products/business-trends-and-outlook-survey.html",
+   "emailed": null,
+   "section": "jobs"
   }
  ]
 }

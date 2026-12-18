@@ -137,7 +137,7 @@
   {
    "date": "2026-10-31",
    "kind": "forecast",
-   "title": "Forecast deadline: OpenAI says it has resumed training its frontier models (openai-resume-by-oct31)",
+   "title": "Forecast deadline: OpenAI says it has resumed training its frontier models (openai-resume-by-oct31), resolved yes on Oct 23",
    "hyp": "B",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
@@ -145,7 +145,7 @@
   {
    "date": "2026-10-31",
    "kind": "forecast",
-   "title": "Forecast deadline: Anthropic shares begin trading on Nasdaq (anthropic-ipo-by-oct31); Bloomberg (Oct 1) reported IPO marketing could start as soon as the week of Nov 9",
+   "title": "Forecast deadline: Anthropic shares begin trading on Nasdaq (anthropic-ipo-by-oct31); Bloomberg (Oct 1) reported IPO marketing could start as soon as the week of Nov 9; resolved no on Oct 30",
    "hyp": "A",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
@@ -200,7 +200,7 @@
   {
    "date": "2026-11-07",
    "kind": "forecast",
-   "title": "Forecast deadline: OpenAI releases its post-Astra model, or an external evaluation of it is publicly announced (openai-postastra-eval-or-release-by-nov7)",
+   "title": "Forecast deadline: OpenAI releases its post-Astra model, or an external evaluation of it is publicly announced (openai-postastra-eval-or-release-by-nov7), resolved no on Nov 7",
    "hyp": "A",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
@@ -508,9 +508,19 @@
    "title": "Liam Byrne MP, chair of the Commons Business, Innovation, Science and Trade Committee, has asked Anthropic to give the committee METR's report on AI R&D acceleration at Anthropic, unredacted, \"on a confidential basis by Friday 11 December\" (Byrne's letter of Dec 4, published by UK Parliament)",
    "hyp": "B",
    "certainty": "fixed",
-   "why": "Anthropic did not share the unredacted report on Dec 4, explaining that the redacted material is commercially sensitive and could accelerate other AI developers if disclosed publicly (Anthropic, via Byrne's letter). A confidential copy would reach the committee, not the public, and our Dec 4 reading flagged Anthropic's refusal for the owner under alarm condition W3 (our inference).",
+   "why": "Anthropic did not share the unredacted report on Dec 4, explaining that the redacted material is commercially sensitive and could accelerate other AI developers if disclosed publicly (Anthropic, via Byrne's letter). A confidential copy would reach the committee, not the public, and our Dec 4 reading flagged Anthropic's refusal for the owner under alarm condition W3 (our inference). City AM reported on Dec 15 that Anthropic had refused, for a second week running, to give the committee the unredacted report by the extended deadline of \"last Friday\", Dec 11 (City AM; credible report), and that it sent Byrne another letter setting out its reasons (two people familiar with the matter, via City AM). Anthropic's UK chief Pip White had written that giving the committee the full report would \"accelerate other AI developers\" (White, via City AM); Byrne replied: \"While I recognise the case for withholding commercially sensitive material from publication, that does not preclude its confidential disclosure to a parliamentary committee undertaking essential scrutiny\" (Byrne, via City AM). The committee may call on ministers to intervene if the lab keeps withholding the report (a person familiar with its plans, via City AM).",
    "url": "https://committees-api.parliament.uk/api/Publications/56191/Document/316863/OriginalFormat",
    "short": "Byrne's requested date for Anthropic to give MPs METR's unredacted report in confidence"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "models",
+   "title": "OpenAI releases GPT-6.3 Astra, \"our latest frontier reasoning model\"; its system card says that for this family of models OpenAI \"prioritized third-party evaluations of a more capable, representative model in the same model family\" and plans \"to publish these testing results with a future release\" (OpenAI)",
+   "hyp": "A",
+   "certainty": "fixed",
+   "why": "Resolves yes our forecast that OpenAI would release, or have evaluated, a model beyond GPT-6.2 Astra by Feb 28. The card's wording suggests OpenAI holds a more capable model in the family that outside evaluators have tested; that it is unreleased is our inference.",
+   "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+   "short": "OpenAI releases GPT-6.3 Astra, its latest frontier reasoning model"
   },
   {
    "date": "2026-12-13",
@@ -530,6 +540,26 @@
    "url": "https://hiddenagi.com/scorecard.html"
   },
   {
+   "date": "2026-12-16",
+   "kind": "policy",
+   "title": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sue Anthropic, OpenAI, Meta, SpaceX, Google and its parent Alphabet, and the Chinese developers Alibaba, DeepSeek, Moonshot AI and Z.ai in the US District Court for the District of Rhode Island (CNBC; Bloomberg Law), and move for a preliminary injunction that would block the US companies from training or releasing cutting-edge models until they can \"establish that their systems are appropriately safe\" (the attorneys general's release, via CNBC)",
+   "hyp": "B",
+   "certainty": "fixed",
+   "why": "A court order blocking training or release would force a pause at the US labs, which could move our estimates (our inference); a motion is not an order, and neither CNBC nor Bloomberg Law reports a hearing date (our check of their coverage, not of the docket). It follows the Nov 12 nonprofit suit and the Nov 16 California Attorney General suit, both in San Francisco Superior Court. TechCrunch's Dec 16 report on the suit, \"State AGs say they don't need new laws to rein in frontier AI\", says the complaint also asks for court-approved, company-funded safety evaluators, disclosure of safety incidents and near misses, and at least 10% of computing power for safety research, and that its negligence claim includes automating AI research without sufficient human oversight (the attorneys general's complaint, via TechCrunch).",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "short": "Four states sue AI developers and move to block frontier training and releases"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "policy",
+   "title": "Microsoft and Amazon join the voluntary White House AI accord that Google, Anthropic, Meta, OpenAI and Nvidia signed on Sept 29, with Elon Musk signing for SpaceX's AI unit, after Trump said he had given both companies the go-ahead; Trump did not say whether they follow the same Dec 31 and Jan 31 timetable (CNBC). Microsoft's Brad Smith said Microsoft had been added as a signatory (Smith, via CNBC)",
+   "hyp": "Dopen",
+   "certainty": "fixed",
+   "why": "Widens the set of labs under the accord's internal controls and outside audits; the accord is voluntary (our inference). One outlet opened (credible report).",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "short": "Microsoft and Amazon join the White House AI accord"
+  },
+  {
    "date": "2026-12-17",
    "kind": "policy",
    "title": "Senate Banking Committee hearing \"Oversight of U.S. Export Controls\", in open session at 9:00 a.m. in Hart Senate Office Building 216, with Commerce Secretary Howard Lutnick as the witness (Senate Banking Committee); first agreed as \"a transcribed interview under oath\" (Commerce Department, on X, Dec 2), after which Lutnick wrote \"You guys want a public hearing? I have nothing to hide. See you on the 17th!\" (Lutnick, on X, Dec 2)",
@@ -538,6 +568,16 @@
    "why": "Lutnick had been scheduled to appear on Dec 10 (CNN), and on Dec 1 Scott said Lutnick planned to back out (Scott, via CNN). A committee spokesperson called the Dec 17 session \"a sworn-in, transcribed interview\" (committee spokesperson, via CNN and the Daily Caller); after Lutnick's post, Chair Tim Scott said \"A public hearing is a win for the American people\" (Scott, via CNN). The committee's page for the hearing, read Dec 11, lists it as an open session with Lutnick as the witness (Senate Banking Committee). Testimony on Commerce's oversight of Nvidia's chip exports bears on export controls, which limit the compute reaching foreign actors (our inference).",
    "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
    "short": "Lutnick testifies at a Senate Banking hearing on US export controls"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "policy",
+   "title": "Senate Appropriations Subcommittee on Commerce, Justice, Science and Related Agencies hearing \"A Review of the Center for Advancing Innovation and Standards for Super Intelligence\" (CAISSI), 11:00 a.m., Dirksen 138 (Senate Appropriations Committee): CAISSI's acting director Arvind Raman says the center can evaluate just three frontier models at a time and tested 33 in the second half of 2026 (Raman, via Nextgov); ranking member Chris Van Hollen calls the center's voluntary review of frontier models \"not good enough\" (Van Hollen, via Nextgov)",
+   "hyp": "A",
+   "certainty": "fixed",
+   "why": "How many frontier models outsiders can test before release bears on alarm condition W2 and on the capability-gap gauge (our inference). Nextgov reports Van Hollen as saying the AI safety bill he is crafting should be introduced within the first 100 days of the next Congress.",
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/12/lawmakers-signal-aim-greater-frontier-ai-model-evaluation-funding-next-year/417878/",
+   "short": "Senate appropriators hear CAISSI can evaluate three frontier models at a time"
   },
   {
    "date": "2026-12-31",
@@ -607,6 +647,16 @@
    "url": "https://hiddenagi.com/scorecard.html"
   },
   {
+   "date": "2026-12-31",
+   "kind": "policy",
+   "title": "Due: the six original signatories of the White House AI accord (SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic) agreed on Dec 3 to \"form an internal team and hire an external auditor to monitor model safety by December 31, 2026\" and to announce by that day a process to implement internal controls (the White House, via Reuters; also via CNBC)",
+   "hyp": "Dopen",
+   "certainty": "target",
+   "why": "A voluntary commitment with no stated penalty in either report. We did not find the White House's own Dec 3 statement; Reuters and CNBC both attribute the dates to it (our check).",
+   "url": "https://whtc.com/2026/12/03/us-administration-officials-met-with-signers-of-ai-accord-on-thursday/",
+   "short": "Six AI accord signatories due to have safety teams and outside auditors"
+  },
+  {
    "date": "2027-01-01",
    "kind": "policy",
    "title": "New York RAISE Act takes effect (72-hour incident reporting)",
@@ -652,6 +702,16 @@
    "short": "Comments due on BIS's interim rule on remote access to advanced chips"
   },
   {
+   "date": "2027-01-29",
+   "kind": "policy",
+   "title": "Requested date for Nvidia board members (board chair Harvey C. Jones and three members of the board's export controls committee), Nvidia general counsel Tim Teter and Commerce Under Secretary Jeffrey Kessler to appear at public Senate Banking Committee hearings, in letters from Chairman Tim Scott and ranking member Elizabeth Warren sent Dec 17 (CBS News; Roll Call); the letters say the committee \"is prepared to use all tools at our disposal, including subpoenas\" if they do not appear voluntarily (Scott and Warren, via Roll Call)",
+   "hyp": "Dopen",
+   "certainty": "fixed",
+   "why": "CBS says \"by Jan. 29, 2027\" and Roll Call says \"before Jan. 29\". Testimony on Nvidia's chip exports bears on export controls, which limit the compute reaching foreign actors (our inference).",
+   "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+   "short": "Senate Banking asks Nvidia officials and Commerce's Kessler to appear by Jan 29"
+  },
+  {
    "date": "2027-01-31",
    "kind": "forecast",
    "title": "Forecast deadline: an AI system scores 25% or more on Scale AI's Remote Labor Index (rli-25pct-by-jan31), resolved yes on Nov 9",
@@ -671,6 +731,24 @@
    "date": "2027-01-31",
    "kind": "forecast",
    "title": "Forecast deadline: Anthropic or METR gives the Commons Business, Innovation, Science and Trade Committee the unredacted METR report (anthropic-unredacted-metr-report-to-commons-by-jan31)",
+   "hyp": "B",
+   "certainty": "fixed",
+   "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
+   "date": "2027-01-31",
+   "kind": "policy",
+   "title": "The six original White House AI accord signatories \"will aim to have an independent committee of its board meet by January 31, 2027, to review its compliance with the Accord\", and \"committed to having in place minimum internal standards for internal controls by January 31, 2027\" (the White House, via Reuters; also via CNBC)",
+   "hyp": "Dopen",
+   "certainty": "target",
+   "why": "Voluntary and self-reported; whether any signatory publishes the result is unknown (our inference).",
+   "url": "https://whtc.com/2026/12/03/us-administration-officials-met-with-signers-of-ai-accord-on-thursday/",
+   "short": "Accord signatories aim for board compliance reviews and minimum internal controls"
+  },
+  {
+   "date": "2027-01-31",
+   "kind": "forecast",
+   "title": "Forecast deadline: Anthropic publishes figures on inputs to its AI R&D (anthropic-input-metrics-artifact-by-jan31)",
    "hyp": "B",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
@@ -736,7 +814,15 @@
   {
    "date": "2027-02-28",
    "kind": "forecast",
-   "title": "Forecast deadline: OpenAI releases a model it says is more capable than GPT-6.2 Astra, or an outside evaluation of such an unreleased OpenAI model is announced (openai-beyond-gpt62-release-or-eval-by-feb28)",
+   "title": "Forecast deadline: OpenAI releases a model it says is more capable than GPT-6.2 Astra, or an outside evaluation of such an unreleased OpenAI model is announced (openai-beyond-gpt62-release-or-eval-by-feb28), resolved yes on Dec 11",
+   "hyp": "A",
+   "certainty": "fixed",
+   "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
+   "date": "2027-03-15",
+   "kind": "forecast",
+   "title": "Forecast deadline: Nvidia reports fiscal Q4 FY2027 Data Center revenue of $125B or more (nvidia-q4-fy27-datacenter-125b-by-mar15)",
    "hyp": "A",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
@@ -760,6 +846,22 @@
    "short": "ARC Prize aims to launch ARC-AGI-4 in the first quarter of 2027"
   },
   {
+   "date": "2027-03-31",
+   "kind": "forecast",
+   "title": "Forecast deadline: OpenAI releases a model it says or shows is more capable overall than GPT-6.3 Astra (openai-beyond-gpt63-release-by-mar31)",
+   "hyp": "A",
+   "certainty": "fixed",
+   "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
+   "date": "2027-03-31",
+   "kind": "forecast",
+   "title": "Forecast deadline: third-party test results on an OpenAI model beyond GPT-6.3 Astra (openai-third-party-eval-results-by-mar31)",
+   "hyp": "A",
+   "certainty": "fixed",
+   "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
    "date": "2027-04-30",
    "kind": "forecast",
    "title": "Forecast deadline: METR publishes a new Frontier Risk Report with an internal-versus-public gap estimate (metr-frontier-risk-report-2-by-apr30)",
@@ -772,6 +874,14 @@
    "kind": "forecast",
    "title": "Forecast deadline: METR, UK AISI, US CAISI or a frontier lab publishes a central estimate of a 3x or greater AI-driven research speed-up (ai-rd-speedup-3x-estimate-by-may31)",
    "hyp": "B",
+   "certainty": "fixed",
+   "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
+   "date": "2027-06-11",
+   "kind": "forecast",
+   "title": "Forecast deadline: California's AB 1, the ASSURE Act on frontier AI, passes the Assembly (ca-ab1-passes-assembly-by-jun11)",
+   "hyp": "A",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
   },
@@ -835,6 +945,16 @@
    "kind": "research",
    "title": "Anthropic's next full Risk Report: \"We plan to publish our next full Risk Report in the coming months\" (Anthropic, Dec 10). Its AI R&D Risk Update says Anthropic tracks \"metrics related to acceleration in inputs to the R&D pipeline (like internal token spend or lines of code changed)\", does not report them in the update, and, citing OpenAI's recent post on research acceleration metrics, plans \"to report on many similar metrics soon in a forthcoming public artifact\" (Anthropic)",
    "hyp": "B"
+  },
+  {
+   "kind": "policy",
+   "title": "Hearing or ruling on the four states' motion for a preliminary injunction in Rhode Island v. OpenAI Found. (D.R.I., No. 1:26-cv-00944), filed Dec 16; no hearing date in the coverage we read (CNBC; Bloomberg Law)",
+   "hyp": "B"
+  },
+  {
+   "kind": "policy",
+   "title": "Sen. Chris Van Hollen introduces the AI safety bill he is crafting; he said it should be introduced within the first 100 days of the next Congress, and, at the Dec 17 hearing, that there should be some kind of mandatory evaluation process for frontier models (Van Hollen, via Nextgov)",
+   "hyp": "C"
   }
  ]
 }
