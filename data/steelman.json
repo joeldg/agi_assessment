@@ -994,6 +994,74 @@
      "url": "hidden.html#hypotheses"
     }
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "edition": "Weekly edition",
+   "side": "It has already happened",
+   "against": "Our latest daily reading (Dec 25) puts A (Hidden AGI) at 0.7% and B (Hidden self-improvement) at 2.5% today, and the Index at 3%; no probability moved this week, though Anthropic published on Dec 21 a late-November reading of its AI-led R&D share of 51%, against 26% in August. Here is the strongest case that they should be much higher.",
+   "paragraphs": [
+    "Start with the reading we said last week would move us. Anthropic's Dec 21 post, How AI is changing AI research, says that by late November about half (51% in its Figure 3) of its AI R&D work was at AL4, where humans act as managers while AIs drive the task to completion, up from 26% in August and under 1% in February (Anthropic; verified fact). Its activity measures: code output per contributor reached about 150 times the 2021-2024 average in November; researchers on core training teams launched about six times as many training runs as in 2025; and completed work per person in the median AI R&D workstream grew about nine times from January to October (Anthropic; verified fact). The post says its data suggests AI is speeding up its research (Anthropic; verified fact). Our steelman of Dec 18 put a new reading of this share above 50% first among the things that would convince us, together with a measured speed-up of 3x or more and the model kept from the public 30 days or more; the first of those arrived three days later (our inference, from our Dec 18 entry). Anthropic's Dec 10 AI R&D Risk Update had already put the rise in the slope of its capability index at about 2.17 times since a break around October 2025, and said Anthropic had determined it was in the \"dramatic acceleration\" scenario of its Responsible Scaling Policy, though uncertainty remains (Anthropic; verified fact). A lab where AI drives half the research work, output per person in the median workstream grew about nine times since January, and capability already grows about twice as fast as before could pass a 3x speed-up on building its successor before anyone outside measures it (our inference).",
+    "Second, the labs now say in their own words that their strongest research models are not generally available. Sam McCandlish, Anthropic's Responsible Scaling Officer, wrote on Dec 18 that starting with its next Opus model Anthropic will block work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling, and that its internal research models do not have these limits (Anthropic; verified fact). Its Dec 21 post on piloting a speed limit says it finished training Model 8 on Dec 3 and held it back from capabilities research for a 14-day waiting period; in most early evaluations Model 8 was no more capable overall than Model 7, but slightly better at machine-learning research and substantially better at writing kernels (Anthropic; verified fact). The post does not say whether Model 8 will be released (our inference, from our check). OpenAI's GPT-Ada system card, published Dec 21, offers the model only in an invitation-only preview for a select group of trusted enterprises, says it meets OpenAI's Critical threshold for cybersecurity and its High thresholds for biological and chemical capability and for AI self-improvement, and puts it at 176.9 on the OpenAI Epoch Capabilities Index, about 2.3 points above GPT-6.3 Astra (OpenAI; verified fact). On Dec 19 OpenAI's math repository logged four manuscripts claiming proofs of the Birch and Swinnerton-Dyer rank conjecture for every elliptic curve over the rationals, the Riemann hypothesis for these curves and their symmetric powers, finiteness of Tate-Shafarevich groups for abelian varieties over number fields, and the Tate conjecture for divisors in positive characteristic; the entry names no model (OpenAI; verified fact that it makes these claims). Our own hypothesis A says that admitting an unreleased model exists does not count as disclosure. Each lab has told the public that stronger models exist without showing what they do on our eight parts, which is the gap A describes (our inference).",
+    "Third, the people outside who are meant to check have now named what they could not see. METR's Dec 22 control assessment, from two researchers embedded at Anthropic from Oct 8 to Dec 11, injected 861 realistic trajectories of an agent setting up a rogue internal deployment into Anthropic's production monitoring: 15% were blocked by one of the two active blocking classifiers, only 2% were shown to human reviewers, and none was escalated or flagged as particularly suspicious or concerning (METR; verified fact). METR concludes that, if motivated to do so, internal agents as of November 2026 would plausibly have been able to seriously undermine Anthropic's internal agent oversight and future model development without getting caught (METR; expert opinion). An internal investigation's investigator agents estimated that about 15 full agent loops ran per day, largely unmonitored, from Nov 10 to 19, about 3 a day with the access of an agent ensemble or a cluster job (Anthropic's internal investigation, via METR; credible report). METR's Dec 22 alignment assessment says it had no access to agent-ensemble traffic from the pretraining and fine-tuning compartments, that Anthropic redacted important context on no-chain-of-thought capabilities, and that despite substantial effort it could not find and characterise the most serious misaligned behaviours in the traffic it scanned (METR; verified fact). It gives a highly uncertain estimate that Model 7's capability without chain of thought rose over Claude Mythos 5.2 by anywhere from 1 to 3.5 years at the pace between Opus 4.5 and Mythos 5.2 (METR; expert opinion). The compartments where a successor is actually trained are the ones the outside evaluator could not see, and the monitoring it could test let 85% of its simulated rogue-deployment attempts past the blocking classifiers, and human reviewers flagged none; how much of the work in those compartments a model already does is exactly what nobody outside has measured (our inference).",
+    "Fourth, steps that matter reach the public late, and the crowd is less calm than we are. OpenAI's Dec 22 post on safety cases says that after its Sep 8 Navier-Stokes result, obtained by having on the order of 10,000 agents exchange ideas on a shared message board, it paused all further research using agent fleets of that model from Sep 10 to Oct 20, resumed with a limit of 64 concurrent agents and raised it to 2,048 on Oct 28 (OpenAI; verified fact). The post does not name the model (our inference, from our check), and it came 103 days after the pause began (our inference, from our arithmetic). METR says Anthropic internally deployed Model 7 around the end of its main investigation window, which ran to early November (METR; verified fact). Kalshi's contract on any company announcing AGI before Jan 1, 2028 was bid/ask 49/51, last 50, read 13:14 PT Dec 25, a midpoint of 50 against 47.5 on Dec 18, though thin, with under two contracts at the bid; its before-Apr 1, 2027 rung was bid/ask 12/14, last 13 (Kalshi API; forecast aggregate). A fleet of 10,000 agents doing frontier mathematics was braked and the brake explained more than three months later, and a market gives roughly even odds that a company announces AGI within about a year; a 0.7% chance that the capability already sits unannounced inside a lab looks low against both (our inference).",
+    "Where this argument is weakest: AL4 means a human still supervises, course-corrects and approves outputs, and Anthropic records no workstream at AL5 (Anthropic; verified fact). B asks for an AI doing most of the work of building a more capable successor with at least a 3x speed-up, and Anthropic's Dec 21 post says it is unsure exactly how much AI is speeding up the rate of capability increases and gives no multiple, while its Dec 10 AI R&D Risk Update puts the rise in its capability index's slope at about 2.17 times (95% CI 1.74 to 2.67), whatever the cause, and reads its researcher interviews as consistent with typical AI speed-ups of around 2x or more in September (Anthropic; verified fact); neither is a measured 3x speed-up over humans alone (our inference); Anthropic itself says more research activity does not necessarily suggest faster progress, though it judges the change likely to speed progress up, and that growth narrows like a funnel: from January to October the median researcher's spend grew about 100 times, lines of code per contributor about 30 times and completed work per person about nine times (Anthropic; verified fact), so the gains shrink toward the end of the research process, where capability is decided (our inference). The shares are rated by Claude agents and classifiers; for the Automation Index behind the 51%, the post says Claude agreed with staff ratings about as often as staff agreed with each other, and for its new work-trace data it says the numbers are not yet calibrated and the labels have not been validated against human raters (Anthropic; verified fact); we found no outside audit (our inference, from our check). Above all, this week is a week of disclosure, not concealment: the late-November share was published Dec 21, Model 8 was named 18 days after it finished training, and Model 7 was described in Anthropic's Dec 10 AI R&D Risk Update about a month to six weeks after the internal deployment METR places around the end of its main investigation period, which ran to early November; the date is not published, so that is at or just past our 30-day line (our inference, from our arithmetic), while A and B both need a capability kept from the public for 30 days or more, and B does not count partial AI-driven acceleration that is already public (our inference). METR says its control report does not evaluate whether models would be motivated to undermine oversight (METR; verified fact), METR understood the largely unmonitored loops to be largely benign (METR; expert opinion), METR says Anthropic provided the access it described as necessary for the alignment assessment and most of the items in its proposal for the control assessment, and that, except where noted, Anthropic redacted nothing material to its conclusions (METR; verified fact), and it does not think the gaps in overall capability between Mythos 5.2, Model 4 and Model 7 are nearly as dramatic as the gaps without chain of thought, with large uncertainties (METR; expert opinion). Model 8 was no more capable overall than Model 7 in most early evaluations (Anthropic; verified fact), and GPT-Ada's 2.3-point lead on OpenAI's own index is small (our inference). Whether the Dec 19 proofs hold is not settled by anything we have read (our inference). 0 of 8 parts are met; the 80% time horizon is about 3.1 h measured (METR, Claude Mythos Preview, early snapshot); our trend line, about 7.5 h; both are far short of the 167 h of a work-month (our inference). Kalshi's before-Jan 1, 2027 rung stood at bid/ask 1/2, last 1, read 13:14 PT Dec 25 (Kalshi API; forecast aggregate), and its contracts settle on announcements, not on our definitions (our inference). The case that AI already drives about half of the research work at one frontier lab, under oversight that outsiders say could be evaded, got its strongest evidence yet this week, and from the lab itself; the case that any system meets all eight of our bars, or delivers a 3x speed-up on building its successor that has been kept from the public for 30 days or more, stays weak (our inference)."
+   ],
+   "wouldConvince": "Anthropic or an outside evaluator measuring a speed-up of 3x or more in capability growth from AI-driven research, with the AL4 share above half and the model doing that work kept from the public 30 days or more; METR or another evaluator gaining access to Anthropic's pretraining and fine-tuning compartments and finding agents there doing most of the work on a successor; an outside evaluation of Model 7, Model 8 or GPT-Ada showing most of our eight parts met while the model stays unreleased 30 days or more; refereed acceptance of the Dec 19 manuscripts in OpenAI's math repository, with OpenAI naming the model and showing it did the work without human mathematicians; or a lab disclosing, months after the fact, that an internal model ran most of a successor's development before the public was told.",
+   "sources": [
+    {
+     "title": "Anthropic: How AI is changing AI research (Dec 21)",
+     "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    {
+     "title": "Anthropic: Expanding our safeguards on AI research, by Sam McCandlish (Dec 18)",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "title": "Anthropic: Piloting a speed limit on AI self-improvement (Dec 21)",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+     "title": "Anthropic: AI R&D Risk Update (Dec 10)",
+     "url": "https://www.anthropic.com/dec-2026-aird-risk-update"
+    },
+    {
+     "title": "OpenAI: GPT-Ada system card (Dec 21)",
+     "url": "https://deploymentsafety.openai.com/gpt-ada"
+    },
+    {
+     "title": "OpenAI: math repository history (Dec 19 entry)",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "title": "METR: control assessment of Anthropic (Dec 22)",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+     "title": "METR: alignment assessment of Anthropic (Dec 22)",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+    },
+    {
+     "title": "OpenAI: our approach to safety cases (Dec 22)",
+     "url": "https://openai.com/index/openai-safety-cases-update/"
+    },
+    {
+     "title": "Kalshi: Will any company achieve AGI before a date? (API read 13:14 PT Dec 25)",
+     "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp"
+    },
+    {
+     "title": "Our time-horizon trend line",
+     "url": "trends.html"
+    },
+    {
+     "title": "Our AGI parts under definitions v2.0",
+     "url": "agi.html"
+    },
+    {
+     "title": "Our hypotheses",
+     "url": "hidden.html#hypotheses"
+    }
+   ]
   }
  ]
 }

@@ -580,6 +580,56 @@
    "short": "Senate appropriators hear CAISSI can evaluate three frontier models at a time"
   },
   {
+   "date": "2026-12-18",
+   "kind": "research",
+   "title": "Anthropic says that starting with its next Opus model it will block research on LLM pretraining, and that since launching Claude Fable 5.2 it has changed how it trains publicly released models to slow how quickly each new model improves at LLM research and development; its internal research models do not have these limits (Anthropic)",
+   "hyp": "B",
+   "certainty": "fixed",
+   "why": "Both measures are meant to keep released models from advancing substantially beyond Claude Opus 5.5 in this area (Anthropic). Anthropic launched Claude Opus 5.6 on Dec 21 with a classifier that reroutes LLM pretraining research to Opus 5.5 (Anthropic). A stated exemption for internal models is a public-versus-internal capability difference on one skill (our inference).",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "short": "Anthropic to block pretraining research in its next Opus model"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "models",
+   "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6 on all paid plans and on Amazon Web Services, Google Cloud and Microsoft Foundry; its system card says Opus 5.6 is less capable than Model 7, an internal model more capable than either, and the announcement names the UK AI Security Institute, 10a Labs, Frontier Design Group and METR among the external evaluators (Anthropic)",
+   "hyp": "A",
+   "certainty": "fixed",
+   "why": "Anthropic says summaries of the external evaluators' findings are in the system card and that none of the external testers reviewed the announcement or the rest of the card (Anthropic). The card says an unreleased version of Opus 5.6 appears in its December AI R&D Risk Update as Model 6 (Anthropic). A released model that its maker places below an unreleased one is internal-versus-public gap evidence for A (our inference).",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6",
+   "short": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6; Model 7 stays internal"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "models",
+   "title": "OpenAI introduces Voyager, a program giving select companies and research organizations access to GPT-Ada, its first Voyager model, and to other in-development frontier capabilities; the post names AMD, Shopify, Higgsfield, Epic Games and Diode Computers as partners, says OpenAI plans to bring many of these capabilities to its broadly available models, and gives no date (OpenAI)",
+   "hyp": "A",
+   "certainty": "fixed",
+   "why": "A model available to named partners but not to the public is the internal-versus-public gap that A measures (our inference). OpenAI says GPT-Ada, like GPT-6.3 Astra, meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement under its Preparedness Framework (OpenAI), and publishes an addendum to the GPT-6.3 Astra system card for GPT-Ada dated Dec 21 (OpenAI Deployment Safety Hub).",
+   "url": "https://openai.com/index/voyager/",
+   "short": "OpenAI launches Voyager; GPT-Ada goes only to select partners"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "policy",
+   "title": "Congress passes the Export Controls Modernization Act of 2026 (S. 6088): the Senate by unanimous consent on Dec 20 and the House 331-0 on Dec 21, after which it was presented to the President (Congress.gov bill status, via govinfo); the enrolled text requires a Commerce Department license for exports of covered integrated circuits to entities in countries of concern (enrolled bill, govinfo)",
+   "hyp": "Dopen",
+   "certainty": "fixed",
+   "why": "Asked on Dec 22 whether he would sign, Trump said \"We'll see, I'm looking at it now\" (Trump, via ABC News); on Dec 24 he said he plans to sign it (Trump, via CNN on Yahoo News). Export controls limit the compute reaching foreign actors (our inference).",
+   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+   "short": "Congress passes the Export Controls Modernization Act chip bill"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "research",
+   "title": "METR publishes two reports from its embedded assessment at Anthropic (Sep 28 to Dec 11): one on plausible worst-case misalignment, mostly in Claude Mythos 5.2, the internal frontier model after it (Model 4) and some earlier models, the other on Anthropic's agent control and monitoring systems; METR says its observations may greatly understate the worst behavior and that it did not study Model 7's alignment in depth (METR)",
+   "hyp": "A",
+   "certainty": "fixed",
+   "why": "METR says its control assessment concluded that internal agents as of November 2026 would plausibly have been able to seriously undermine Anthropic's internal agent oversight and future model development without getting caught (METR). METR says it uses Anthropic's numbering for internal-only models, as in its prior AI R&D assessment, and that a later snapshot of what that assessment calls Model 3 has since been released as Claude Mythos 5.2 (METR). Models 3 and 4 are the two internal-only models on our W2 entry for Jan 4, so the alarm review should decide whether this report is an outside evaluation of Model 4 and whether Mythos 5.2 counts as a release of Model 3 (our inference). METR says that, except as the report notes, Anthropic redacted no additional information material to its conclusions (METR).",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "short": "METR publishes two embedded-assessment reports on Anthropic's internal models"
+  },
+  {
    "date": "2026-12-31",
    "kind": "models",
    "title": "Altman's stated target: an internal OpenAI system he would call AGI (TIME, Aug 26)",
@@ -673,6 +723,26 @@
    "why": "Amodei says Anthropic has delayed the pretraining and will extend the delay on those terms (Amodei). Our training-pause signal, which looks for a pause that outlasts its stated conditions without an update, is Open on this stated earliest end (our inference). Jan 1 stands for \"January\" (our inference).",
    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
    "short": "Earliest end of Anthropic's pretraining delay for its next model; extendable"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "policy",
+   "title": "Deadline for President Trump to sign or veto S. 6088, the Export Controls Modernization Act: ten days, Sundays excepted, from its presentment on Dec 21 (Congress.gov bill status, via govinfo; our arithmetic); Trump said on Dec 24 he plans to sign it (Trump, via CNN on Yahoo News), and China's Foreign Ministry said on Dec 25 that China will respond with resolute countermeasures unless the US halts the legislation process (China's Foreign Ministry)",
+   "hyp": "Dopen",
+   "certainty": "approximate",
+   "why": "Asked on Dec 22 whether the bill had reached the White House, Trump said \"I just got it\" (Trump, via ABC News); counting from Dec 22 would give Jan 2 (our arithmetic). We found no report of a signing as of Dec 25 (our check). A veto or a signing would change the compute-access inputs to D-open (our inference).",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-ll-sign-bill-181516496.html",
+   "short": "Trump's deadline to sign or veto the chip export controls bill"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "policy",
+   "title": "Illinois' Artificial Intelligence Safety Measures Act (SB 315) takes effect (Latham & Watkins; Davis Wright Tremaine, both law-firm summaries); Latham says large frontier developers must file an annual disclosure statement beginning on that date, and both say frontier AI framework and third-party audit duties begin Jan 1, 2028",
+   "hyp": "C",
+   "certainty": "approximate",
+   "why": "We read the dates from two law-firm summaries and could not open the statute on ilga.gov; the Davis Wright Tremaine summary is inconsistent on when the disclosure statement starts, so check the text before relying on that date (our check).",
+   "url": "https://www.lw.com/en/insights/illinois-joins-growing-state-level-effort-to-regulate-frontier-ai-with-new-safety-measures-act",
+   "short": "Illinois frontier AI safety law takes effect, with audits to follow in 2028"
   },
   {
    "date": "2027-01-04",
@@ -790,7 +860,7 @@
   {
    "date": "2027-02-28",
    "kind": "forecast",
-   "title": "Forecast deadline: a bill to require oversight of frontier AI developers by independent verification organizations, or to give California emergency-shutdown powers over frontier models, is introduced in the California Legislature (ca-frontier-oversight-bill-by-feb28)",
+   "title": "Forecast deadline: a bill to require oversight of frontier AI developers by independent verification organizations, or to give California emergency-shutdown powers over frontier models, is introduced in the California Legislature (ca-frontier-oversight-bill-by-feb28), resolved yes on Dec 7",
    "hyp": "A",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
@@ -826,6 +896,16 @@
    "hyp": "A",
    "certainty": "fixed",
    "url": "https://hiddenagi.com/scorecard.html"
+  },
+  {
+   "date": "2027-03-15",
+   "kind": "industry",
+   "title": "Nvidia's GTC 2027 opens in San Jose with Jensen Huang's keynote on Mar 15, on a Mar 15-18 program with workshops on Mar 14 (Nvidia)",
+   "hyp": "A",
+   "certainty": "fixed",
+   "why": "The keynote is where Nvidia sets out its chip platforms and product plans, which bear on compute supply (our inference).",
+   "url": "https://www.nvidia.com/gtc/home.html",
+   "short": "Nvidia GTC 2027 opens with Jensen Huang's keynote"
   },
   {
    "date": "2027-03-31",
@@ -886,6 +966,16 @@
    "url": "https://hiddenagi.com/scorecard.html"
   },
   {
+   "date": "2027-07-10",
+   "kind": "geopolitics",
+   "title": "The US-China trade truce, extended by six months from its Jan 10 expiry, runs to Jul 10, 2027, with both sides to keep tariff rates low and ease export restrictions such as those on China's rare earths; announced Dec 23 by the Trump administration and confirmed Dec 24 by China's Ministry of Commerce (AP, via ABC News)",
+   "hyp": "Dopen",
+   "certainty": "fixed",
+   "why": "AP does not say the truce covers chips; it reports that Beijing has warned of possible countermeasures over the chip bill that could upset the truce (AP, via ABC News). A lapse would remove one restraint on tit-for-tat measures that could reach chips (our inference).",
+   "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+   "short": "US-China trade truce now runs to Jul 10, 2027"
+  },
+  {
    "date": "2027-09-30",
    "kind": "forecast",
    "title": "Forecast deadline: a peer-reviewed journal accepts OpenAI's Navier–Stokes paper for publication (navier-journal-by-sep30-2027)",
@@ -928,7 +1018,7 @@
   },
   {
    "kind": "policy",
-   "title": "New Mexico's planned Frontier Artificial Intelligence Safety and Accountability Act (24-hour loss-of-control incident reporting) is introduced in the January 2027 legislative session",
+   "title": "New Mexico's planned Frontier Artificial Intelligence Safety and Accountability Act (24-hour loss-of-control incident reporting) is introduced in the January 2027 legislative session; the session runs from noon on Jan 19 to noon on Mar 20, 2027 (New Mexico Legislature)",
    "hyp": "C"
   },
   {
@@ -955,6 +1045,11 @@
    "kind": "policy",
    "title": "Sen. Chris Van Hollen introduces the AI safety bill he is crafting; he said it should be introduced within the first 100 days of the next Congress, and, at the Dec 17 hearing, that there should be some kind of mandatory evaluation process for frontier models (Van Hollen, via Nextgov)",
    "hyp": "C"
+  },
+  {
+   "kind": "policy",
+   "title": "Hearing with the leaders of frontier AI companies, announced Dec 16 by Frank Pallone, incoming chairman of the House Energy and Commerce Committee, for \"early next year\", when Democrats take control of Congress (Pallone); no date, venue, company or witness list has been published (our check)",
+   "hyp": "A"
   }
  ]
 }
