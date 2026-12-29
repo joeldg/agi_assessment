@@ -511,7 +511,7 @@ class Email(unittest.TestCase):
         order = ["Method change today", "Fire alarm: Level 1, Watch", "Is AGI here?", "Hidden AGI Index: 2.5%",
                  "AI labs testify under oath", "Method change (definitions v2.0): AGI anywhere 1.5→0.9%; A 1→0.5%; "
                  "C 0.5→0.3%; D 0.25→0.1%; D-open 0.3→0.2%; B unchanged, it needs no AGI.",
-                 "No signal changed today · 2 confirmed (count toward Watch)", "Escape watch: 0 of 8",
+                 "No signal changed today · 2 confirmed", "Escape watch: 0 of 8",
                  "AGI parts", "Top stories", "Dates to watch", "Bottom line"]
         pos = [html.find(s) for s in order]
         self.assertTrue(all(p >= 0 for p in pos), dict(zip(order, pos)))

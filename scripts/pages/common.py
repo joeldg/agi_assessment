@@ -756,7 +756,7 @@ def card_alarm(view, run, root="", ids=None, report=False):
         sig, es = signal_counts(run), escape_counts(view, run)
         sid = f' id="{e(ids["signals"])}"' if ids.get("signals") else ""
         eid = f' id="{e(ids["escape"])}"' if ids.get("escape") else ""
-        body += (f'<p class="hq-line small"{sid}>Signals: {sig["tripped"]} confirmed (count toward Watch) · '
+        body += (f'<p class="hq-line small"{sid}>Signals: {sig["tripped"]} confirmed · '
                  f'{sig["watching"]} open · {sig["quiet"]} quiet · <span{eid}>Escape watch: {es["confirmed"]} of '
                  f'{es["total"]} confirmed</span> · <a href="{root}alarm.html#signals">All signals →</a></p>')
         links = ""

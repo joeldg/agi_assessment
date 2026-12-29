@@ -912,7 +912,7 @@ def signals_html(run, prev, root):
     gtail = (" " + " ".join(f"{x}." if not x.endswith(".") else x for x in briefs)) if briefs else \
         (" No gauge moved." if prev is not None else "")
     return f"""<section id="tripwires"><h2 class="rp-h2">Signals</h2>
-    <p>{c['tripped']} confirmed (count toward Watch) · {c['watching']} open · {c['quiet']} quiet.{lead} <a href="{root}alarm.html#signals">All signals →</a></p>
+    <p>{c['tripped']} confirmed · {c['watching']} open · {c['quiet']} quiet.{lead} <a href="{root}alarm.html#signals">All signals →</a></p>
     {changes}<p id="escape">Escape watch: {t} of {total} confirmed · {w} open · {e(ch_text)}{e(es_more)}. <a href="{root}escape.html">Escape watch →</a></p>
     <p id="gauges" class="small">{' · '.join(gl)}.{gtail}</p></section>"""
 

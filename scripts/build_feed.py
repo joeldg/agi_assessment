@@ -776,7 +776,7 @@ def issue_html_v2(run, prev, later=None):
     ch = [x for x in as_list(run.get("tripwireChanges")) if isinstance(x, dict)]
     lead = "No signal changed today · " if (run.get("tripwireChanges") is not None and not ch) else ""
     out.append(_kicker("Signals"))
-    out.append(p(f'{lead}{c["tripped"]} confirmed (count toward Watch) · {c["watching"]} open · {c["quiet"]} quiet. '
+    out.append(p(f'{lead}{c["tripped"]} confirmed · {c["watching"]} open · {c["quiet"]} quiet. '
                  f'{link(SITE + "alarm.html#signals", "All signals →")}', "margin:4px 0 6px"))
     if ch:
         items = []
