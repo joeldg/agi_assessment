@@ -207,7 +207,21 @@ class FixRound1(unittest.TestCase):
         short = render("run_v2_cutover")[0]
         self.assertTrue(runs("run_v2_cutover")[-1]["needle"]["quiet"])
         self.assertNotIn("What moved the needle", short)
-        self.assertIn('<p class="kicker">Quiet day</p>', short)
+        self.assertIn('<p class="kicker">Top story · no news moved our odds</p>', short)
+        self.assertNotIn("Quiet day", short)   # the label is about our numbers; the news that day may be loud
+
+    def test_long_range_moves_are_named_under_the_table(self):
+        """A day on which only a by-end-2030 or by-end-2035 number moved used to show no change in the short report."""
+        rs = runs("run_v2_cutover")
+        prev = json.loads(json.dumps(rs[-1]))
+        run = json.loads(json.dumps(rs[-1]))
+        run["agi"]["y2030"] = prev["agi"]["y2030"] + 6
+        self.assertEqual(br.horizon_moves(prev, prev), "")
+        self.assertEqual(br.horizon_moves(run, prev), "AGI anywhere by end-2030 35→41%")
+        self.assertEqual(br.horizon_moves(run, None), "")
+        self.assertIn("Long-range numbers that changed today: AGI anywhere by end-2030 35→41%.",
+                      br.horizon_note(run, prev, "x-analysis.html"))
+        self.assertEqual(br.horizon_note(prev, prev, "x-analysis.html"), "")
 
     def test_w_linked_confirmed_signal_is_amber_and_capped(self):
         def change(rs):
@@ -510,7 +524,7 @@ class Email(unittest.TestCase):
         self.assertIn("new evidence on 4 of 8 indicators", html)
         self.assertNotIn("(compute, identity, coordination, leakage)", html)
         self.assertIn("Disclosure lag, incident to public", html)
-        self.assertIn("Quiet day · the day&#x27;s story", html)
+        self.assertIn("Top story · no news moved our odds", html)
         self.assertIn("No evidence moved today; numbers that need an AGI-level system were re-derived", html)   # the verdict
         self.assertLess(html.find("No evidence moved today;"), html.find("Method change today"))
         self.assertEqual(html.count("anthropic-openai-google-meta-execs-testify-nyc-council-ai-hearing"), 1)  # needle box only
@@ -559,7 +573,18 @@ class Email(unittest.TestCase):
     def test_daily_subject_and_preview(self):
         rs = runs("run_v2_cutover")
         run, prev = rs[-1], build_feed.prev_published(rs, len(rs) - 1)
-        self.assertEqual(kit_broadcast.daily_subject(run, prev), "AI labs testify under oath at NYC Council · quiet day")
+        story = "AI labs testify under oath at NYC Council"
+        # a method boundary re-derives the numbers, so the subject never calls them unchanged
+        self.assertEqual(kit_broadcast.daily_subject(run, prev), story)
+        same = json.loads(json.dumps(run))
+        self.assertEqual(kit_broadcast.daily_subject(run, same), story + " · odds unchanged")
+        self.assertEqual(kit_broadcast.daily_subject(run), story)   # nothing to compare with: no claim
+        lower = json.loads(json.dumps(run))
+        lower["agi"]["y2030"] -= 5
+        self.assertEqual(kit_broadcast.daily_subject(run, lower), story)   # a long-range number moved: not "unchanged"
+        fresh = dict(run, rederivation={"since": "2026-09-29"})
+        self.assertEqual(kit_broadcast.daily_subject(fresh, lower), story + " · odds re-derived")
+        self.assertEqual(kit_broadcast.daily_subject(fresh, same), story + " · odds unchanged")
         # the preview is the verdict first; the state follows when the 140-character line has room for it
         self.assertEqual(kit_broadcast.daily_preview(run),
                          "No evidence moved today; numbers that need an AGI-level system were re-derived under definitions v2.0.")
@@ -570,7 +595,7 @@ class Email(unittest.TestCase):
         self.assertEqual(kit_broadcast.daily_subject(moved, prev), "AI labs testify under oath at NYC Council · Index 2.5→3%")
         # on the method boundary a re-derived Index that rounds differently is a method change, never a move (M1)
         boundary = dict(run, index=2.0)
-        self.assertEqual(kit_broadcast.daily_subject(boundary, prev), "AI labs testify under oath at NYC Council · quiet day")
+        self.assertEqual(kit_broadcast.daily_subject(boundary, prev), story)
         bare = dict(run, alarm={"level": 1, "met": ["W3"]})   # no snapshot name: still a line, never a crash
         self.assertTrue(kit_broadcast.daily_preview(bare).endswith("Index 2.5% · fire alarm Level 1."))
         legacy = rs[0]

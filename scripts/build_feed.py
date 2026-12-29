@@ -435,11 +435,12 @@ def escape_html(run):
 
 
 def needle_hook(run):
-    """One line for the day: the needle's subject (or headline), or a quiet-day line. Used in the feed item title."""
+    """One line for the day: the needle's subject (or headline); "Top story: …" when no news moved a number, so the
+    title never reads as if it had. Used in the feed item title."""
     n = run.get("needle") or {}
     hook = str(n.get("subject") or n.get("headline") or "").strip().rstrip(".")
-    if n.get("quiet") and not hook.lower().startswith("quiet day"):
-        hook = "Quiet day" + (f": {hook}" if hook else "")
+    if n.get("quiet") and hook and not hook.lower().startswith("quiet day"):
+        hook = f"Top story: {hook}"
     return hook or "Today's reading"
 
 
@@ -671,7 +672,7 @@ def issue_html_v2(run, prev, later=None):
     method banner (boundary run only), alarm line, the answers line, the Index line, needle box, probability table,
     signals, gauges, "Is AGI here, today?", top stories, dates to watch, bottom line, closing."""
     import build_report as br
-    from sitekit import SIGNAL_STATUS, condition_name, method_boundary, run_defs, signal_view
+    from sitekit import QUIET_KICKER, SIGNAL_STATUS, condition_name, method_boundary, run_defs, signal_view
     d = run["date"]
     report_url, an_url = SITE + run["report"], SITE + (run.get("analysis") or run["report"])
     t = datetime.strptime(d, "%Y-%m-%d")
@@ -727,7 +728,7 @@ def issue_html_v2(run, prev, later=None):
                  f'<span style="color:{MUTED}">· the chance at least one hidden scenario is true now.{escape(bridge)} '
                  f'{link(SITE + "start-here.html#pieces", "How our numbers fit →")}</span>'))
     nd = run.get("needle") or {}
-    kicker = "Quiet day · the day's story" if nd.get("quiet") else "What moved the needle"
+    kicker = QUIET_KICKER if nd.get("quiet") else "What moved the needle"
     src = br.source_name(nd)
     out.append(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;margin:10px 0 16px"><tr>'
                f'<td bgcolor="#F8F9FA" style="background-color:#F8F9FA;border-left:4px solid {ACCENT};padding:8px 12px">'
@@ -745,8 +746,7 @@ def issue_html_v2(run, prev, later=None):
     moved = any(str(c).startswith(("▲", "▼")) for c in cells.values())
     # A by-end-2030 or by-end-2035 number that moved on a day no today number did (M2): the four-column table has no
     # Change column, so the line under it names those moves instead of saying nothing moved.
-    h_moved = [(k, h) for k, _ in br.ROWS for h in ("y2030", "y2035")
-               if str(br.change_cell(run, prev, k, h)).startswith(("▲", "▼"))]
+    h_moved = br.horizon_moves(run, prev)
     rows = [f"<tr><th {th}>Hypothesis</th><th {th}>Today</th><th {th}>By end-2030</th><th {th}>By end-2035</th>"
             + (f"<th {th}>Change today</th>" if moved else "") + "</tr>"]
     for key, label in br.ROWS:
@@ -757,19 +757,15 @@ def issue_html_v2(run, prev, later=None):
     out.append(data_table(rows))
     step5 = link(an_url + "#s5", "analysis, Step 5 →")
     if moved:
-        note = f"What changed and why: {step5}"
+        note = (f"Long-range numbers changed too: {escape(h_moved)}. " if h_moved else "") + f"What changed and why: {step5}"
     elif boundary and prev:
         mv = "; ".join(f"{lab} {fmt(br.series(prev, k).get('now'))}→{fmt(br.series(run, k).get('now'))}%"
                        for k, lab in (("agi", "AGI anywhere"), ("A", "A"), ("C", "C"), ("D", "D"), ("Dopen", "D-open"))
                        if fmt(br.series(prev, k).get("now")) != fmt(br.series(run, k).get("now")))
         note = (f"Method change (definitions v{escape(run_defs(run))}): {escape(mv) or 'no displayed number moved'}; "
                 f"B unchanged, it needs no AGI. {step5}")
-    elif prev is not None and h_moved:
-        short = {"agi": "AGI anywhere", "A": "A", "B": "B", "C": "C", "D": "D", "Dopen": "D-open"}
-        horizon = {"y2030": "by end-2030", "y2035": "by end-2035"}
-        hv = "; ".join(f"{short[k]} {horizon[h]} {fmt(br.series(prev, k).get(h))}→{fmt(br.series(run, k).get(h))}%"
-                       for k, h in h_moved)
-        note = f"No today number moved; by end-2030 / end-2035 changed: {escape(hv)}. {step5}"
+    elif h_moved:
+        note = f"No today number moved; by end-2030 / end-2035 changed: {escape(h_moved)}. {step5}"
     elif prev is not None:
         note = f"No number moved today. {step5}"
     else:

@@ -91,6 +91,8 @@ def condition_name(cid):
     return f"{str(cid).strip().upper()}, {s}"
 # What builders print instead of ▲▼ deltas for agi, A, C, D, D-open and the Index on a method boundary.
 METHOD_CHANGE = "method change (definitions v2.0)"
+# The needle box's label on a day no news moved a number. It speaks about our odds, never about how quiet the news was.
+QUIET_KICKER = "Top story · no news moved our odds"
 _LEVEL_BY_LETTER = {"W": 1, "X": 2, "Y": 3}
 _LEVEL_NAMES = {0: "Normal", 1: "Watch", 2: "Warning", 3: "Alarm"}
 

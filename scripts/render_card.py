@@ -151,7 +151,7 @@ def v2_card_parts(run, prev):
         rows.append((k, pct(cur), d))
     n = run.get("needle") or {}
     sub = str(n.get("subject") or n.get("headline") or "").strip().rstrip(".")
-    foot = (("Quiet day: " + sub if sub and not sub.lower().startswith("quiet") else sub or "Quiet day: nothing moved.")
+    foot = (("Top story: " + sub if sub and not sub.lower().startswith("quiet") else sub or "No news moved our odds.")
             if n.get("quiet") else f"Moved the needle: {sub}")[:92]
     snap = run.get("components") or {}
     met = sum(1 for c in snap.values() if isinstance(c, dict) and c.get("status") == "met")

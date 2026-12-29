@@ -2,7 +2,7 @@
 history. Server-rendered, no JavaScript.
 
 Columns: date · definitions (v1.0 / v2.0, from the run's `defs`, missing = v1.0) · Hidden AGI Index · AGI anywhere
-today · fire-alarm level · what moved (needle.subject; on a quiet day, "Quiet day" and that day's top story,
+today · fire-alarm level · what moved (needle.subject; when no news moved a number, "No move on news" and that day's top story,
 never the bare subject) · report · analysis. The first reading under new definitions is marked as a method change;
 an entry that is not a published reading (the same-morning chat baseline) is listed as "baseline, not compared".
 """
@@ -19,11 +19,11 @@ def _level_names(alarm):
 
 
 def moved_cell(subject, quiet=False):
-    """The "What moved" cell (HTML). On a quiet day no news moved our numbers, so the needle's subject is only that
-    day's most notable story: it is shown muted after "Quiet day", never on its own as if it had moved something."""
+    """The "What moved" cell (HTML). When no news moved our numbers, the needle's subject is only that day's most
+    notable story: it is shown muted after "No move on news", never on its own as if it had moved something."""
     if not quiet:
         return e(subject)
-    return "Quiet day" + (f' <span class="small muted">· top story: {e(subject)}</span>' if subject else "")
+    return "No move on news" + (f' <span class="small muted">· top story: {e(subject)}</span>' if subject else "")
 
 
 def rows(runs, alarm):
@@ -76,7 +76,7 @@ def render(root_dir=None):
   <p class="lede">{n} published reading{'s' if n != 1 else ''}, newest first. Each links to its report, and newer readings also link to their full analysis.</p>
   <p class="small">The week in one page: <a href="weekly/">Friday wrap-ups →</a> · How each number is made: <a href="start-here.html#pieces">How our numbers fit →</a></p>
   {table}
-  <p class="small muted">On a quiet day no news moved our numbers; the row names that day's top story instead. Readings under definitions v1.0 used the strict bar (the remote-work test) for AGI anywhere and for A, C and D; they keep that meaning. <a href="changes.html#method">The method log →</a></p>"""
+  <p class="small muted">"No move on news" means nothing that day changed our numbers; the row names the day's top story instead. Readings under definitions v1.0 used the strict bar (the remote-work test) for AGI anywhere and for A, C and D; they keep that meaning. <a href="changes.html#method">The method log →</a></p>"""
 
 
 PAGE = dict(title=TITLE, description=DESCRIPTION, body=render, scripts_code="", head_extra="")

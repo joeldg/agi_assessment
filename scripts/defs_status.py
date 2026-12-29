@@ -17,6 +17,13 @@ Prints one JSON object and never writes anything:
   definitionsVersion, adopted, definitionText, hypotheses
                   from data/agi_components.json (null when it is missing), for the workflow's DEFS_V2 block
   componentsError present only when the file exists but can't be used
+  rederive        is a from-scratch re-derivation of the long-range numbers due? {due, why, last, since, standing}
+                  Due when none is on record, when the last is REDERIVE_DAYS or more old, or when an AGI part's
+                  status changed since it. `standing` is what it starts from: the previous reading's unrounded
+                  ledger where it has one, else its published numbers. Null when there is no earlier reading.
+  record          how our own short-range forecasts (data/forecasts.json) resolved, withdrawn ones left out:
+                  {resolved, deadlinePassed}, each {n, yes, meanForecast, brier}. A "by <date>" question can
+                  resolve early only as yes, so deadlinePassed is the fair set. Null when there is no such file.
 
 A published reading is a runs.json entry with a `report` whose `comparable` isn't false (the chat baseline isn't).
 Exit codes: 0 always when it can read method.json and runs.json; 2 when it can't. Stdlib only.
@@ -28,6 +35,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+REDERIVE_DAYS = 28   # the long-range numbers are re-derived from scratch at least this often
 
 
 def today_pacific():
@@ -77,6 +85,64 @@ def published(runs):
     return [r for r in runs if isinstance(r, dict) and r.get("report") and r.get("comparable") is not False]
 
 
+def _num(x):
+    return x if isinstance(x, (int, float)) and not isinstance(x, bool) else None
+
+
+def part_statuses(parts):
+    """{part id: status} from data/agi_components.json's list, or from the snapshot a run carries (a dict by id)."""
+    if isinstance(parts, dict):
+        return {k: v.get("status") for k, v in parts.items() if isinstance(v, dict)}
+    return {c.get("id"): c.get("status") for c in parts or [] if isinstance(c, dict)}
+
+
+def standing(run):
+    """The numbers a re-derivation starts from: the reading's unrounded ledger where it has one, else what it published."""
+    ledger = run.get("ledger") or {}
+    published_at = {"agi": run.get("agi") or {}, "B": (run.get("probs") or {}).get("B") or {}}
+    out = {}
+    for key, horizons in (("agi", ("y2030", "y2035")), ("B", ("now", "y2030", "y2035"))):
+        raw = ledger.get(key) or {}
+        out[key] = {h: _num(raw.get(h)) if _num(raw.get(h)) is not None else _num(published_at[key].get(h)) for h in horizons}
+    return out
+
+
+def rederive(before, parts, day):
+    """Is a from-scratch re-derivation due? `before` is the published readings dated before `day`, oldest first."""
+    if not before:
+        return None
+    last = next((r for r in reversed(before) if isinstance(r.get("rederivation"), dict)), None)
+    if last is None:
+        due, why = True, "the long-range numbers have not been re-derived from scratch since the first reading"
+    else:
+        days = (date.fromisoformat(day) - date.fromisoformat(last["date"])).days
+        now, then = part_statuses(parts), part_statuses(last.get("components"))
+        changed = sorted(k for k in now if k in then and now[k] != then[k])
+        due = days >= REDERIVE_DAYS or bool(changed)
+        why = "%d day(s) since the last re-derivation" % days
+        if changed:
+            why += "; AGI part status changed since then: " + ", ".join(changed)
+    return {"due": due, "why": why, "last": last["date"] if last else None,
+            "since": (last or before[0])["date"], "standing": standing(before[-1])}
+
+
+def record(root, day):
+    """How our own resolved short-range forecasts scored, all of them and those whose deadline has passed."""
+    try:
+        rows = json.loads((root / "data/forecasts.json").read_text(encoding="utf-8"))["forecasts"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    done = [f for f in rows if isinstance(f, dict) and isinstance(f.get("outcome"), bool) and _num(f.get("p")) is not None]
+
+    def score(fs):
+        if not fs:
+            return {"n": 0}
+        return {"n": len(fs), "yes": sum(f["outcome"] for f in fs), "meanForecast": round(sum(f["p"] for f in fs) / len(fs)),
+                "brier": round(sum((f["p"] / 100 - f["outcome"]) ** 2 for f in fs) / len(fs), 3)}
+    return {"resolved": score(done),
+            "deadlinePassed": score([f for f in done if isinstance(f.get("deadline"), str) and f["deadline"] < day])}
+
+
 def status(root, day):
     method = json.loads((root / "data/method.json").read_text(encoding="utf-8"))
     runs = json.loads((root / "data/runs.json").read_text(encoding="utf-8"))
@@ -101,7 +167,10 @@ def status(root, day):
         "adopted": None,
         "definitionText": None,
         "hypotheses": None,
+        "rederive": None,
+        "record": record(root, day),
     }
+    parts = []
     p = root / "data/agi_components.json"
     if p.exists():
         try:
@@ -113,6 +182,8 @@ def status(root, day):
                        definitionText=(comp.get("definition") or {}).get("text"), hypotheses=comp.get("hypotheses"))
         except (ValueError, AttributeError) as exc:
             out["componentsError"] = "data/agi_components.json can't be used: %s" % exc
+            parts = []
+    out["rederive"] = rederive(before, parts, day)
     return out
 
 

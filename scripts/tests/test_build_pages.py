@@ -132,7 +132,7 @@ class ArchiveAndTracker(unittest.TestCase):
     def test_quiet_day_never_lists_its_story_as_what_moved(self):
         rows = archive.rows(self.RUNS, self.ALARM)
         quiet = _moved(next(r for r in rows if "Oct 4, 2026" in r))
-        self.assertTrue(quiet.startswith("Quiet day"), quiet)
+        self.assertTrue(quiet.startswith("No move on news"), quiet)
         self.assertIn('<span class="small muted">· top story: OpenAI reports model reached an internal host</span>',
                       quiet)
         # a day on which news did move a number keeps its subject as the move
@@ -141,14 +141,14 @@ class ArchiveAndTracker(unittest.TestCase):
         # the baseline (no needle) keeps its label
         self.assertEqual(_moved(next(r for r in rows if "Sep 29, 2026" in r)), "Chat baseline")
 
-    def test_every_quiet_run_in_the_data_reads_quiet_day(self):
+    def test_every_quiet_run_in_the_data_reads_no_move_on_news(self):
         runs = common.load_json("data/runs.json")
         rows = archive.rows(runs, common.load_json("data/alarm.json"))
         quiet = [r for r in common.published(runs) if (r.get("needle") or {}).get("quiet") is True]
         self.assertTrue(quiet)
         for r in quiet:
             row = next(x for x in rows if f'data-label="Date">{common.day(r["date"])}<' in x)
-            self.assertTrue(_moved(row).startswith("Quiet day"), r["date"])
+            self.assertTrue(_moved(row).startswith("No move on news"), r["date"])
 
     def test_x4_is_never_described_as_twice_the_largest_known(self):
         money = build_pages.money_body() + build_pages.RED_FLAGS

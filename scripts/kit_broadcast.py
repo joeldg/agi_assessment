@@ -60,6 +60,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_feed import (FONT, INK, MUTED, alarm_level_on, email_footer, fmt, issue_html, link,  # noqa: E402
                         p as para, pretty_date, prev_published, source_link, ul)
+from build_report import numbers_moved  # noqa: E402
 from sitekit import SITE, SUBSCRIBE, method_boundary  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -851,9 +852,10 @@ def push_weekly(args):
 
 
 def daily_subject(run, prev=None):
-    """Format 2: the needle's subject first (the part that changes each day), ' · quiet day' on a quiet day (owning
-    quiet days stays in the subject itself), and ' · Index a→b%' only when the displayed Index moved since `prev`;
-    never on a method boundary, where a re-derived Index that rounds differently is a method change, not a move
+    """Format 2: the needle's subject first (the part that changes each day). On a day no news moved a number:
+    ' · odds unchanged' when every displayed number equals `prev`'s, ' · odds re-derived' when a re-derivation moved
+    one, and nothing when time passing or a method change did. The words are about our odds, never about how quiet
+    the news was. ' · Index a→b%' only when the displayed Index moved since `prev`; never on a method boundary, where a re-derived Index that rounds differently is a method change, not a move
     (the same rule as every other surface: the subject is never the definition change).
     Legacy readings keep 'Index 4% · <hook>'. Plain words, no hypothesis letters, no trailing period."""
     n = run.get("needle") or {}
@@ -866,8 +868,11 @@ def daily_subject(run, prev=None):
             hook = sub or preview(str(n.get("headline") or "").strip(), 50).rstrip(" .") or "Today's reading"
         return f"Index {fmt(idx)}% · {hook}" if idx is not None else f"Hidden AGI watch · {hook}"
     hook = sub or preview(str(n.get("headline") or "").strip(), 50).rstrip(" .") or "Today's reading"
-    if n.get("quiet") and "quiet day" not in hook.lower():
-        hook += " · quiet day"
+    if n.get("quiet") and prev is not None:
+        if not numbers_moved(run, prev):
+            hook += " · odds unchanged"
+        elif run.get("rederivation"):
+            hook += " · odds re-derived"
     old = (prev or {}).get("index")
     if idx is not None and old is not None and fmt(idx) != fmt(old) and not method_boundary(run, prev):
         hook += f" · Index {fmt(old)}→{fmt(idx)}%"

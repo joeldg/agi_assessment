@@ -37,7 +37,7 @@ if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
 from build_feed import changed, delta_amount, fmt, outlet, prev_published  # noqa: E402
-from sitekit import (HYP_LABELS, METHOD_CHANGE, SIGNAL_STATUS, SITE, method_boundary, round_grid, run_defs,  # noqa: E402
+from sitekit import (HYP_LABELS, METHOD_CHANGE, QUIET_KICKER, SIGNAL_STATUS, SITE, method_boundary, round_grid, run_defs,  # noqa: E402
                      safe_url, signal_view, story_date)
 
 ROOT = SCRIPTS.parent
@@ -212,6 +212,29 @@ def change_cell(run, prev, key, horizon="now"):
             return (amt + " news; then " if amt else "news; then ") + METHOD_CHANGE
         return METHOD_CHANGE
     return delta_text(cur, old)
+
+
+def horizon_moves(run, prev):
+    """The by-end-2030 and by-end-2035 numbers that moved, as text: 'AGI anywhere by end-2030 36→41%; …'. '' when none
+    did, on a first reading, and on a method boundary (there the method change's own lines name them)."""
+    if prev is None or method_boundary(run, prev):
+        return ""
+    short = {"agi": "AGI anywhere", "Dopen": "D-open"}
+    return "; ".join(f"{short.get(k, k)} {when} {fmt(series(prev, k).get(h))}→{fmt(series(run, k).get(h))}%"
+                     for k, _ in ROWS for h, when in (("y2030", "by end-2030"), ("y2035", "by end-2035"))
+                     if change_cell(run, prev, k, h).startswith(("▲", "▼")))
+
+
+def horizon_note(run, prev, an):
+    """The line under the short report's table, whose Change column covers only the today numbers."""
+    hm = horizon_moves(run, prev)
+    return f'<p class="small">Long-range numbers that changed today: {e(hm)}. <a href="{an}#s5">Why →</a></p>' if hm else ""
+
+
+def numbers_moved(run, prev):
+    """True when the Index or any displayed probability, at any horizon, differs from the previous reading's."""
+    return prev is not None and (fmt(run.get("index")) != fmt(prev.get("index")) or any(
+        fmt(series(run, k).get(h)) != fmt(series(prev, k).get(h)) for k, _ in ROWS for h in ("now", "y2030", "y2035")))
 
 
 def signal_word(status):
@@ -835,7 +858,7 @@ def needle_html(run, root):
     nd = run["needle"]
     q = " quiet" if nd.get("quiet") else ""
     head = f'<p class="headline">{e(nd["subject"])}</p>' if str(nd.get("subject") or "").strip() else ""
-    kicker = "Quiet day" if nd.get("quiet") else "What moved the needle"   # the email's kicker too (build_feed)
+    kicker = QUIET_KICKER if nd.get("quiet") else "What moved the needle"   # the email's kicker too (build_feed)
     return (f'<section id="needle" class="needle{q}"><p class="kicker">{kicker}</p>{head}\n'
             f'    <p>{e(nd["brief"])} {chip(nd.get("rating"))}{a(nd.get("url"), source_name(nd), root)}</p></section>')
 
@@ -931,7 +954,7 @@ def short_html(run, prev, path, warns=None):
 {cards(run, prev, root, an, warns)}
 {needle_html(run, root)}
 <section id="s5"><h2 class="rp-h2">Probabilities</h2>
-    {prob_table(run, prev)}{mc_note}
+    {prob_table(run, prev)}{mc_note}{horizon_note(run, prev, an)}
     <p class="small muted">How the "today" numbers are derived: <a href="{an}#s5">analysis, Step 5 →</a></p></section>
 {signals_html(run, prev, root)}
 <section id="timeline"><h2 class="rp-h2">Is AGI here, today?</h2><p>{e(run['timelineShort'])} <a href="{an}#timeline">Full reasoning →</a></p></section>
