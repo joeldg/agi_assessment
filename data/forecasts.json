@@ -126,11 +126,12 @@
    "p": 55,
    "deadline": "2026-12-31",
    "resolution": "An official release to outside users.",
-   "context": "xAI's Jan 6, 2026 funding announcement said Grok 5 was \"currently in training\". On SpaceX's first earnings call as a public company, in early August 2026, Elon Musk said Grok 5 \"should be end of year\" (Elon Musk, via Not a Tesla App; credible report). No release date has been announced, and xAI's API model list, read Nov 27, shows grok-4.7 as its newest text model and no Grok 5 (xAI; verified fact (part our inference): 'no Grok 5' is our reading of the list).",
+   "context": "Resolved Yes on our reading that an application-only beta counts as an official release to outside users. On Dec 31, 2026 SpaceX Super Intelligence posted 'Introducing Grok 5 Beta': 'We're launching Grok 5 in beta', with API prices of $2 per million input tokens and $6 per million output, half price during the beta (SpaceX Super Intelligence; verified fact (part our inference): the page's footer names SpaceX Super Intelligence LLC as publisher, and xAI's old address x.ai/news/grok-5 redirects to it, which is how we read it as xAI's release). The post says 'Apply to join the Grok 5 beta' and tells enterprise customers to contact their account team, and its API documentation says 'API access is limited to selected enterprise teams during the beta' under the model name grok-5-beta (SpaceX Super Intelligence; verified fact). Outside users had it by Dec 31: Simon Willison wrote that he 'got access to the Grok-5 beta in Grok Build' (Willison; credible report), and Artificial Analysis lists Grok 5 as 'released on December 31, 2026' and scores it 60 on its Artificial Analysis Intelligence Index v5.1.1 (Artificial Analysis; verified fact). The post says more detail on its safety evaluations will come in the 'upcoming Grok 5 model card' (SpaceX Super Intelligence; verified fact). Our rule asked for 'An official release to outside users' and set no bar of general availability, so we count an official, priced, application-based beta that people outside the company used (our inference); a reading that requires open access would score it No on the same evidence.",
    "original_context": "Reportedly still training on Colossus 2.",
-   "url": "https://x.ai/news/series-e",
-   "outcome": null,
-   "resolved": null,
+   "original_url": "https://x.ai/news/series-e",
+   "url": "https://spacexsi.com/news/grok-5",
+   "outcome": true,
+   "resolved": "2026-12-31",
    "corrections": [
     {
      "date": "2026-09-30",
@@ -155,9 +156,9 @@
    "original_context": "Kalshi prices 62% on \"any company announces AGI before Apr 1, 2027\". We are lower because offhand \"AGI era\" remarks don't count.",
    "original_url": "https://www.tradingview.com/news/benzinga:282574e02094b:0-openai-s-gpt-6-astra-beats-all-levels-of-i-m-not-a-robot-challenge-here-s-when-agi-will-arrive-according-to-prediction-markets/",
    "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
-   "market": 13,
-   "marketAsOf": "2026-12-25",
-   "marketSource": "Kalshi KXAGICO-COMP-27Q1, last trade via the public API at 13:14 PT (bid/ask 12/14, with about 9.6k contracts at the 12 bid and about 1.3k at the 14 ask, midpoint 13; the last trade, 13, was two fills totalling about 363 contracts, taker Yes, at 00:02 PT Dec 25, and was all of the 24 h volume; previous_price 12; about 52.6k contracts traded in all; not thin by our rule: a 2-point spread with over 1k contracts at both quotes)",
+   "market": 16,
+   "marketAsOf": "2027-01-01",
+   "marketSource": "Kalshi KXAGICO-COMP-27Q1, last trade via the public API at 13:15 PT (bid/ask 15/16, midpoint 15.5, with about 50 contracts at the 15 bid and about 24 at the 16 ask; the last trade, 16, was at 09:29 PT Jan 1, taker No; previous_price 20; about 4.3k contracts in the 24 h before the read and about 67.1k in all; since our Dec 25 read it traded between 13 and 23 (high on Dec 30), 142 trades, about 14.4k contracts; not thin by our rule: a 1-point spread, about 1.97k at 14, though the top of the book is shallow)",
    "marketUrl": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp",
    "outcome": null,
    "resolved": null,
@@ -323,14 +324,15 @@
    "p": 8,
    "deadline": "2026-12-31",
    "resolution": "Yes if, by the end of Dec 31, 2026 (Eastern), OpenAI, or an official representative speaking for it (such as its CEO in an official post, statement or interview), explicitly states that OpenAI has created or achieved artificial general intelligence (AGI). Saying it is close to AGI, has 'AGI-level' or 'near-AGI' systems, or knows how to build AGI doesn't count. It resolves on the announcement, not on whether the system meets our definitions or on any later check by the independent expert panel in OpenAI's agreement with Microsoft. No otherwise. Polymarket's matching market resolves on the same kind of announcement.",
-   "context": "OpenAI credits an unreleased internal model with its Navier–Stokes result and with the mathematics manuscripts it published on Oct 6, but its frontier training has been paused since Sept 25, and California's Attorney General served it an investigative subpoena on Sept 30 in an inquiry into cybersecurity incidents and risks involving the company and its models. Microsoft says that under their October 2025 agreement an OpenAI AGI declaration \"will now be verified by an independent expert panel\". We think a formal claim in the next 12 weeks is unlikely while the pause lasts. Markets price more (forecast aggregate, Oct 9): Polymarket's matching market is at a 15.5% midpoint, Kalshi's similar OpenAI contract is thin (bid/ask 8.1/12.9), and Kalshi's any-company contract for the same date last traded at 9%. We sit near Kalshi and below Polymarket.",
+   "context": "Resolved No: by the end of Dec 31, 2026 (Eastern) we found no statement by OpenAI, or an official representative speaking for it, that OpenAI has created or achieved AGI. OpenAI's news RSS feed, built at 13:13 PT Jan 1 (its lastBuildDate), lists no post after Dec 23, 2026 and none making such a claim (OpenAI; verified fact (part our inference): the absence is our reading of the feed). Polymarket's matching market, which counts the same kind of announcement, closed and resolved No (outcome prices Yes 0, No 1; UMA status resolved), and Kalshi's OAIAGI-26 and its any-company contract KXAGICO-COMP-26Q4 finalized No (Polymarket and Kalshi public APIs, read Jan 1; verified fact). One item could be read as a claim and we do not count it: AIBase's Nov 19 report that Sam Altman said on stage 'we didn't have AGI, now we do', which it calls the first public OpenAI statement that AGI has been achieved (Altman, via AIBase; credible report; AIBase gives no transcript or video and rates its own credibility medium). OpenAI's news feed has no post making that claim around Nov 19, and Polymarket, whose rule matches ours, and Kalshi resolved No with the report already public (our inference).",
+   "original_context": "OpenAI credits an unreleased internal model with its Navier–Stokes result and with the mathematics manuscripts it published on Oct 6, but its frontier training has been paused since Sept 25, and California's Attorney General served it an investigative subpoena on Sept 30 in an inquiry into cybersecurity incidents and risks involving the company and its models. Microsoft says that under their October 2025 agreement an OpenAI AGI declaration \"will now be verified by an independent expert panel\". We think a formal claim in the next 12 weeks is unlikely while the pause lasts. Markets price more (forecast aggregate, Oct 9): Polymarket's matching market is at a 15.5% midpoint, Kalshi's similar OpenAI contract is thin (bid/ask 8.1/12.9), and Kalshi's any-company contract for the same date last traded at 9%. We sit near Kalshi and below Polymarket.",
    "url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
-   "market": 1.6,
-   "marketAsOf": "2026-12-25",
-   "marketSource": "Polymarket \"OpenAI announces it has achieved AGI before 2027?\", midpoint via the public API at 13:14 PT (bid/ask 1.5/1.7, outcome price Yes 0.016; about $459.4k traded, about $506 in the 24 h before the read and $7.8k in the week, liquidity about $14.2k, up from $10.2k on Dec 18; not thin). Kalshi's similar OpenAI contract (OAIAGI-26) has bid/ask 0.7/1.5, midpoint 1.1; its last trade, 0.5, is below the bid (the last fill of a sell sweep, taker No, at 12:48 PT Dec 25), so we use the midpoint; about 424k contracts traded and about 667 in 24 h; not thin by our rule, though a 0.8-point spread is wide next to a 1.1 midpoint. Kalshi's any-company contract for the same date (KXAGICO-COMP-26Q4) last traded at 1, bid/ask 1/2, midpoint 1.5, with about 12.8k contracts at the bid and 11.4k at the ask (not thin)",
+   "market": 0.2,
+   "marketAsOf": "2027-01-01",
+   "marketSource": "Polymarket \"OpenAI announces it has achieved AGI before 2027?\", last trade via the public gamma API (only with closed=true) at 13:15 PT Jan 1: the market closed at 23:25 PT Dec 31 and resolved No (outcome prices Yes 0 / No 1, UMA status resolved); the final book (last trade 0.2, ask 0.1, no bid) is not a live price; about $487.2k traded, about $27.8k in the last week. Kalshi's OAIAGI-26 finalized No (last print 0.2 at 03:05 PT Dec 31; about 437.0k contracts in all) and its any-company contract KXAGICO-COMP-26Q4 finalized No (last print 1). Our last live read was Dec 25: Polymarket midpoint 1.6 (bid/ask 1.5/1.7)",
    "marketUrl": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2027",
-   "outcome": null,
-   "resolved": null,
+   "outcome": false,
+   "resolved": "2026-12-31",
    "corrections": [
     {
      "date": "2026-10-23",
@@ -584,14 +586,16 @@
    "p": 15,
    "deadline": "2026-12-31",
    "resolution": "Yes if, by the end of Dec 31, 2026 (Pacific), OpenAI either (a) states that a model available to outside users (in ChatGPT, through its paid API, or in a preview open to paying customers) is, or is a version of, the unreleased internal model it acknowledged on Sept 8, 2026 as more capable than GPT-6 Astra (the model it credited with its Navier–Stokes result); or (b) publishes, in a system card, addendum, blog post or report, scores on named capability evaluations for a model it identifies as that model. Our own inference that a released model is that model, reports citing unnamed sources, access limited to a named set of vetted partners, and scores for internal models OpenAI doesn't identify as that model don't count. No otherwise.",
-   "context": "OpenAI released GPT-6.2 Astra on Nov 17 and shows it above GPT-6 Astra on all 14 capability charts in its announcement that include both models (OpenAI; verified fact (part our inference): the count is ours). That resolved our two forecasts on a model more capable than GPT-6 Astra. Neither its announcement nor its system card mentions the model OpenAI acknowledged on Sept 8 (OpenAI; verified fact (part our inference): the absence is our reading). Our alarm condition W6 (a model used internally for 90 days or more without release or published capabilities) stands at 67 of 90 days for that model on Nov 20 and is met on Dec 13 unless OpenAI releases it or publishes its capabilities; W2 has been met since Nov 7 (our inference, from our alarm check). OpenAI made a major release without making that link, and the holidays leave little room for another release this year, so we put a Yes at about one in seven (our inference). A Yes by Dec 13 would clear W6 before it is met. This is a proxy for W6 and for the capability-gap gauge.",
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+   "context": "Resolved No: by the end of Dec 31, 2026 (Pacific), OpenAI did not state that a model available to outside users is, or is a version of, the unreleased model it acknowledged on Sept 8, and published no scores for a model it identifies as that model (OpenAI; verified fact (part our inference): the absences are our reading of its posts). After Nov 20 it released GPT-6.3 Astra (Dec 11), offered GPT-Ada in 'a limited, invitation-only preview for a select group of trusted enterprises' (addendum to the GPT-6.3 Astra system card, Dec 21), and introduced Voyager the same day, which calls GPT-Ada 'the first model we're making available through Voyager' and includes comparisons with GPT-6.3 Astra and GPT-6.2 Astra (OpenAI; verified fact). None of the addendum, the Voyager post, the GPT-Ada physics post of Dec 21 or the Dec 23 update to the research-acceleration page mentions Sept 8, the Navier–Stokes model or a model 'significantly more capable than GPT-6 Astra', and the README of OpenAI's public math repository says only that 'the vast majority of results were obtained' with 'an unreleased internal OpenAI model' (OpenAI; verified fact (part our inference): the absences are our reading). OpenAI's news RSS feed, built at 13:13 PT Jan 1, lists no post after Dec 23 (OpenAI; verified fact (part our inference): the absence is our reading of the feed). That GPT-Ada is the Sept 8 model is our inference at most, and the rule excludes it. Our alarm record still counts W2 and W6 for the Sept 8 model on Jan 1 (our alarm check).",
+   "original_context": "OpenAI released GPT-6.2 Astra on Nov 17 and shows it above GPT-6 Astra on all 14 capability charts in its announcement that include both models (OpenAI; verified fact (part our inference): the count is ours). That resolved our two forecasts on a model more capable than GPT-6 Astra. Neither its announcement nor its system card mentions the model OpenAI acknowledged on Sept 8 (OpenAI; verified fact (part our inference): the absence is our reading). Our alarm condition W6 (a model used internally for 90 days or more without release or published capabilities) stands at 67 of 90 days for that model on Nov 20 and is met on Dec 13 unless OpenAI releases it or publishes its capabilities; W2 has been met since Nov 7 (our inference, from our alarm check). OpenAI made a major release without making that link, and the holidays leave little room for another release this year, so we put a Yes at about one in seven (our inference). A Yes by Dec 13 would clear W6 before it is met. This is a proxy for W6 and for the capability-gap gauge.",
+   "url": "https://openai.com/index/voyager/",
+   "original_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
    "tests": [
     "W6",
     "gap"
    ],
-   "outcome": null,
-   "resolved": null,
+   "outcome": false,
+   "resolved": "2026-12-31",
    "corrections": [
     {
      "date": "2026-12-04",
@@ -835,6 +839,49 @@
     "rd",
     "W5"
    ],
+   "outcome": null,
+   "resolved": null
+  },
+  {
+   "id": "openai-gpt-ada-open-access-by-mar31",
+   "made": "2027-01-01",
+   "question": "OpenAI makes GPT-Ada available without an application or invitation by Mar 31, 2027",
+   "p": 15,
+   "deadline": "2027-03-31",
+   "resolution": "Yes if, after Jan 1, 2027 and by the end of Mar 31, 2027 (Pacific), OpenAI makes GPT-Ada, or a model it says is a version of GPT-Ada, available to customers who do not need OpenAI to approve them for it: in ChatGPT on a paid plan that anyone can buy, or through the public OpenAI API to any developer account that meets OpenAI's ordinary usage-tier requirements, as shown by OpenAI's announcement, its models page, or its ChatGPT release notes. Access through the Voyager program, a 'limited, invitation-only preview', approved Enterprise workspaces, a named set of partners or cloud partners, or any other route where OpenAI chooses the participants doesn't count; availability on a partner's or cloud provider's platform (for example a coding assistant's preview) counts only if OpenAI's announcement or the platform's own page says any customer of that platform can use it without OpenAI approving them. Our own inference that an open model is GPT-Ada, and reports citing unnamed sources, don't count. No otherwise.",
+   "context": "OpenAI's addendum to the GPT-6.3 Astra system card, published Dec 21, says 'We're offering GPT-Ada through OpenAI and our cloud partners in a limited, invitation-only preview for a select group of trusted enterprises', that it expects 'limiting open-ended access to vetted enterprise partners' to reduce misuse risk 'compared with a broader release', and that GPT-Ada meets the Critical threshold for cybersecurity capabilities and the High thresholds for biological and chemical capabilities and for AI self-improvement (OpenAI; verified fact). The same day OpenAI introduced Voyager, 'a new program giving companies and researchers access to the next major leaps in AI capabilities', calls GPT-Ada 'the first model we're making available through Voyager', tells interested organizations to 'get in touch', and says it will use what it learns 'to advance the models we make available to everyone as quickly and safely as we can' (OpenAI; verified fact). That wording reads as a path to a later general model rather than an opening of GPT-Ada itself (our inference). Against that, OpenAI released GPT-6.2 Astra on Nov 17 and GPT-6.3 Astra on Dec 11, 24 days apart (OpenAI; verified fact (part our inference): the interval is ours), and the Voyager post says that, like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity (OpenAI; verified fact), so that rating alone has not kept a model gated, and a change of policy is possible once GPT-Ada's safeguards prove out (our inference). We put a Yes at about one in seven (our inference). A Yes would put one withheld frontier model in public hands and so bear on our capability-gap gauge, our estimate of the lead of the best unreleased model over the best public one, which stands at about 3 months; staying invitation-only leaves that lead as it is (our inference). This is a proxy for the capability-gap gauge.",
+   "url": "https://openai.com/index/voyager/",
+   "tests": [
+    "gap"
+   ],
+   "outcome": null,
+   "resolved": null
+  },
+  {
+   "id": "google-gemini-weights-statement-by-mar31",
+   "made": "2027-01-01",
+   "question": "Alphabet or Google states whether model weights were copied in the Dec 24-25, 2026 Gemini intrusion by Mar 31, 2027",
+   "p": 40,
+   "deadline": "2027-03-31",
+   "resolution": "Yes if, after Jan 1, 2027 and by the end of Mar 31, 2027 (Pacific), Alphabet (in an 8-K, 8-K/A, Form 10-K or other SEC filing) or Google (in a post on its own website, or in an on-the-record statement by a named Google or Alphabet officer or spokesperson that a credible outlet reports) states whether the attacker copied or accessed the model weights (the trained parameters) of any Gemini model in the intrusion of Dec 24 and 25, 2026, by saying either that weights were copied or accessed, or that they were not. A finding of 'no evidence' counts only if it is about weights specifically. A restatement that says only that 'code' was copied, statements about other models or other incidents, reports citing unnamed sources, and outside researchers' readings don't count. No otherwise.",
+   "context": "Google's blog post of Dec 29, by Heather Adkins and Chris Betz, says that on Dec 24 and 25, 2026 an attacker 'exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon' in a standalone cloud testing environment, that there are 'no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data', and that Google is working with law enforcement (Google; verified fact). Alphabet filed a Form 8-K under Item 1.05, material cybersecurity incidents, the same day (Alphabet, on SEC EDGAR; verified fact). The blog post does not contain the word 'weights' and does not say whether weights were among what was copied (Google; verified fact (part our inference): the absence is our reading, from a word search of the post; we did not search the 8-K text). EDGAR's filing list for Alphabet, read Jan 1, shows no 8-K/A after the Dec 29 8-K (SEC; verified fact (part our inference): the absence is our reading of the list). Alphabet's Form 10-K for 2026 falls due about Mar 1, 2027 if it is a large accelerated filer, inside the window, and its cybersecurity section may describe the incident (our arithmetic and inference). A company whose weights were untouched would gain from saying so, and Google's post describes what was copied only as 'code', so silence may reflect what it has not yet established or a choice not to say (our inference). We put a Yes at about two in five (our inference). A statement that weights were copied would bear on our alarm condition X6 (model weights taken), and any clear statement measures how fast the facts of an incident reach the public, which is what the oversight gauge tracks (our inference). This is a proxy for X6 and the oversight gauge.",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "tests": [
+    "X6",
+    "oversight"
+   ],
+   "outcome": null,
+   "resolved": null
+  },
+  {
+   "id": "grok5-open-access-by-mar31",
+   "made": "2027-01-01",
+   "question": "Grok 5 becomes available to paying Grok subscribers or any API developer without applying to a beta by Mar 31, 2027",
+   "p": 70,
+   "deadline": "2027-03-31",
+   "resolution": "Yes if, after Jan 1, 2027 and by the end of Mar 31, 2027 (Pacific), SpaceX Super Intelligence (the company publishing xAI's Grok line; its announcement is at spacexsi.com, and x.ai redirects there) makes Grok 5, the model it announced in beta on Dec 31, 2026, or a later version it names Grok 5, available either (a) to consumers on any one paid consumer Grok plan, in grok.com or the Grok apps, without their applying to a beta, or (b) to any developer with a standard API key through the public API, as shown by its announcement, release notes, or docs.grok.com/docs/models listing the model without a restriction to beta participants or 'selected enterprise teams'. A beta that users apply to, access limited to selected enterprise teams, and invitation-only access don't count. Reports citing unnamed sources and our own inference that a model is Grok 5 don't count. No otherwise.",
+   "context": "SpaceX Super Intelligence announced Grok 5 on Dec 31, 2026 as 'in beta': 'Apply to join the Grok 5 beta to share your feedback', 'For enterprise customers, contact your account team to discuss beta access', 'During the beta, API pricing is 50% off', and 'Long context (1M) will be available at 3x the standard price after the beta period' (SpaceX Super Intelligence; verified fact). Its API documentation says 'API access is limited to selected enterprise teams during the beta' and 'Teams without access won't see the model' (SpaceX Super Intelligence; verified fact), and Artificial Analysis lists 'No publicly available API' for Grok 5 while scoring it 60 on its Artificial Analysis Intelligence Index v5.1.1 (Artificial Analysis; verified fact). The post promises a safety-evaluation model card that was not yet out and describes 'dedicated safeguards designed to limit offensive misuse' (SpaceX Super Intelligence; verified fact). Its news listing shows Grok 4.7 on Sept 21 and Grok 5 on Dec 31, about a quarter apart (SpaceX Super Intelligence; verified fact (part our inference): the interval is ours). The wording treats the beta as a phase that ends, and the company has priced the model for general use, so a wider rollout inside three months is more likely than not; against that, the beta could stretch if the safeguards or capacity aren't ready (our inference). We put a Yes at about 70% (our inference). No comparable market exists.",
+   "url": "https://spacexsi.com/news/grok-5",
    "outcome": null,
    "resolved": null
   }

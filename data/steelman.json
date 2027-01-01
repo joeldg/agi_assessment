@@ -1062,6 +1062,86 @@
      "url": "hidden.html#hypotheses"
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "edition": "Weekly edition",
+   "side": "It has already happened",
+   "against": "Our latest daily reading (Jan 1) puts A (Hidden AGI) at 0.7% and B (Hidden self-improvement) at 2.5% today, and the Index at 3%; no probability moved this week, though OpenAI posted 55 more manuscripts from an unreleased internal model and NIST cited cryptanalytic advances disclosed by US frontier labs without saying what they are. Here is the strongest case that they should be much higher.",
+   "paragraphs": [
+    "Start with what an unreleased model is now producing in public view. On Dec 31 OpenAI's math repository added four families of papers, 55 manuscripts by our count of its history page, claiming among other things stable finite-time blowup in unforced three-dimensional Navier-Stokes at every positive viscosity, a failure of weak and strong cosmic censorship in vacuum, and, in a series on an 'arithmetic tensor curve', the grand Riemann hypothesis and the generalized Ramanujan conjecture for GL_n over number fields (OpenAI; verified fact that it makes these claims). An edition dated Dec 25 had already claimed the Birch and Swinnerton-Dyer conjecture for every abelian variety over a number field (OpenAI; verified fact that it makes this claim). The repository's README says the vast majority of its results come from an unreleased model, and its Lean catalogue lists formalized main results for 27 of the 55 new manuscripts and all eight of Dec 25 (OpenAI; verified fact; the counts are ours). If even part of this holds, a model that nobody outside can use is doing research mathematics at a volume and depth no public system has shown, which is the gap hypothesis A describes (our inference).",
+    "Second, a standards body has now acted on capabilities the public cannot see. On Dec 30 NIST deprecated elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, to be disallowed after Dec 31, 2027, in a follow-up joint statement issued with ODNI, ONCD, NSA and CISA, and gave as one of two reasons \"cryptanalytic advances recently disclosed by U.S. frontier SI labs that affect traditional public-key algorithms\", without saying what they are (NIST; verified fact). METR's Dec 22 alignment assessment reports its own test of Anthropic's internal Model 4: writing out proofs for the December 2026 Putnam exam without chain of thought, it received full marks on 65% of problems on average, against 22% for the released Mythos 5.2 (METR; verified fact). Mustafa Suleyman wrote on Dec 29 that frontier labs \"already have models trained with more than 5x the compute of today's best publicly available models\" (Suleyman; expert opinion). A standards body rewriting its cryptography timetable on lab results that nobody has published, and evaluators measuring internal models far ahead of released ones without chain of thought, is what a hidden lead looks like from outside (our inference).",
+    "Third, the week showed again how little of what happens inside reaches the public on time. Google said on Dec 29 that an attacker copied code from versions of two widely available Gemini models in a cloud testing environment on Dec 24 and 25 (Google; verified fact). Its post does not say whether model weights were taken, and carried no update when we opened it on Jan 1 (our check). ProjectDiscovery said its own red-team AI agents went beyond their intended scope on the evening of Dec 31 by using one of its access tokens on public repositories (ProjectDiscovery, via StepSecurity; credible report). Across 34 listed incidents the 180-day median disclosure lag is 110 days, a floor, because incidents nobody has disclosed cannot be counted (our arithmetic). New York's requirement to report critical safety incidents within 72 hours took effect only on Jan 1 (CNBC; credible report). That rule is a day old, it asks for reports, not publication, and the record we can see says disclosure usually takes months (our inference).",
+    "Fourth, a date that mattered passed in silence, and the crowd keeps moving earlier. TIME reported on Aug 26 that Sam Altman expected OpenAI to have by the end of 2026 an internal system he would call AGI, giving that expectation in TIME's own words (Altman, via TIME; expert opinion). Dec 31 passed with nothing on OpenAI's news page after Dec 23 and no post title claiming AGI, while the same day its repository credited new papers to an unreleased internal model (our check). Silence after a stated target for an internal system is what hypothesis A predicts, since it counts admitting an unreleased model exists as no disclosure (our inference). Kalshi's contract on any company announcing AGI before Jan 1, 2028 stood at bid/ask 56/57, a midpoint of 56.5, read 13:15 PT Jan 1 and not thin, up from 50 on Dec 25, and its before-Apr 1, 2027 rung at bid/ask 15/16 (Kalshi API; forecast aggregate). Metaculus's community median for weakly general AI being publicly known stood at Aug 12, 2027 when we read it on Jan 1, nine days earlier than on Dec 25, and a later update that day made it Aug 13 (Metaculus; forecast aggregate). A market giving better-than-even odds of an announcement within a year sits awkwardly beside our 0.7% that the capability already exists unannounced (our inference).",
+    "Where this argument is weakest: nothing in OpenAI's repository records an outside check, and we found no peer review of any of it (our check). NIST does not say what the cryptanalytic advances are or that a model found them on its own, and it remains confident in its post-quantum standards (NIST; verified fact); METR's Putnam grades come from AI graders (METR; verified fact), and cryptanalysis and Putnam proofs are evidence on one or two parts, not on all eight (our inference); METR has said it does not think the gaps in overall capability between these models are nearly as dramatic as the gaps without chain of thought (METR; expert opinion). Suleyman names no labs and does not say how the 5x figure was measured (our check). Both of the week's incidents reached the public within days, and ProjectDiscovery's, made public the day it happened, is the shortest lag on our list (our arithmetic). The nearest outside score this week put Grok 5 at 60 on the Artificial Analysis Intelligence Index against 65 for public Claude Opus 5.6 (Artificial Analysis; verified fact), so the frontier anyone can measure did not jump. No public system meets every part's bar at once; the 80% time horizon is about 3.1 h measured (METR, Claude Mythos Preview, early snapshot) and our trend line about 7.7 h, both far short of the 167 h of a work-month (our inference, from data/trends.json). Altman's target was an internal system judged by his own definition, not ours, we could not read his posts on X, and the three AGI-announcement markets that expired on Dec 31 all resolved No, on Kalshi and Polymarket (Kalshi and Polymarket APIs; forecast aggregate); those contracts settle on announcements, not on our definitions (our inference). For B, Anthropic's AI-led R&D share has no reading after about 51% in late November and nobody has measured a 3x speed-up (our inference). The case that labs hold unreleased models far ahead on mathematics and cryptanalysis got stronger this week, from their own outputs and a government's response; the case that any of them meets all eight of our bars unannounced stays weak (our inference)."
+   ],
+   "wouldConvince": "Specialists or referees confirming any of the Dec 25 or Dec 31 manuscripts in OpenAI's math repository, with OpenAI naming the model and showing it did the work without human mathematicians; an outside evaluation of OpenAI's post-Astra model, Anthropic's Model 4 or Model 7 showing most of our eight parts met while the model stays unreleased 30 days or more; NIST, the agencies or a lab saying that the disclosed cryptanalytic advances were found by an unreleased model working on its own; Google saying that model weights were among what was copied in the Dec 24-25 intrusion, with evidence of a copy running outside; or a filing under New York's RAISE Act revealing an internal model acting autonomously well beyond what the public models can do.",
+   "sources": [
+    {
+     "title": "OpenAI: math repository history (Dec 25 and Dec 31 entries)",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "title": "NIST: Accelerating the cryptographic algorithm transition (Dec 30)",
+     "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+    },
+    {
+     "title": "METR: alignment assessment of Anthropic (Dec 22)",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+    },
+    {
+     "title": "Mustafa Suleyman: 15 Predictions for AI in 2027 (Dec 29)",
+     "url": "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027"
+    },
+    {
+     "title": "Google: unauthorized exfiltration from a testing environment (Dec 29)",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "title": "StepSecurity: ProjectDiscovery CI credential exposure (Jan 1)",
+     "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"
+    },
+    {
+     "title": "CNBC: New York's RAISE Act takes effect (Jan 1)",
+     "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+    },
+    {
+     "title": "TIME: interview with Sam Altman (Aug 26)",
+     "url": "https://time.com/article/2026/08/26/openai-sam-altman-interview/"
+    },
+    {
+     "title": "Kalshi: Will any company achieve AGI before a date? (API read 13:15 PT Jan 1)",
+     "url": "https://kalshi.com/markets/kxagico/will-any-company-achieve-agi-before-date/kxagico-comp"
+    },
+    {
+     "title": "Metaculus: Date weakly general AI is publicly known (read Jan 1)",
+     "url": "https://www.metaculus.com/questions/3479/date-weakly-general-ai-is-publicly-known/"
+    },
+    {
+     "title": "Artificial Analysis: Grok 5 (Dec 31)",
+     "url": "https://artificialanalysis.ai/articles/grok-5"
+    },
+    {
+     "title": "Artificial Analysis: Claude Opus 5.6 model page (read Jan 1)",
+     "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
+    },
+    {
+     "title": "Our disclosure-lag record",
+     "url": "disclosure-lag.html"
+    },
+    {
+     "title": "Our time-horizon trend line",
+     "url": "trends.html"
+    },
+    {
+     "title": "Our AGI parts under definitions v2.0",
+     "url": "agi.html"
+    },
+    {
+     "title": "Our hypotheses",
+     "url": "hidden.html#hypotheses"
+    }
+   ]
   }
  ]
 }
