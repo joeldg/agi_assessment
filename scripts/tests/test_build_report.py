@@ -570,6 +570,45 @@ class Email(unittest.TestCase):
         self.assertEqual(condition_name("X3"), "X3, AI-driven self-improvement: over 10% autonomous AI R&D, or 3x+ speed-up")
         self.assertEqual(condition_name("Z9"), "Z9")
 
+    def test_alarm_alert_shows_only_the_deciding_ruling(self):
+        k = kit_broadcast
+        log = "Considered, not met (ruling 2026-12-01): old news, e.g. Jan 4 (ruling 2026-11-06). " * 400
+        owner = ("Owner ruling 2027-01-01: met, no reason given. The ruling covers only the 14% figure. How solid it is: "
+                 "a share of units is not a share of research. Not covered and still open for the owner: the 12x poll. ")
+        later = "Owner ruling 2027-01-02: not met on the other readings. X3 stays met. Considered, not met (ruling 2027-01-03): nothing."
+        met = "Met (ruling 2027-01-01): a lab reports 20%."
+        cases = [   # (evidence, the text shown, the owner made it)
+            (log + owner + later, owner.split(" Not covered")[0], True),
+            (log + met + " Considered, not met (ruling 2027-01-02): another claim.", met, False),
+            (log + met + " Update (2027-01-02): no new reading.", met, False),
+            ("One plain statement.", "One plain statement.", False),
+            ("", "", False),
+        ]
+        for evidence, text, by_owner in cases:
+            with self.subTest(text=text):
+                self.assertEqual(k.deciding_ruling(evidence), (text, by_owner))
+        long = "Owner ruling 2027-01-01: met. " + "It covers this. " * 200 + "How solid it is: " + "a rough range. " * 200
+        shown, _ = k.deciding_ruling(long)
+        self.assertLessEqual(len(shown), k.EVIDENCE_CAP)
+        self.assertIn("How solid it is: a rough range.", shown)   # X3's threshold requires it, so a trim never drops it
+
+        def alert(evidence):
+            trig = [{"id": i, "trigger": "T", "threshold": "More than 10%.", "evidence": ev, "url": "https://example.org/x"}
+                    for i, ev in evidence.items()]
+            a = {"levels": [{"level": n, "name": m, "meaning": "M", "icon": "o"} for n, m in ((1, "Watch"), (2, "Warning"))],
+                 "groups": [{"level": 2, "rule": "any one", "triggers": trig}]}
+            e = {"date": "2027-01-01", "from": 1, "to": 2, "cause": "trigger", "triggers": list(evidence), "note": "N"}
+            return k.alarm_email(a, e, k.alarm_copy(a, e, "trigger"))
+
+        html = alert({"X3": log + owner + later})
+        self.assertLess(len(html), 8000)
+        self.assertNotIn("old news", html)
+        self.assertNotIn("10%..", html)
+        self.assertIn("X3 counts as met on the site owner's reading", html)
+        self.assertNotIn("met a published threshold", html)
+        self.assertIn("because the trigger above met a published threshold.", alert({"X4": met}))
+        self.assertIn("because X4 met a published threshold, and X3 counts as met", alert({"X3": owner, "X4": met}))
+
     def test_daily_subject_and_preview(self):
         rs = runs("run_v2_cutover")
         run, prev = rs[-1], build_feed.prev_published(rs, len(rs) - 1)

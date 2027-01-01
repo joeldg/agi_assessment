@@ -664,8 +664,58 @@ def hold_line(change, when, what):
 
 # ---- the three kinds of email ----
 
+EVIDENCE_CAP = 900  # characters of evidence per trigger; alarm.html carries the full record
+SOLID = "How solid it is:"
+# "evidence" in alarm.json is an append-only log of dated rulings; each of these opens a new one
+_RULING = re.compile(r"(?:^|(?<=[.)]\s))(?=Owner ruling \d{4}-\d\d-\d\d:|Update \(\d{4}-\d\d-\d\d\)|"
+                     r"[A-Z][^.()]{0,60}\((?:owner )?ruling \d{4}-\d\d-\d\d)")
+_OWNER_MET = re.compile(r"Owner ruling \d{4}-\d\d-\d\d: met\b")
+
+
+def _cut(text, cap):
+    """`text` within `cap` characters, ended at a sentence where one fits, else at a word with an ellipsis."""
+    if len(text) <= cap:
+        return text
+    head = text[:cap]
+    end = max(head.rfind(". "), head.rfind(".) "))
+    return head[:end + 1] if end > cap // 2 else head[:cap - 1].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+
+
+def deciding_ruling(evidence):
+    """(the ruling that made a condition met, whether the owner made it), from its append-only evidence log: the
+    owner's latest "met", else the newest entry that doesn't rule something out ("Considered, ...", "not met" or "no new ..."),
+    else the newest entry. A later owner ruling on other readings of a met condition doesn't replace the "met" one."""
+    parts = [x.strip() for x in _RULING.split(evidence or "") if x.strip()]
+    if not parts:
+        return "", False
+    owner = [x for x in parts if _OWNER_MET.match(x)]
+    if owner:
+        text = owner[-1].split("Not covered and still open for the owner:")[0].strip()  # a note to the owner, not readers
+    else:
+        text = next((x for x in reversed(parts) if not re.match(r"(?:Also )?[Cc]onsidered|[Nn]ot |Owner ruling|Update \([^)]*\): no new", x)), parts[-1])
+    if len(text) > EVIDENCE_CAP and SOLID in text:  # the criteria require the alert to say how solid the evidence is
+        what, solid = text.split(SOLID, 1)
+        solid = _cut(SOLID + solid, EVIDENCE_CAP // 2)
+        text = _cut(what.strip(), EVIDENCE_CAP - len(solid) - 1) + " " + solid
+    return _cut(text, EVIDENCE_CAP), bool(owner)
+
+
+def raise_reason(triggers, trig):
+    """Why the level rose: a published threshold met on the evidence, or on the owner's reading of it."""
+    owner = [t for t in triggers if deciding_ruling((trig.get(t) or {}).get("evidence"))[1]]
+    rest = [t for t in triggers if t not in owner]
+    if not triggers:
+        return "The level rose because a trigger met a published threshold; the note above gives the evidence."
+    if not owner:
+        return ("The level rose because the trigger above met a published threshold." if len(triggers) == 1
+                else "The level rose because the triggers above met published thresholds.")
+    reading = (f"{_and_list(owner)} {'counts' if len(owner) == 1 else 'count'} as met on the site owner's reading of "
+               f"the published threshold{'' if len(owner) == 1 else 's'}, a judgment call; the criteria did not change.")
+    return "The level rose because " + (f"{_and_list(rest)} met {'a published threshold' if len(rest) == 1 else 'published thresholds'}, and " if rest else "") + reading
+
+
 def _trigger_items(ids, trig, evidence=True):
-    """List items for trigger IDs, each linked to its row on alarm.html, with the evidence and its source if asked."""
+    """List items for trigger IDs, each linked to its row on alarm.html, with the deciding ruling and its source if asked."""
     out = []
     for t in ids:
         x = trig.get(t)
@@ -674,9 +724,9 @@ def _trigger_items(ids, trig, evidence=True):
             continue
         s = f'<strong>{link(SITE + "alarm.html#" + t, t)}</strong> · {escape(x.get("trigger", ""))}.'
         if x.get("threshold"):
-            s += f' Threshold: {escape(x["threshold"])}.'
+            s += f' Threshold: {escape(x["threshold"].rstrip(". "))}.'
         if evidence and x.get("evidence"):
-            s += " " + escape(x["evidence"]) + source_link(x)
+            s += " " + escape(deciding_ruling(x["evidence"])[0]) + source_link(x)
         out.append(s)
     return out
 
@@ -720,9 +770,7 @@ def alarm_copy(a, e, cause):
     if cause == "trigger":
         return {"kicker": "Breaking · fire alarm raised", "subject": f'{lv["icon"]} Fire alarm raised to {name}', "head": "Raised to " + level,
                 "lists": [("Triggers met:", _trigger_items(triggers, trig))],
-                "reason": ("The level rose because the trigger above met a published threshold." if len(triggers) == 1
-                           else "The level rose because the triggers above met published thresholds." if triggers
-                           else "The level rose because a trigger met a published threshold; the note above gives the evidence.")}
+                "reason": raise_reason(triggers, trig)}
     still = ("Still met:", _trigger_items(triggers, trig))
     if cause == "decay":
         rule = next((g.get("rule", "") for g in a["groups"] if g.get("level") == frm), "")
